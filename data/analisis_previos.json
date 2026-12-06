@@ -784,174 +784,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "1057967-4-COT26": {
-  "codigo": "1057967-4-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-03T16:05:14+00:00",
-  "fecha_cierre": "2026-12-05 16:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 25174405,
-    "nombre": "Grupos de instrumentos",
-    "descripcion": "01 unidad meghómetro, según especificaciones técnicas adjuntas",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 41111937,
-    "nombre": "Sensores de posición de giro",
-    "descripcion": "01 unidad indicador de rotación de fases giro de motor, según especificaciones técnicas",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 41112213,
-    "nombre": "Termómetros de mano",
-    "descripcion": "02 unidades termómetro con sonda de temperatura superficial/ contacto tipo K, según especificaciones técnicas adjuntas",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 41113630,
-    "nombre": "Multímetros",
-    "descripcion": "02 unidades multímetro digital true RMS CAT IV/CAT III industrial con amperímetro de trenzas, según especificaciones técnicas adjuntas",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42295011,
-    "nombre": "Cámaras de video endoscópicas o grabadoras, adaptadores o accesorios",
-    "descripcion": "01 unidad de cámara endoscópica IP67, 5,5 mm, 5m, según especificaciones técnicas adjuntas",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 56111905,
-    "nombre": "Partes o Accesorios Industriales",
-    "descripcion": "01 unidad caudalímetro portátil, según especificaciones técnicas adjuntas",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 60104907,
-    "nombre": "Generadores portátiles",
-    "descripcion": "01 Unidad tester de red con mapa de pares y generador de tonos y sonda inductiva, según especificaciones técnicas adjuntas",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Grupos de instrumentos": {
-    "query": "grupos de instrumentos",
-    "precios": [],
-    "errores": []
-   },
-   "Sensores de posición de giro": {
-    "query": "sensores de posición de giro",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Dispositivo giro multifuncional pacientes postrados",
-      "precio_clp": 78990,
-      "url": "https://www.easy.cl/dispositivo-giro-multifuncional-pacientes-postrados-mkbedkz25j/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Dispositivo giro multifuncional pacientes postrados",
-      "precio_clp": 102990,
-      "url": "https://www.easy.cl/dispositivo-giro-multifuncional-pacientes-postrados-mk7p4bbpw5/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Farol Trasero Izquierdo Tipo 8 Kia Frontier 06-11",
-      "precio_clp": 23310,
-      "url": "https://www.easy.cl/farol-trasero-izquierdo-tipo-8-kia-frontier-06-11-mkpjnjco0r/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Pastillas Delanteras Tx200",
-      "precio_clp": 9900,
-      "url": "https://www.easy.cl/pastillas-delanteras-tx200-mktkqa8e7d/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Seguro Cadena 420",
-      "precio_clp": 2500,
-      "url": "https://www.easy.cl/seguro-cadena-420-mkruq2503x/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Termómetros de mano": {
-    "query": "termómetros de mano",
-    "precios": [],
-    "errores": []
-   },
-   "Multímetros": {
-    "query": "multímetros 02 unidades multímetro digital true rms cat iv cat iii industrial con amperímetro de trenzas según especificaciones técnicas adjuntas",
-    "precios": [],
-    "errores": []
-   },
-   "Cámaras de video endoscópicas o grabadoras, adaptadores o accesorios": {
-    "query": "cámaras de video endoscópicas o grabadoras adaptadores o accesorios",
-    "precios": [],
-    "errores": []
-   },
-   "Partes o Accesorios Industriales": {
-    "query": "partes o accesorios industriales",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Pack de Accesorios compatible con  Switch 2",
-      "precio_clp": 18990,
-      "url": "https://www.easy.cl/pack-de-accesorios-compatible-con-switch-2-estuche-rigido-lamina-de-vidrio-acrilico-resistente-mkhwhwp42a/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set De Herramientas 53pcs / Dados / Chicharra 1/4 Accesorios",
-      "precio_clp": 34990,
-      "url": "https://www.easy.cl/set-de-herramientas-53pcs-dados-chicharra-14-accesorios-mklc0sihnq/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Panel organizador de Herramientas ranurado 75 x 35 cm",
-      "precio_clp": 33900,
-      "url": "https://www.easy.cl/panel-organizador-de-herramientas-ranurado-75-x-35-cm-mko7sxz62b/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Kit Mantenimiento De Bicicleta",
-      "precio_clp": 15960,
-      "url": "https://www.easy.cl/kit-mantenimiento-de-bicicleta-mksx3lutzc/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set Mate Bolso Matero Neopreno + Mate Y Bombilla Zaino",
-      "precio_clp": 19980,
-      "url": "https://www.easy.cl/set-mate-bolso-matero-neopreno-mate-y-bombilla-zaino-mk1ztgdhvt/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Generadores portátiles": {
-    "query": "generadores portátiles",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "1422051-373-COT26": {
   "codigo": "1422051-373-COT26",
   "demo": false,
@@ -3046,70 +2878,10 @@
   },
   "mejor_cotizacion_neta": null
  },
- "2494-340-COT26": {
-  "codigo": "2494-340-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
-  "fecha_cierre": "2026-12-06 12:00",
-  "veredicto": "NO RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 60105505,
-    "nombre": "Materiales educativos de decoración o mobiliario del hogar",
-    "descripcion": "1000 guirnalda verde canadiense 2.7",
-    "cantidad": 1000.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Materiales educativos de decoración o mobiliario del hogar": {
-    "query": "materiales educativos de decoración o mobiliario del hogar",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Ramos tulipanes artificiales decoración hogar",
-      "precio_clp": 9490,
-      "url": "https://www.easy.cl/ramos-tulipanes-artificiales-decoracion-hogar-mkiu62wyhx/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Adorno Decorativo Hogar Regadera",
-      "precio_clp": 18990,
-      "url": "https://www.easy.cl/adorno-decorativo-hogar-con-dise-o-regadera-mkcljskjnq/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Decoración - Amor Felino (Beige)",
-      "precio_clp": 13990,
-      "url": "https://www.easy.cl/decoracion-amor-felino-beige-mknv3ote7h/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Decoracion Navideña  Exterior Arbol Luz Cascada Estrella 350 LED Multicolor",
-      "precio_clp": 16990,
-      "url": "https://www.easy.cl/decoracion-navidena-exterior-arbol-luz-cascada-estrella-350-led-multicolor-mkuiv66n7x/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set De 3 Canastos Organizadores De Hogar De Fibra Natural",
-      "precio_clp": 15657,
-      "url": "https://www.easy.cl/set-de-3-canastos-organizadores-de-hogar-de-fibra-natural-mkocojhzs1/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "4454-907-COT26": {
   "codigo": "4454-907-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-10 10:00",
   "veredicto": "NO RENTABLE",
   "productos": [
@@ -3190,7 +2962,7 @@
  "1533460-133-COT26": {
   "codigo": "1533460-133-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-07 10:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -3243,7 +3015,7 @@
  "1533460-131-COT26": {
   "codigo": "1533460-131-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-07 09:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -3267,7 +3039,7 @@
  "1943-209-COT26": {
   "codigo": "1943-209-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-08 08:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -3303,70 +3075,10 @@
   },
   "mejor_cotizacion_neta": null
  },
- "2731-1351-COT26": {
-  "codigo": "2731-1351-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
-  "fecha_cierre": "2026-12-05 21:50",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 80141607,
-    "nombre": "Producción de eventos",
-    "descripcion": "SERVICIO DE PRODUCCIÓN TECNICA, segun especificaciones tecnicas descritas en Anexo N°1 adjunto.",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Producción de eventos": {
-    "query": "producción de eventos",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Humo Y Luces 600w Para Fiestas Eventos",
-      "precio_clp": 53990,
-      "url": "https://www.easy.cl/maquina-de-humo-y-luces-600w-para-fiestas-eventos-mkg9ro43as/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Verde Menta",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-verde-menta-mkhux45j4t/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Vinilo Adhesivo Dorado Espejo Decorativo 1 Mt X 30 Cm",
-      "precio_clp": 3990,
-      "url": "https://www.easy.cl/vinilo-adhesivo-dorado-espejo-decorativo-1-mt-x-30-cm-mkt0w62gbv/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Rosada",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-rosada-mkuv73nybj/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Hielo Portatil Haxly Gelo 12 Kg 24h Hielo En 8min",
-      "precio_clp": 139990,
-      "url": "https://www.easy.cl/maquina-de-hielo-portatil-haxly-gelo-12-kg-24h-hielo-en-8min-mk5hzr7jx8/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "696228-129-COT26": {
   "codigo": "696228-129-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-07 15:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -3426,8 +3138,8 @@
  "1057491-2195-COT26": {
   "codigo": "1057491-2195-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
-  "fecha_cierre": "2026-12-05 20:05",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 12:30",
   "veredicto": "SIN DATOS",
   "productos": [
    {
@@ -3471,8 +3183,8 @@
  "1057491-2194-COT26": {
   "codigo": "1057491-2194-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
-  "fecha_cierre": "2026-12-05 20:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 12:30",
   "veredicto": "SIN DATOS",
   "productos": [
    {
@@ -3502,7 +3214,7 @@
  "2404-806-COT26": {
   "codigo": "2404-806-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-09 08:00",
   "veredicto": "NO RENTABLE",
   "productos": [
@@ -3667,7 +3379,7 @@
  "2423-50-COT26": {
   "codigo": "2423-50-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-09 09:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -3691,7 +3403,7 @@
  "3268-908-COT26": {
   "codigo": "3268-908-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-07 14:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -4008,9 +3720,9 @@
      },
      {
       "fuente": "easy",
-      "titulo": "Brocas Metal 25,0 mm HSS Cono Morse Maykestag",
-      "precio_clp": 122500,
-      "url": "https://www.easy.cl/brocas-metal-250-mm-hss-cono-morse-maykestag-mkxwxk791f/p",
+      "titulo": "Brocas Metal 27,0 mm HSS Cono Morse Maykestag",
+      "precio_clp": 137500,
+      "url": "https://www.easy.cl/brocas-metal-270-mm-hss-cono-morse-maykestag-mkz3xyy3oy/p",
       "disponible": true
      }
     ],
@@ -4104,7 +3816,7 @@
  "2446-1237-COT26": {
   "codigo": "2446-1237-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
   "fecha_cierre": "2026-12-07 08:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -5790,165 +5502,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "2731-1350-COT26": {
-  "codigo": "2731-1350-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
-  "fecha_cierre": "2026-12-05 18:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 80141607,
-    "nombre": "Producción de eventos",
-    "descripcion": "SERVICIO DE PRODUCCIÓN TECNICA, segun especificaciones tecnicas descritas en Anexo N°1 adjunto.",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Producción de eventos": {
-    "query": "producción de eventos",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Humo Y Luces 600w Para Fiestas Eventos",
-      "precio_clp": 53990,
-      "url": "https://www.easy.cl/maquina-de-humo-y-luces-600w-para-fiestas-eventos-mkg9ro43as/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Verde Menta",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-verde-menta-mkhux45j4t/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Vinilo Adhesivo Dorado Espejo Decorativo 1 Mt X 30 Cm",
-      "precio_clp": 3990,
-      "url": "https://www.easy.cl/vinilo-adhesivo-dorado-espejo-decorativo-1-mt-x-30-cm-mkt0w62gbv/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Rosada",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-rosada-mkuv73nybj/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Hielo Portatil Haxly Gelo 12 Kg 24h Hielo En 8min",
-      "precio_clp": 139990,
-      "url": "https://www.easy.cl/maquina-de-hielo-portatil-haxly-gelo-12-kg-24h-hielo-en-8min-mk5hzr7jx8/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "5067-3196-COT26": {
-  "codigo": "5067-3196-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
-  "fecha_cierre": "2026-12-05 18:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 43211503,
-    "nombre": "Notebook, laptop o computador portátil excepto Tablet PC",
-    "descripcion": "MacBook Air 13.6\" Chip M5 10n CPU 8n GPU 16gb RAM 512gb SSD Apple TipoMacbook o equivalente\nNúcleos del procesador Deca core Memoria RAM 16GB Capacidad de almacenamiento 512\nGB Tipo de GPU Integrada Cuenta con bluetooth Sí Puertos USB C 2 Sistema operativo Mac\nOs Tamaño de la pantalla 13 Duración de la batería (hrs) 18 Horas Dimensiones 1.13x30.41\ncm alto 1,13 cm Ancho 30,41 cm Pantalla touch No Características de la pantalla Retina\nRequiere IMEI No Cantidad de puertos USB 2, producto nuevo",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 43211507,
-    "nombre": "Computadores de escritorio",
-    "descripcion": "Lenovo ThinkCentre Neo 50a 24 Gen 4 AIO 23.8\" FHD i7-13700H 16GB DDR5 1TB SSD Wi-Fi 6 BT Cámara 5 MP Win 11, o equivalente Característica Detalle Part Number 12K9005YCS Modelo ThinkCentre Neo 50a 24 Gen 4 (All-in-One) Pantalla 23,8\" FHD (1920×1080), panel WVA\nProcesador Intel Core i7-13700H Memoria RAM 16 GB DDR5 5200 MHz Almacenamiento 1 TB\nSSD M.2 2280 PCIe NVMe Gráficos Intel UHD Graphics (integrados) Cámara / Micrófonos\ngarantia mínima 1 año, detalles completos en doc. adjunto.",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 43211902,
-    "nombre": "Monitores o pantallas de visualización en cristal líquido (LCD)",
-    "descripcion": "Pantallas Samsung 27 Odyssey G5 G50f Qhd 180hz Monitor Gamer Resolución QHD de 2560 x 1440 píxeles, o equivalente permite visualizar mayor detalle en entornos gráficos y de trabajo\nintenso. Frecuencia de actualización de 180 Hz con tiempo de respuesta de 1 ms para actualizar fotogramas con alta precisión. Tecnología IPS con ángulo de visión de 178 grados\nque mantiene la fidelidad del color desde distintas posiciones. Soporte con ajuste de altura de\n105 mm Det. compl en doc. adjunto.",
-    "cantidad": 7.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Notebook, laptop o computador portátil excepto Tablet PC": {
-    "query": "notebook laptop o computador portátil excepto tablet pc",
-    "precios": [],
-    "errores": []
-   },
-   "Computadores de escritorio": {
-    "query": "computadores de escritorio",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Escritorio Gamer Premium 140x60 cm Reforzado Tablero 32 mm Acero Home Office",
-      "precio_clp": 109990,
-      "url": "https://www.easy.cl/escritorio-gamer-premium-140x60-cm-reforzado-tablero-32-mm-acero-40x40-home-office-mk2p8zppqa/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Mouse Slim Bluetooth Samsung Color Plateado",
-      "precio_clp": 37990,
-      "url": "https://www.easy.cl/mouse-slim-bluetooth-samsung-color-plateado-mkz6oux7do/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Monitor 17 VGA Reacondicionado HP Dell Samsung Sony y Otras Marcas REACONDICIONADOS",
-      "precio_clp": 19990,
-      "url": "https://www.easy.cl/monitor-17-vga-reacondicionado-hp-dell-samsung-sony-y-otras-marcas-reacondicionados-mkgkqwv41k/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Mouse Inalambrico Transparente Bluetooth Usb Silencioso Pc",
-      "precio_clp": 17000,
-      "url": "https://www.easy.cl/mouse-inalambrico-transparente-bluetooth-usb-silencioso-pc-mkhxg755j2/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Mouse Inalámbrico Compacto 2.4g Trabajo Estudio Viaje Usb",
-      "precio_clp": 12000,
-      "url": "https://www.easy.cl/mouse-inalambrico-compacto-24g-trabajo-estudio-viaje-usb-mk4lk5tarv/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Monitores o pantallas de visualización en cristal líquido (LCD)": {
-    "query": "monitores o pantallas de visualización en cristal líquido lcd",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Monitor AOC 27in LED FHD IPS 75Hz 4ms AdaptiveSync Vesa HDMI",
-      "precio_clp": 113990,
-      "url": "https://www.easy.cl/monitor-aoc-27in-led-fhd-ips-75hz-4ms-adaptivesync-vesa-hdmi-mkvc1xv982/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Monitor AOC 22E2HM 22 Pulgadas Full HD VA 75Hz 4ms HDMI VGA VESA",
-      "precio_clp": 149990,
-      "url": "https://www.easy.cl/monitor-aoc-22e2hm-22-pulgadas-full-hd-va-75hz-4ms-hdmi-vga-vesa-mk3mkvm4dk/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "1499887-133-COT26": {
   "codigo": "1499887-133-COT26",
   "demo": false,
@@ -6008,58 +5561,1987 @@
   },
   "mejor_cotizacion_neta": null
  },
- "1492433-46-COT26": {
-  "codigo": "1492433-46-COT26",
+ "3517-292-COT26": {
+  "codigo": "3517-292-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-05T14:28:23+00:00",
-  "fecha_cierre": "2026-12-05 18:00",
-  "veredicto": "RENTABLE",
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-09 13:30",
+  "veredicto": "SIN DATOS",
   "productos": [
    {
-    "codigo_producto": 72102401,
-    "nombre": "Servicios de pintura de exteriores",
-    "descripcion": "Se requiere contratar el servicio de preparación de superficies y pintura exterior de la oficina de la Dirección Regional de Los Lagos, ubicada en Cristóbal Colón N°486, Puerto Montt, incluyendo muros, aleros, tapacanes, protecciones metálicas y revestimiento de siding de madera, en relacion a los TDR, EETT y itemizado adjunto.",
+    "codigo_producto": 52131501,
+    "nombre": "Cortinas",
+    "descripcion": "Se requiere la compra de la fabricación e instalación de 34 cortinas metálicas a la medida para la Posta y Casa del Tens en sector rural de Aniñir, con la finalidad de proteger el patrimonio fiscal millonario que se invirtió en la construcción de la Posta Nueva. Según solicitud de compra y especificaciones técnicas.",
+    "cantidad": 1.0,
+    "unidad": "PK"
+   }
+  ],
+  "resultados_precio": {
+   "Cortinas": {
+    "query": "cortinas se requiere la compra de la fabricación e instalación de 34 cortinas metálicas a la medida para la posta y casa del tens en sector rural de aniñir con la finalidad de proteger el patrimonio fiscal millonario que se invirtió en la construcción de la posta nueva según solicitud de compra y especificaciones técnicas",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1875-50-COT26": {
+  "codigo": "1875-50-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-10 08:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 93141702,
+    "nombre": "Servicios de promoción cultural",
+    "descripcion": "Servicios de Apoyo y Fortalecimiento de eventos turísticos en la Región de Los Ríos.  Detalle en archivos adjuntos",
     "cantidad": 1.0,
     "unidad": "EA"
    }
   ],
   "resultados_precio": {
-   "Servicios de pintura de exteriores": {
-    "query": "servicios de pintura de exteriores",
+   "Servicios de promoción cultural": {
+    "query": "servicios de promoción cultural",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "4232-77-COT26": {
+  "codigo": "4232-77-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 11:30",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 72102602,
+    "nombre": "Instalación de ventanas, puertas o accesorios",
+    "descripcion": "01 SERVICIO DE MANTENCIÓN Y REPARACIÓN, CONFORME A ESPECIFICACIONES TECNICAS",
+    "cantidad": 1.0,
+    "unidad": "000"
+   }
+  ],
+  "resultados_precio": {
+   "Instalación de ventanas, puertas o accesorios": {
+    "query": "instalación de ventanas puertas o accesorios",
     "precios": [
      {
       "fuente": "easy",
-      "titulo": "Pintura Spray Ultra Cover 2X Negro Mate 340 g Rust-Oleum",
-      "precio_clp": 8890,
-      "url": "https://www.easy.cl/pintura-spray-ultra-cover-2x-negro-mate-340-g-rust-oleum-mkkolxbur6/p",
+      "titulo": "Aislante térmico para puertas y ventanas 90 cm - 1 unidad",
+      "precio_clp": 2990,
+      "url": "https://www.easy.cl/aislante-termico-para-puertas-y-ventanas-90-cm-1-unidad-mk930x1qv4/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Pistola Pulverizadora de Pintura Nappo",
+      "titulo": "Sensor Magnetico Ezviz Puertas y Ventanas T2C con Alarma",
+      "precio_clp": 16990,
+      "url": "https://www.easy.cl/sensor-magnetico-ezviz-puertas-y-ventanas-t2c-con-alarma-mkupqxi1c1/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Espuma Expansiva Poliuretano Uso General 320 g Tekbond",
+      "precio_clp": 5993,
+      "url": "https://www.easy.cl/espuma-expansiva-poliuretano-uso-general-320-g-tekbond-mkyqfzorad/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Set 2 Adornos Navideños Para Puertas Cascanueces 78 Cm",
+      "precio_clp": 13990,
+      "url": "https://www.easy.cl/set-2-adornos-navidenos-para-puertas-cascanueces-78-cm-mkyep9ym7i/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Adorno Colgante Navideño Diseño Surtido Para Puertas 78 Cm",
+      "precio_clp": 8990,
+      "url": "https://www.easy.cl/adorno-colgante-navideno-diseno-surtido-para-puertas-78-cm-mkk7mgrzfm/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "3947-719-COT26": {
+  "codigo": "3947-719-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 10:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 25101901,
+    "nombre": "Tractores agrícolas",
+    "descripcion": "Arriendo de tractor similar a modelo Landini Dercomaq Powerfarm o New Holland con rastra de un mínimo de 19 discos. Servicio de arriendo por 15 días hábiles con 9 horas de trabajo diario, distribuidos de lunes a sábado. Oferta debe considerar traslado de tractor en sectores rurales de la comuna, previa coordinación enviada al oferente una vez enviada la orden de compra. Se solicita adjuntar oferta con documentos del tractor y contacto del proveedor.",
+    "cantidad": 1.0,
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Tractores agrícolas": {
+    "query": "tractores agrícolas",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Fumigador Nebulizador 500 L 40-50 HP 3WFX-500 Mejorado Giovacchino",
+      "precio_clp": 2450000,
+      "url": "https://www.easy.cl/fumigador-nebulizador-pulverizador-500l-40a50hp-tractor-giovacchino-mkqyzwj72n/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1057491-2213-COT26": {
+  "codigo": "1057491-2213-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 12:30",
+  "veredicto": "NO RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "207-0244\tTELA DE PAPEL MICROPORE BLANCO 5 CM X 9.1 METROS\n\nDESPACHO EN DOS PARCIALIDADES\nnov-dic",
+    "cantidad": 780.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "210-0004\tELECTRODOS MONITORIZACION PEDIÁTRICOS DE LARGA DURACIÓN 2248 UD(VERDE)\nDESPACHO EN DOS PARCIALIDADES\nnov-dic",
+    "cantidad": 12000.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "206-0106\tSTERI-STRIP 6 X 3.8 CM CD-1542 VERDE\nDESPACHO EN DOS PARCIALIDADES\nnov-dic",
+    "cantidad": 600.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "206-0341\tTEGADERM 6 X 10 X 50 3584PAD CJ* 50 UNIDADES\nDESPACHO EN DOS PARCIALIDADES\nnov-dic",
+    "cantidad": 1100.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "206-0277\tPARCHE 15 CM X 20 CM. TIPO LEUKOMED \nDESPACHO EN DOS PARCIALIDADES\nnov-dic",
+    "cantidad": 500.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "206-0339\tTEGADERM 9 X 25 CM 3591 PAD / PARCHE/CAJA 25 PARCHES\nDESPACHO EN DOS PARCIALIDADES",
+    "cantidad": 150.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "205-0003\tLAPIZ CODMAN CD-431030\nDESPACHO EN DOS PARCIALIDADES",
+    "cantidad": 200.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "206-0283\tTEJIDO TUBULAR 20 CM ROLLO X 25 M",
+    "cantidad": 8.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "207-0305\tTELA DE PAPEL MICROPORE PIEL 1.3 CM X 9.1 METROS",
+    "cantidad": 96.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42311526,
+    "nombre": "Vendajes de apósitos",
+    "descripcion": "206-0279\tTEGADERM IV 7 X 8.5 CJ X 100 UD CD-1683",
+    "cantidad": 400.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Vendajes de apósitos": {
+    "query": "vendajes de apósitos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Protector De Yeso Brazo Completo Adulto 100% Impermeable",
+      "precio_clp": 13290,
+      "url": "https://www.easy.cl/protector-de-yeso-brazo-completo-adulto-100-impermeable-mk10d2y4x9/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Protector De Yeso Antebrazo Completo Adulto 100% Impermeable",
+      "precio_clp": 10980,
+      "url": "https://www.easy.cl/protector-de-yeso-antebrazo-completo-adulto-100-impermeable-mk1b1ro4ew/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Bota Protector Impermeable Yeso Y Venda De Pierna Corta Ba o",
+      "precio_clp": 15990,
+      "url": "https://www.easy.cl/bota-protector-impermeable-yeso-y-venda-de-pierna-corta-ba-o-mk7xgg2ig8/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Botiquín Primeros Auxilios 10 personas",
+      "precio_clp": 9192,
+      "url": "https://www.easy.cl/botiquin-primeros-auxilios-10-personas-mkqdwf3qxd/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Botiquín Primeros Auxilios 100 Personas",
+      "precio_clp": 93900,
+      "url": "https://www.easy.cl/botiquin-primeros-auxilios-100-personas-mk6mpod1nv/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "3179-350-COT26": {
+  "codigo": "3179-350-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-09 12:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 44103103,
+    "nombre": "Tóner",
+    "descripcion": "TÓNER PARA IMPRESORAS ORIGINALES, SEGÚN ANEXO N°1 DE \"REQUERIMIENTOS TÉCNICOS\".",
+    "cantidad": 44.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Tóner": {
+    "query": "tóner tóner para impresoras originales según anexo n 1 de requerimientos técnicos",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1039-185-COT26": {
+  "codigo": "1039-185-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-10 10:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 49181501,
+    "nombre": "Mesas de pool",
+    "descripcion": "Doce (12) unidades de mesas multijuego 3 en 1 (Pool, Tenis de Mesa y Mesa de Reunión/Comedor)",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Mesas de pool": {
+    "query": "mesas de pool",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1057539-5366-COT26": {
+  "codigo": "1057539-5366-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 10:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42295451,
+    "nombre": "Kits de preparación quirúrgica",
+    "descripcion": "6 kit customisazado pra cirugia cardica, degún detalle adjunto. Se solcita proveedor adjuntar detalle de kit.",
+    "cantidad": 6.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Kits de preparación quirúrgica": {
+    "query": "kits de preparación quirúrgica",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1057539-5365-COT26": {
+  "codigo": "1057539-5365-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 10:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42312201,
+    "nombre": "Sutura",
+    "descripcion": "KIT SUTURAS PARA CIRUGIA CARDIACA incluye: Seda 0, 10x 75 cms ligadura; Sutura trenzada absorbible 0; Sutura trenzada absorbible 3-0; Sutura sintética absorbible monofilamento 3-0; Seda 2-0; Polipropileno 3-0; Polipropileno 4-0; Polipropileno 4-0; Polipropileno 5-0; Polipropileno 6-0; Polipropileno 7-0; Cera hueso; Hilo marcapaso epicárdico. clips vasculares small y medium alambre sutura acero esternal n°5;hemostáticos absorbibles de celulosa; Adhesivo biológico para piel.",
+    "cantidad": 7.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Sutura": {
+    "query": "sutura kit suturas para cirugia cardiaca incluye seda 0 10x 75 cms ligadura sutura trenzada absorbible 0 sutura trenzada absorbible 3 0 sutura sintética absorbible monofilamento 3 0 seda 2 0 polipropileno 3 0 polipropileno 4 0 polipropileno 4 0 polipropileno 5 0 polipropileno 6 0 polipropileno 7 0 cera hueso hilo marcapaso epicárdico clips vasculares small y medium alambre sutura acero esternal n 5 hemostáticos absorbibles de celulosa adhesivo biológico para piel",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1233623-1288-COT26": {
+  "codigo": "1233623-1288-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 12:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 26121607,
+    "nombre": "Cable de fibra óptica",
+    "descripcion": "02 ROLLOS DE 200 mt LC-LC MONO MODO SM DUPLEX JUMPER FIBRA 3.0MM 9/125UM",
+    "cantidad": 2.0,
+    "unidad": "MTR"
+   },
+   {
+    "codigo_producto": 43201553,
+    "nombre": "Transceptores y convertidores de soporte",
+    "descripcion": "03 TP-LINK 1-SFP 1-1000-RJ45 GIGABITE MEDIA CONVERTER L UG-5,5X2-1MM",
+    "cantidad": 3.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43211503,
+    "nombre": "Notebook, laptop o computador portátil excepto Tablet PC",
+    "descripcion": "03 LAPTOP TIPO HP PROBOOK 4G1A",
+    "cantidad": 3.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43212103,
+    "nombre": "Impresoras por sublimación de tinta",
+    "descripcion": "01 IMPRESO SUBLIMACION TIPO EPSON F",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43212110,
+    "nombre": "Impresoras multifunción o multifuncionales",
+    "descripcion": "IMPRESORA MULTIFUNCIONAL ECOTANK A3 A COLOR TIPO EPSON L15150",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 44103105,
+    "nombre": "Cartuchos de tinta",
+    "descripcion": "06 PACKS TINTA EPSON T49M PACK 4 SC-F 570/F170/F571",
+    "cantidad": 6.0,
+    "unidad": "PACK"
+   },
+   {
+    "codigo_producto": 45111609,
+    "nombre": "Proyectores multimedia",
+    "descripcion": "01 PROYECTOR TIPO EPSON POWERLITE E24",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Cable de fibra óptica": {
+    "query": "cable de fibra óptica",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Cable de fibra óptica Ubiquiti MPO-MPO 10 m 12 fibras SM",
+      "precio_clp": 200000,
+      "url": "https://www.easy.cl/cable-de-fibra-optica-ubiquiti-mpo-mpo-10-m-12-fibras-sm-mkobpmz1q2/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Sujeción para cable de fibra óptica 20 cm 3 piezas 17x18 mm",
+      "precio_clp": 6500,
+      "url": "https://www.easy.cl/sujecion-para-cable-de-fibra-optica-20-cm-3-piezas-17x18-mm-mk39c3cjnv/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Peladora Cable Fibra Optica Drop FTTH Alicate Profesional",
+      "precio_clp": 11990,
+      "url": "https://www.easy.cl/peladora-cable-fibra-optica-drop-ftth-alicate-profesional-mko1q5zmya/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cable de fibra óptica Ubiquiti LC-LC 100G 3 m Duplex Monomodo OS2 2 mm",
+      "precio_clp": 18000,
+      "url": "https://www.easy.cl/cable-de-fibra-optica-ubiquiti-lc-lc-100g-3-m-duplex-monomodo-os2-2-mm-mkjqebm0j9/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cable de fibra óptica LC-SC/UPC Monomodo Duplex 1 m 9/125 um 3 mm",
+      "precio_clp": 10500,
+      "url": "https://www.easy.cl/cable-de-fibra-optica-lc-scupc-monomodo-duplex-1-m-9125-um-3-mm-mkwr6zkp34/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Transceptores y convertidores de soporte": {
+    "query": "transceptores y convertidores de soporte",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Convertidor De Medios Ethernet A Fibra ptica 1000 Mbps",
+      "precio_clp": 20990,
+      "url": "https://www.easy.cl/convertidor-de-medios-ethernet-a-fibra-ptica-1000-mbps-mk0j4szbd6/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Notebook, laptop o computador portátil excepto Tablet PC": {
+    "query": "notebook laptop o computador portátil excepto tablet pc",
+    "precios": [],
+    "errores": []
+   },
+   "Impresoras por sublimación de tinta": {
+    "query": "impresoras por sublimación de tinta",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Tinta de Sublimacion Pack de 4 colores",
+      "precio_clp": 62990,
+      "url": "https://www.easy.cl/tinta-de-sublimacion-pack-de-4-colores-mk5yupbfs5/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Tinta Sublimacion x litro compatible con epson",
+      "precio_clp": 25500,
+      "url": "https://www.easy.cl/tinta-sublimacion-x-litro-compatible-con-epson-mk558cm1pw/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Tinta Epson T555 Cyan – Original para Impresoras Epson",
+      "precio_clp": 26990,
+      "url": "https://www.easy.cl/tinta-epson-t555-cyan-original-para-impresoras-epson-mkuo67thv0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Tinta Epson T05B4 Amarilla Para Impresoras C878R C879R",
+      "precio_clp": 309990,
+      "url": "https://www.easy.cl/tinta-epson-t05b4-amarilla-para-impresoras-c878r-c879r-mk5w3w1bn7/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Tinta Epson T05B2 Cian Para Impresoras C878R C879R",
+      "precio_clp": 309990,
+      "url": "https://www.easy.cl/tinta-epson-t05b2-cian-para-impresoras-c878r-c879r-mk1zj2b7sd/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Tinta para Impresora HP 664 Negro",
+      "precio_clp": 17990,
+      "url": "https://www.jumbo.cl/tinta-negra-hp-664/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Impresoras multifunción o multifuncionales": {
+    "query": "impresoras multifunción o multifuncionales",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Hidrolavadora A Vapor Portatil 15 Piezas Multifuncion",
+      "precio_clp": 63990,
+      "url": "https://www.easy.cl/hidrolavadora-a-vapor-portatil-15-piezas-multifuncion-mkofk46squ/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Kit Recarga Toner HP 154A Negro LaserJet",
+      "precio_clp": 19990,
+      "url": "https://www.easy.cl/kit-recarga-toner-hp-154a-negro-laserjet-mkd83lil6h/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Cartuchos de tinta": {
+    "query": "cartuchos de tinta",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Cartuchos de Tinta hp 964 Original Pack",
+      "precio_clp": 173990,
+      "url": "https://www.easy.cl/cartuchos-de-tinta-hp-964-original-pack-mkrc2476cx/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Proyectores multimedia": {
+    "query": "proyectores multimedia",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1431841-1653-COT26": {
+  "codigo": "1431841-1653-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-10 23:59",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 84101704,
+    "nombre": "Servicios de cobranzas",
+    "descripcion": "Servicio de implementación y operación de solución tecnológica para la gestión integral de cobranza administrativa de derechos e ingresos municipales, según condiciones establecidas en términos técnicos de referencia y demás estipulaciones contempladas en documentos adjuntos, por un periodo de tres (3) meses. El monto de la oferta NO podrá superar las 100 UTM.",
+    "cantidad": 1.0,
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de cobranzas": {
+    "query": "servicios de cobranzas",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2674-1086-COT26": {
+  "codigo": "2674-1086-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 17:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 43223108,
+    "nombre": "Componentes y equipo de red de acceso inalámbrico WLAN",
+    "descripcion": "ADQUISICION DE PUNTOS UBIQUITI UNIFI ACCESS POINT U7 LR O EQUIVALENTE, CON SERVICIO DE INSTALACION INCLUIDA. SEGUN ESPECIFICACIONES TECNICAS ADJUNTAS, EL PROVEEDOR DEBE ADJUNTAR COTIZACION DETALLADA DEL PRODUCTO O SERVICIO OFERTADO, DE MANERA OBLIGATORIA.",
+    "cantidad": 25.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Componentes y equipo de red de acceso inalámbrico WLAN": {
+    "query": "componentes y equipo de red de acceso inalámbrico wlan",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Cable De Red Lbn High Speed 10 Metros Blanco",
+      "precio_clp": 5990,
+      "url": "https://www.easy.cl/cable-de-red-lbn-high-speed-10-metros-blanco-mkp7gcuoq5/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Radio Nakamichi Nam5210 ax Android Wifi Bluetooth 10 1",
+      "precio_clp": 136990,
+      "url": "https://www.easy.cl/radio-nakamichi-nam5210-ax-android-wifi-bluetooth-10-1-mkgh91wxyk/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2432-1066-COT26": {
+  "codigo": "2432-1066-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-09 10:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 10191509,
+    "nombre": "Insecticidas",
+    "descripcion": "INSECTICIDAS. TERMINOS DE REFERENCIA EN ARCHIVO ADJUNTO.",
+    "cantidad": 1.0,
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Insecticidas": {
+    "query": "insecticidas",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Ventilador Repelente De Moscas A Pilas Para Mesa Insectos",
+      "precio_clp": 9990,
+      "url": "https://www.easy.cl/ventilador-repelente-de-moscas-a-pilas-para-mesa-insectos-mk52oiof0q/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Espantamocas de Mesa Ventilador Giratorio con Aspas y Pilas",
+      "precio_clp": 14990,
+      "url": "https://www.easy.cl/repelente-de-moscas-para-mesa-ventilador-giratorio-para-espantar-insectos-mk7u1upm3m/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Hormiguicida Tanax 440 cc",
+      "precio_clp": 4090,
+      "url": "https://www.jumbo.cl/insecticida-tanax-aerosol-440-cc-hormiguicida/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Insecticida Tanax Todo Insecto 440 cc",
+      "precio_clp": 3490,
+      "url": "https://www.jumbo.cl/insecticida-tanax-440-cc-mata-insectos-formula-superactiva/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Insecticida Killer Todo Insecto 560 cc",
+      "precio_clp": 3790,
+      "url": "https://www.jumbo.cl/insecticida-todo-insecto-560-ml/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Insecticida Tanax Arañas Aerosol 500 cc",
+      "precio_clp": 3990,
+      "url": "https://www.jumbo.cl/insecticida-tanax-500-cc-mata-aranas-y-baratas/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Repelente Tanax Espiral Citronella",
+      "precio_clp": 1550,
+      "url": "https://www.jumbo.cl/tanax-espiral-repelente-citronella-1976770/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "5326-607-COT26": {
+  "codigo": "5326-607-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 16:41",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "COMPONENTE FEMORAL VANGUARD PS ABIERTO",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "BANDEJA TIBIAL VANGUARD CON VASTAGO",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "INSERTO TIBIAL VANGUARD PRIMARIA PS",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "COMPONENTE PATELAR 3 PINES STD SERIE A",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "CLAVIJAS COMPONENTE FEMORAL VANGUARD",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "CEMENTO OSEO REFOBACIN PLUS 40GR",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "HOJA DE SIERRA",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "SET ROPA DESECHABLE PARA CIRUGIA",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "STERI DRAPE CON YODO  90X60CM",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "KIT PARA LAVADO DE HERIDAS",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "CORCHETERA PIEL 35W",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42294209,
+    "nombre": "Sistemas de instrumentos de fijación de trauma ortopédico",
+    "descripcion": "ESCAFANDRA",
+    "cantidad": 8.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Sistemas de instrumentos de fijación de trauma ortopédico": {
+    "query": "sistemas de instrumentos de fijación de trauma ortopédico",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1417913-312-COT26": {
+  "codigo": "1417913-312-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-09 12:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 30201803,
+    "nombre": "Unidades para contenedores",
+    "descripcion": "Módulo unipersonal confeccionado a medida, autoportante y reubicable, de 150 × 150 × 200 cm referenciales, ventanilla de 150 × 100 cm y mesón de apoyo a 98 cm de altura. Incluye materiales, traslado, descarga, armado, montaje y nivelación, sin anclajes permanentes. Según Bases Técnicas adjuntas.",
+    "cantidad": 1.0,
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Unidades para contenedores": {
+    "query": "unidades para contenedores",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Contenedores reciclaje 5 unidades Rehecho",
+      "precio_clp": 39990,
+      "url": "https://www.easy.cl/contenedores-reciclaje-5-unidades-rehecho-1344948/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Set Contenedores Plástico Mademsa 8 Unidades",
+      "precio_clp": 7990,
+      "url": "https://www.easy.cl/set-contenedores-plastico-mademsa-8-unidades-mkltl1c2h7/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Set Contenedores de Plástico Mademsa 12 Unidades",
+      "precio_clp": 10990,
+      "url": "https://www.easy.cl/set-contenedores-de-plastico-mademsa-12-unidades-mk0vtqkm4w/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Set Contenedores de Plástico Herméticos Fensa 4 Unidades",
+      "precio_clp": 7990,
+      "url": "https://www.easy.cl/set-contenedores-de-plastico-hermeticos-fensa-4-unidades-mkga6oqf71/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Set Contenedores de Plástico Herméticos Fensa 8 Unidades",
+      "precio_clp": 14990,
+      "url": "https://www.easy.cl/set-contenedores-de-plastico-hermeticos-fensa-8-unidades-mkj12tefjc/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1510-259-COT26": {
+  "codigo": "1510-259-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 23:59",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 46191601,
+    "nombre": "Extintores",
+    "descripcion": "Extintores nuevos, fabricados en 2026, verificable en la etiqueta de cada equipo, Todos los extintores, portátiles y rodantes: certificados conforme al D.S. N°44 de 2015 del Ministerio de Economía, Fomento y Turismo y sus modificaciones, Los de polvo químico seco serán ABC y con manómetro; los de CO2, con manguera y difusor; los clase K, de acetato de potasio, Cada equipo se entrega con tarjeta de control y sello numerado. Las cantidades por complejo están en el punto 5.",
+    "cantidad": 57.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Extintores": {
+    "query": "extintores extintores nuevos fabricados en 2026 verificable en la etiqueta de cada equipo todos los extintores portátiles y rodantes certificados conforme al d s n 44 de 2015 del ministerio de economía fomento y turismo y sus modificaciones los de polvo químico seco serán abc y con manómetro los de co2 con manguera y difusor los clase k de acetato de potasio cada equipo se entrega con tarjeta de control y sello numerado las cantidades por complejo están en el punto 5",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1126922-1199-COT26": {
+  "codigo": "1126922-1199-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 15:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "PACK TRAZOS Y LETRAS 2 , MÁS  LOGICA Y NUMEROS 2  EDITORIAL CALIGREAFIX VIENE EN PACK .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 22.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "PACK TRAZOS Y LETRAS 1, MÁS LOGICA Y NUMEROS 1  EDITORIAL CALIGRAFIX VIENEN EN PACK.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 23.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "APRENDIENDO LENGUAJE Y COMUNICACIÓN 2° BÁSICO  EDITORIAL \"MATAQUITO\".Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 30.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "APRENDIENDO MATEMÁTICAS 2° BÁSICO EDITORIAL \"MATAQUITO\".Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 30.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "PACK LENGUAJE PRIMERO BASICO (3 TOMOS) ASTORECA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 20.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "TEXTO ASTORECA MATEMATICAS PRIMERO BÁSICO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 20.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "APRENDO SOLITO, LECTURA COMPRENSIVA 1 TOMO 1 A COLOR , FORMATO 28X22 CM. PAGINAS 100 AUTOR MONICA GUTIERREZ .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 5.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "APRENDO SOLITO, LECTURA COMPRENSIVA 2 TOMO 2 A COLOR, FORMATO 28X22 CM. PAGINAS 100 AUTOR MONICA GUTIERREZ.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 10.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "APRENDO SOLITO. LECTURA COMPRENSIVA 3 TOMO 3 A COLOR, FORMATO 28 X22 CM. PAGINAS 100 AUTOR MONICA GUTIERREZ.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 5.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LIBRO JUGANDO CON LOS SONIDOS 1 .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 15.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LIBRO JUGANDO CON LOS SONIDOS 2 .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 10.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CUADERNILLO COMPRENSIÓN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 10.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CUADERNILLO DE COMPRENSIÓN DE DEPORTES.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 10.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CUADERNILLO INSTRUCCIONES 1.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 15.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CUADERNILLO INSTRUCCIONES 2.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 15.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CUADERNILLO INSTRUCCIONES 3 .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 15.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CUADERNILLO LEYENDAS CHILENAS .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 18.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "ALGO TAN SENCILLO COMO ESTAR CONTIGO - BLUE JEANS.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "ALMENDRA - WON  PYUNG SOHN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "AMANECER EN LA COSECHA DE SUZANNE COLLINS..Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "AMIGA DATE CUENTA - ANDONELLA .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "APOLOGÍA DE SÓCRATES - PLATÓN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "APRENDIENDO A PENSAR - MARCIAL ARREDONDO GUEVARA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "ATLAS VISUAL DEL CUERPO HUMANO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 3.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "BALADA DE PÁJAROS CANTORES Y SERPIENTES DE SUZANNE COLLINS.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CADÁVER EXQUISITO - AGUSTINA BAZTERRICA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CAZADORES DE MICROBIOS - PAUL DE KRUIF.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX CALIBOTS PRE SCHOOL 2.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 14.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CHOQUE DE REYES (CANCION DE HIELO Y FUEGO #2) - GEORGE R.R. MARTIN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "COLECCIÓN COMPLETA DE LA SERIE PERCY JACKSON.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX LÓGICA Y NÚMEROS 2.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 16.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "COMO AGUA PARA CHOCOLATE  - LAURA ESQUIVEL .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "DAN IN LONDON - RICHARD MACANDREW  (EDITORIAL HELBLING READERS).Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "DETECTIVE CONAN  Nº6- GOSHO AOYAMA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "DICCIONARIO ESPAÑOL-INGLÉS INGLÉS-ESPAÑOL ILUSTRADO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 30.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "DICCIONARIO PRÁCTICO DE SINÓNIMOS, ANTÓNIMOS Y PARÓNIMOS.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 30.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX SCRIPT 1º BÁSICO PRIMER SEMESTRE .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "EL HOMBRE EN  BUSCA DE SENTIDO - VIKTOR FRANKL.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "EL PODER DE CREER DE MARÍA PAZ BLANCO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "EL PODER DE QUERERTE DE MARÍA PAZ BLANCO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "EL RATON DE BIBLIOTECA 4 - MIYA KAZUKI.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "EL TÚNEL - ERNESTO SÁBATO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "EN LLAMAS DE SUZANNE COLLINS.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HÁBITOS ATÓMICOS DE JAMES CLEAR.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HAS VENIDO A VIVIR DE DRA. NOELIA SAMARTIN VEIGA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HEARTSTOPPER 1 - ALICE OSEMAN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HEARTSTOPPER 3- ALICE OSEMAN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HEARTSTOPPER 4- ALICE OSEMAN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HEARTSTOPPER 5- ALICE OSEMAN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HIJA NATURAL - NATALIA BERBELAGUA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HISTORIA SECRETA DE CHILE - JORGE BARADIT.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HISTORIA SECRETA DE CHILE 2 - JORGE BARADIT.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "HISTORIA SECRETA DE CHILE 3 - JORGE BARADIT.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "JUUL - GREGIE DE MAEYER.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LA REPUBLICA DEL VINO - MO YAN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LA ULTIMA NIEBLA Y LA AMORTAJADA DE MARIA LUISA BOMBAL .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LA VEGETARIANA -  HAN KANG.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LAS BALADAS DEL AJO - MO YAN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX SCRIPT 1º BÁSICO SEGUNDO SEMESTRE .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LAS VENAS ABIERTAS DE AMÉRICA LATINA - EDUARDO GALEANO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LIBRO ENSAYO SOBRE LA CEGUERA DE JOSÉ SARAMAGO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LIMPIA - ALIA TRABUCCO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LOS GATOS GUERREROS DE ERIN HUNTER.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LOS JUEGOS DEL HAMBRE DE SUZANNE COLLINS.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "LOS TRABAJADORES DE LA MUERTE DE DIAMELA ELTIT.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "MAFALDA, LO MEJOR COLECCIÓN DE CÓMICS QUINO (ESPAÑOL).Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX SCRIPT 2º BASICO .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "MAL DE AMORES DE ÁNGELES MASTRETTA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "MANG NANA Nº7 - A I  Y A Z A W A.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "MANGA HAIKYU!! VOL .23 - HARUICHI FURUDATE.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "MANGA JUJUTSU KAISEN TOMO 22 - GEGE AKUTAMI.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "MATHLAND EL ENIGMA DEL TALISMAN ARITMETICO - PEDRO ANTONIO MARTÍNEZ ORTIZ (GUION) Y SONIA MÜLLER (DIBUJO E ILUSTRACIÓN).Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "MIENTRAS YUBOOH DUERME DE  PAULINA PALACIOS.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "NARUTO Nº6 - MASASHI KISHIMOTO.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "NIEVE NEGRA - CAMILA VALENZUELA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX SCRIPT 3º BÁSICO .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "NO TOQUES A MI MADRE - HERVÉ MESTRON.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "PACK LIBROS HARRY POTTER - EDICIÓN SERIE COMPLETA - J.K. ROWLING.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "PATAS DE PERRO - CARLOS DROGUETT.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "PEQUEÑO LIBRO DEL ESTOICISMO  DE JONAS SALZGEBER. Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "POESÍA REUNIDA - TERESA WILMS MONTT.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "POKEMON SUPER MEGA ULTRA DELUXE GUIA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "POLVO DE HUESOS. ANTOLOGÍA DE ROSABETTY MUÑOZ - KURT FOLCH..Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "SAGA DIVERGENTE (ESTUCHE CON: DIVERGENTE | INSURGENTE | LEAL | CUATRO) DE VERONICA ROTH.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX SCRIPT 4º BÁSICO .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "SANTA MARÍA DE LAS FLORES NEGRAS - HERNÁN RIVERA LETELIER.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "SINSAJO DE SUZANNE COLLINS..Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "TENGO MIEDO TORERO - PEDRO LEMEBEL.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "TENGO UN SECRETO: EL DIARIO DE MERY - BLUE JEANS.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "TEXTO PREPARACIÓN PAES LENGUAJE COMPRENSIÓN LECTORA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "TEXTO PREPARACIÓN PAES MATEMÁTICA M1 M2.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "UNA HISTORIA DE ALMAS GEMELAS 3 - ANASHIN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "UNA HISTORIA DE ALMAS GEMELAS 4 - ANASHIN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "UNA HISTORIA DE ALMAS GEMELAS 5 - ANASHIN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "UNA HISTORIA DE ALMAS GEMELAS 6 - ANASHIN.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "VIOLETA SE FUE A LOS CIELOS - ÁNGEL PARRA.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX SCRIPT 5º BÁSICO .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 16.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX SCRIPT 6º BÁSICO .Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 17.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 55101509,
+    "nombre": "Libros de texto educativos o vocacionales",
+    "descripcion": "CALIGRAFIX TRAZOS Y LETRAS SCRIPT.Según excel adjunto. despacho en establecimiento.",
+    "cantidad": 14.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Libros de texto educativos o vocacionales": {
+    "query": "libros de texto educativos o vocacionales",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2737-868-COT26": {
+  "codigo": "2737-868-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-09 10:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 30102217,
+    "nombre": "Plancha de hormigón",
+    "descripcion": "SE REQUIEREN MEJORAS PARA EL ESTADIO MUNICIPAL, DETALLES EN TTR ADJUNTO, SE SOLICITA COTIZACION FORMAL CON DETALLE DE EL SERVICIO OFERTADO.-",
+    "cantidad": 1.0,
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Plancha de hormigón": {
+    "query": "plancha de hormigón",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Revestimiento Impermeabilizante Acryl Aquaproof 4 KG",
+      "precio_clp": 29590,
+      "url": "https://www.easy.cl/revestimiento-impermeabilizante-acryl-aquaproof-4-kg-mko9icz9xb/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2743-13-COT26": {
+  "codigo": "2743-13-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 18:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 94121513,
+    "nombre": "Servicios de organización y producción de eventos deportivos",
+    "descripcion": "Servicio de Producción con motivo 3° Carnaval Deportivo Angol 2026, para el día 12/12/2026, desde las 18:00 a las 22:00hrs. aprox. Según Especificaciones Técnicas Adjuntas (Marcas de equipos referenciales, pueden ser similares o de superiores características). El oferente deberá detallar claramente los servicios, equipamiento y características técnicas de su oferta. No serán evaluadas aquellas ofertas que se limiten a copiar y pegar las especificaciones técnicas solicitadas.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de organización y producción de eventos deportivos": {
+    "query": "servicios de organización y producción de eventos deportivos",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2724-1158-COT26": {
+  "codigo": "2724-1158-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 11:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 42192210,
+    "nombre": "Sillas de ruedas",
+    "descripcion": "SILLAS DE RUEDAS ELÉCTRICAS, CONFORME A ESPECIFICACIONES DE ANEXO ADJUNTO.",
+    "cantidad": 7.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Sillas de ruedas": {
+    "query": "sillas de ruedas",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Pack 2 Sillas De Ruedas Estándar Asiento Eco",
+      "precio_clp": 194990,
+      "url": "https://www.easy.cl/pack-2-sillas-de-ruedas-estandar-asiento-eco-mkffg8j13p/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pack 2 Sillas De Ruedas Estándar Asiento Nylon",
+      "precio_clp": 194990,
+      "url": "https://www.easy.cl/pack-2-sillas-de-ruedas-estandar-asiento-nylon-mkdhxvec73/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "5 Ruedas Poliuretano Sillas Oficina Reforzadas",
+      "precio_clp": 15990,
+      "url": "https://www.easy.cl/5-ruedas-poliuretano-sillas-oficina-reforzadas-mku080f730/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cojín Antiescaras Stealth Simplicity G",
+      "precio_clp": 132990,
+      "url": "https://www.easy.cl/cojin-antiescaras-stealth-simplicity-g-mkcwooz1ul/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "1 Rueda Delantera Maciza 8x2 (200x50) DMORE",
       "precio_clp": 24990,
-      "url": "https://www.easy.cl/pistola-pulverizadora-de-pintura-nappo-mkk19s3ho6/p",
+      "url": "https://www.easy.cl/1-rueda-delantera-maciza-8x2-200x50-dmore-mkyl5dqfpx/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2682-445-COT26": {
+  "codigo": "2682-445-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 15:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 81141604,
+    "nombre": "Servicios de transporte",
+    "descripcion": "Servicio de transporte de 400 pasajeros en total, distribuidos para los días 10 y 11 de diciembre de 08:00 a 18:30 hrs. Desde Independencia a Peñaflor. Una vez seleccionada la oferta se enviaran las cantidades exactas de pasajeros por día.\nOfertas deben adjuntar fotografías y documentación al día de los buses y conductores disponibles. Ofertas que no adjunten respaldos, serán declaradas inadmisibles.",
+    "cantidad": 1.0,
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de transporte": {
+    "query": "servicios de transporte",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Set De Varillas Para Destapar Alcantarillado, 9 Metros",
+      "precio_clp": 127990,
+      "url": "https://www.easy.cl/set-de-varillas-para-destapar-alcantarillado-9-metros-mkr9mfpdgi/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Pintura Spray Ultra Cover 2X Negro Brillante 340 g",
-      "precio_clp": 8890,
-      "url": "https://www.easy.cl/pintura-spray-ultra-cover-2x-negro-brillante-340-g-mk0vhyx1my/p",
+      "titulo": "Set De Varillas Para Destapar Alcantarillado, 9 Metros",
+      "precio_clp": 74990,
+      "url": "https://www.easy.cl/set-de-varillas-para-destapar-alcantarillado-9-metros-mkm7ynzxpj/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Pintura Spray Ultra Cover 2X Blanco Mate 340 g Rust-Oleum",
-      "precio_clp": 8890,
-      "url": "https://www.easy.cl/pintura-spray-ultra-cover-2x-blanco-mate-340-g-rust-oleum-mkn4k4a9sm/p",
+      "titulo": "Cinta De Tiro 2 Pulgadas X 4m Uso Remolque De Vehículo",
+      "precio_clp": 55990,
+      "url": "https://www.easy.cl/cinta-de-tiro-2-pulgadas-x-4m-uso-remolque-de-vehiculo-mkbbx3wj3p/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Toallas de Microfibra 24\"x16\" Chemical Guys Verde",
+      "titulo": "Cinta De Tiro 2 Pulgadas X 4m Uso Remolque De Vehículo",
+      "precio_clp": 55990,
+      "url": "https://www.easy.cl/cinta-de-tiro-2-pulgadas-x-4m-uso-remolque-de-vehiculo-mkolnibvlp/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Llave 9 en 1 Para Armarios De Control Bahco MK9",
+      "precio_clp": 32990,
+      "url": "https://www.easy.cl/llave-9-en-1-para-armarios-de-control-bahco-mk9-mkd7bfzwfy/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Secador de pelo Philips BHC010",
+      "precio_clp": 15990,
+      "url": "https://www.jumbo.cl/secador-de-pelo-philips-modelo-bhc010-2/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1251954-138-COT26": {
+  "codigo": "1251954-138-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 10:00",
+  "veredicto": "NO RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Provision e instalación nvr32 canales",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Provision e instalación disco duro 6tb",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Provision e instalación camara domo o bullet IP 4 mpx lente fijo",
+    "cantidad": 15.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Provision e instalación camara ptz 2mpx25x",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Provision e instalación camara switch POE 16 bocas",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Provision e instalación cable utp categoria 6",
+    "cantidad": 600.0,
+    "unidad": "MTR"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Canalizaciones metálicas y plásticas",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Ferretería menor,caja,fungibles,accesorios de montaje",
+    "cantidad": 1.0,
+    "unidad": "BX"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Rack de comunicaciones",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Enlace de red punto a puntob",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46171621,
+    "nombre": "Grabadoras de sonido o vídeo de vigilancia",
+    "descripcion": "Televisor 50 pulgadas incluye soporte cable HDMI y montaje",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Grabadoras de sonido o vídeo de vigilancia": {
+    "query": "grabadoras de sonido o vídeo de vigilancia",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Cámara de Seguridad Hikvision Bullet 2MP Audio",
       "precio_clp": 25990,
-      "url": "https://www.easy.cl/toallas-de-microfibra-24x16-chemical-guys-verde-mklak4pmua/p",
+      "url": "https://www.easy.cl/camara-de-seguridad-hikvision-bullet-2mp-audio-mkd0eg1ub3/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Camara IP Wifi Doble Lente de Exterior Full HD App V380",
+      "precio_clp": 49990,
+      "url": "https://www.easy.cl/camara-ip-wifi-doble-lente-de-exterior-full-hd-app-v380-mkqhxzsz58/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "557974-587-COT26": {
+  "codigo": "557974-587-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-06T21:28:35+00:00",
+  "fecha_cierre": "2026-12-07 12:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 42131701,
+    "nombre": "Cobertores para cirugía",
+    "descripcion": "PEDIDO 11958 INCLUYE: AGUJA 19 Y 23G + MONOFILAMENTO + PAÑOS CLINICOS ESTERIL Y FENESTRADO + SACOS DE PAPEL (DETALLE EN ARCHIVO ADJUNTO) EL OFERENTE DEBE COTIZAR LA TOTALIDAD DE LOS PRODUCTOS Y DEBE INCLUIR COTIZACIÓN FORMAL PARA SER ADJUDICADO. ENTREGAR EN RUTA F-50 N°9180, LOS MOLLES, QUILPUÉ, Quilpué, Región de Valparaíso.",
+    "cantidad": 1.0,
+    "unidad": "PACK"
+   },
+   {
+    "codigo_producto": 42281523,
+    "nombre": "Filtro de mangas de esterilización",
+    "descripcion": "PEDIDO 11959 INCLUYE: GUANTES ALTO RIESGO NO ESTERILES LARGOS + MANGA DE PAPEL G MEDICO 15CM, 20CM Y 25CM (DETALLE EN ARCHIVO ADJUNTO) EL OFERENTE DEBE COTIZAR LA TOTALIDAD DE LOS PRODUCTOS Y DEBE INCLUIR COTIZACIÓN FORMAL PARA SER ADJUDICADO. ENTREGAR EN RUTA F-50 N°9180, LOS MOLLES, QUILPUÉ, Quilpué, Región de Valparaíso.",
+    "cantidad": 1.0,
+    "unidad": "PACK"
+   },
+   {
+    "codigo_producto": 42281704,
+    "nombre": "Detergentes o limpiadores de instrumentos",
+    "descripcion": "PEDIDO 11956 INCLUYE: DETERGENTE ENZIMATICO CON ROCIADOR + CAJA PORTAOBJETO CON BISAGRA (DETALLE EN ARCHIVO ADJUNTO) EL OFERENTE DEBE COTIZAR LA TOTALIDAD DE LOS PRODUCTOS Y DEBE INCLUIR COTIZACIÓN FORMAL PARA SER ADJUDICADO. ENTREGAR EN BAQUEDANO #960, QUILPUÉ.",
+    "cantidad": 1.0,
+    "unidad": "PACK"
+   }
+  ],
+  "resultados_precio": {
+   "Cobertores para cirugía": {
+    "query": "cobertores para cirugía",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Abductor De Cadera Para Cirugia-Blunding",
+      "precio_clp": 58600,
+      "url": "https://www.easy.cl/abductor-de-cadera-para-cirugia-blunding-mkhpjgvu6t/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pack 10 Parches De Silicona Para Cicatrices Cesarea Cirugia",
+      "precio_clp": 10990,
+      "url": "https://www.easy.cl/pack-10-parches-de-silicona-para-cicatrices-cesarea-cirugia-mkdco1yh1q/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pack 6 Parches De Silicona Para Cicatrices Cesarea Cirugia",
+      "precio_clp": 8990,
+      "url": "https://www.easy.cl/pack-6-parches-de-silicona-para-cicatrices-cesarea-cirugia-mkbdglwxou/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Bolsas Al Vacío Para Ropa Sabanas Cobertores",
+      "precio_clp": 3990,
+      "url": "https://www.easy.cl/bolsas-al-vacio-para-ropa-sabanas-cobertores-mk5wer3qom/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "cobertores verano colchas 2 plazas",
+      "precio_clp": 87990,
+      "url": "https://www.easy.cl/cobertores-verano-colchas-2-plazas-mktg0gppbe/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Filtro de mangas de esterilización": {
+    "query": "filtro de mangas de esterilización",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Pack X3 Mangas Deportiva Premium Brazos proteccion Filtro Uv",
+      "precio_clp": 3590,
+      "url": "https://www.easy.cl/pack-x3-mangas-deportiva-premium-brazos-proteccion-filtro-uv-mkpzucjvcf/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Detergentes o limpiadores de instrumentos": {
+    "query": "detergentes o limpiadores de instrumentos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Lavadero Fregadero 15 Lts Pvc Reforzado Desague Y Fijacion",
+      "precio_clp": 20481,
+      "url": "https://www.easy.cl/lavadero-fregadero-15-lts-pvc-reforzado-desague-y-fijacion-mkye990dse/p",
       "disponible": true
      }
     ],

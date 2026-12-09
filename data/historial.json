@@ -406,5 +406,22 @@
   "monto_total_disponible": 592935769,
   "monto_rentable": 90683317,
   "utilidad_potencial": 79520449.0
+ },
+ {
+  "demo": false,
+  "fuente": "API Compra Ágil v2 (api2.mercadopublico.cl)",
+  "generado_utc": "2026-12-09T00:17:42+00:00",
+  "ruta_corrida": "data/runs/2026-12-09_0014",
+  "nuevas_analizadas": 294,
+  "reutilizadas": 6,
+  "total": 300,
+  "por_veredicto": {
+   "SIN DATOS": 285,
+   "RENTABLE": 12,
+   "NO RENTABLE": 3
+  },
+  "monto_total_disponible": 677292995,
+  "monto_rentable": 85725100,
+  "utilidad_potencial": 76987846.0
  }
 ]

@@ -54,69 +54,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "1057390-378-COT26": {
-  "codigo": "1057390-378-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-02T15:44:02+00:00",
-  "fecha_cierre": "2026-12-08 12:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 90101603,
-    "nombre": "Servicios de catering",
-    "descripcion": "SERVICIO DE SALUD ARAUCANIA NORTE REQUIERE Servicio de alimentación para jornada de capacitación, Programa Más Salud en Comunidad para 50 personas durante 2 días: 2 desayunos, 4 coffee breaks, 2 almuerzos y 1 cena por persona, con menú saludable y alternativas especiales El servicio deberá considerar alojamiento de 1 noche para los 50 participantes en el mismo recinto, según especificaciones técnicas. Fechas tentativas: 17-18 o 21-22 DE DIC. 2026, PROVEEDOR DEBE FIRMAR TOTALIDAD DE ANEXOs",
-    "cantidad": 1.0,
-    "unidad": "000"
-   }
-  ],
-  "resultados_precio": {
-   "Servicios de catering": {
-    "query": "servicios de catering",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Pack de 4 Bowls Pocillos Porcelana Blanca",
-      "precio_clp": 12990,
-      "url": "https://www.easy.cl/pack-de-4-bowls-pocillos-porcelana-blanca-mku6jofncs/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "625-394-COT26": {
-  "codigo": "625-394-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-03T16:05:14+00:00",
-  "fecha_cierre": "2026-12-08 09:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 83101804,
-    "nombre": "Servicios de transmisión de energía eléctrica",
-    "descripcion": "MANTENIMIENTO PREVENTIVO DEL GRUPO ELECTRÓGENO CATERPILLAR 3406",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 83101804,
-    "nombre": "Servicios de transmisión de energía eléctrica",
-    "descripcion": "MANTENIMIENTO CORRECTIVO: REEMPLAZO DEL TABLERO DE TRANSFERENCIA AUTOMÁTICA (TTA) DEL GRUPO ELECTRÓGENO CATERPILLAR 3406",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Servicios de transmisión de energía eléctrica": {
-    "query": "servicios de transmisión de energía eléctrica",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "1393093-435-COT26": {
   "codigo": "1393093-435-COT26",
   "demo": false,
@@ -345,264 +282,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "1057631-10-COT26": {
-  "codigo": "1057631-10-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-04T14:46:10+00:00",
-  "fecha_cierre": "2026-12-08 09:00",
-  "veredicto": "NO RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 56101507,
-    "nombre": "Estantes para libros",
-    "descripcion": "Librero Montessori 2 Niveles. SEGUN TERMINOS DE REFERENCIAS ADJUNTOS.",
-    "cantidad": 18.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 60102301,
-    "nombre": "Libros de actividades de lectura",
-    "descripcion": "Libro Monstruo de los Colores, de alta calidad, se puede limpiar fácilmente. SEGUN TERMINOS DE REFERENCIAS ADJUNTOS.",
-    "cantidad": 9.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 60141006,
-    "nombre": "Juguetes didácticos",
-    "descripcion": "Libro Sensorial Montessori Interactivo Jirafa. SEGUN TERMINOS DE REFERENCIAS ADJUNTOS.",
-    "cantidad": 45.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 60141006,
-    "nombre": "Juguetes didácticos",
-    "descripcion": "Pack 3 Libros Estimulación Sensorial Bebés, Motessori. SEGUN TERMINOS DE REFERENCIAS ADJUNTOS.",
-    "cantidad": 90.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 60141006,
-    "nombre": "Juguetes didácticos",
-    "descripcion": "Libro Sensorial Y Didáctico Desarrollo Habilidades De Tela Color Azul. SEGUN TERMINOS DE REFERENCIAS ADJUNTOS.",
-    "cantidad": 90.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 60141006,
-    "nombre": "Juguetes didácticos",
-    "descripcion": "Libro de Actividades Montessori. SEGUN TERMINOS DE REFERENCIAS ADJUNTOS.",
-    "cantidad": 90.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 60141006,
-    "nombre": "Juguetes didácticos",
-    "descripcion": "Libro Sensorial Montessori Didáctico Infantil Motricidad. SEGUN TERMINOS DE REFERENCIAS ADJUNTOS.",
-    "cantidad": 27.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Estantes para libros": {
-    "query": "estantes para libros",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "BIBLIOTECA CON 10 ESTANTES FM-013O CAFÉ OSCURO",
-      "precio_clp": 181990,
-      "url": "https://www.easy.cl/biblioteca-con-10-estantes-fm-013o-cafe-oscuro-mk3b7t02kx/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Biblioteca Giratoria Librero Organizador Libros Alto 160cm",
-      "precio_clp": 62990,
-      "url": "https://www.easy.cl/biblioteca-giratoria-librero-organizador-libros-alto-160cm-mkobw6c19z/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Biblioteca Giratoria Librero Organizador Libros Alto 129cm",
-      "precio_clp": 79990,
-      "url": "https://www.easy.cl/biblioteca-giratoria-librero-organizador-libros-alto-129cm-mk0yziu70f/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Figura Decorativa Soporte Para Libros Curvo Beige",
-      "precio_clp": 7990,
-      "url": "https://www.easy.cl/figura-decorativa-soporte-para-libros-curvo-beige-mkz7ylssqr/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Figura Decorativa Soporte Para Libros Curvo Negro",
-      "precio_clp": 7990,
-      "url": "https://www.easy.cl/figura-decorativa-soporte-para-libros-curvo-negro-mku6ei29z3/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Libros de actividades de lectura": {
-    "query": "libros de actividades de lectura",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "MESA MADERA NOTEBOOK SOPORTE LIBROS LECTURA PLEGABLE",
-      "precio_clp": 39990,
-      "url": "https://www.easy.cl/mesa-madera-notebook-soporte-libros-lectura-plegable-mkzylebwwg/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Luz de lectura recargable USB para libros, color negro",
-      "precio_clp": 31990,
-      "url": "https://www.easy.cl/luz-de-lectura-recargable-usb-para-libros-color-negro-mkk2gkynjk/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Mesa madera Notebook soporte libros lectura plegable NW-MA01",
-      "precio_clp": 39990,
-      "url": "https://www.easy.cl/mesa-madera-notebook-soporte-libros-lectura-plegable-nw-ma01-mkjip8sbsz/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Luz Led Para Lectura De Libros Transportable - PuntoStore",
-      "precio_clp": 11890,
-      "url": "https://www.easy.cl/luz-led-para-lectura-de-libros-transportable-puntostore-mk8fj5rykj/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Organizador De Libros Repisa Estante Biblioteca Librero 80cm",
-      "precio_clp": 44990,
-      "url": "https://www.easy.cl/organizador-de-libros-repisa-estante-biblioteca-librero-80cm-blanco-mki55asz7t/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Polar mini diverti libros - Phidal",
-      "precio_clp": 12990,
-      "url": "https://www.jumbo.cl/libro-planeta-polar-mini-diverti-libros-phidal-publishing-1921042/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Hábitos atómicos - James Clear",
-      "precio_clp": 25900,
-      "url": "https://www.jumbo.cl/libro-habitos-atomicos-1955168/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Disney Baby - Stickers en relieve",
-      "precio_clp": 7489,
-      "url": "https://www.jumbo.cl/disney-baby-calcomanias-en-relieve-1976151/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Osito Tito. Safari de dinosaurio - Benji Davies",
-      "precio_clp": 8900,
-      "url": "https://www.jumbo.cl/libro-planeta-osito-tito-safari-de-dinosaurio-benji-davies-1847891/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Osito Tito. ¡Manos a la obra! - Benji Davies",
-      "precio_clp": 8900,
-      "url": "https://www.jumbo.cl/libro-planeta-osito-tito-manos-a-la-obra-benji-davies-1881669/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Juguetes didácticos": {
-    "query": "juguetes didácticos",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Pack 6 Juguetes Didácticos De Madera Para Niños Montessori",
-      "precio_clp": 33000,
-      "url": "https://www.easy.cl/pack-6-juguetes-didacticos-de-madera-para-ninos-montessori-mkp27qwx0r/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Juguete Tren Caminador 5 En 1 Didactico Con Sonidos Rosado Infantil",
-      "precio_clp": 45990,
-      "url": "https://www.easy.cl/juguete-tren-caminador-5-en-1-didactico-con-sonidos-rosado-infantil-mkmy2ggjek/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "5517-607-COT26": {
-  "codigo": "5517-607-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-04T14:46:10+00:00",
-  "fecha_cierre": "2026-12-08 15:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 72102602,
-    "nombre": "Instalación de ventanas, puertas o accesorios",
-    "descripcion": "Servicio de reposición de ventana según ficha técnica adjunta",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Instalación de ventanas, puertas o accesorios": {
-    "query": "instalación de ventanas puertas o accesorios",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Aislante térmico para puertas y ventanas 90 cm - 1 unidad",
-      "precio_clp": 2990,
-      "url": "https://www.easy.cl/aislante-termico-para-puertas-y-ventanas-90-cm-1-unidad-mk930x1qv4/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Sensor Magnetico Ezviz Puertas y Ventanas T2C con Alarma",
-      "precio_clp": 16990,
-      "url": "https://www.easy.cl/sensor-magnetico-ezviz-puertas-y-ventanas-t2c-con-alarma-mkupqxi1c1/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Espuma Expansiva Poliuretano Uso General 320 g Tekbond",
-      "precio_clp": 5993,
-      "url": "https://www.easy.cl/espuma-expansiva-poliuretano-uso-general-320-g-tekbond-mkyqfzorad/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 2 Adornos Navideños Para Puertas Cascanueces 78 Cm",
-      "precio_clp": 13990,
-      "url": "https://www.easy.cl/set-2-adornos-navidenos-para-puertas-cascanueces-78-cm-mkyep9ym7i/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Adorno Colgante Navideño Diseño Surtido Para Puertas 78 Cm",
-      "precio_clp": 8990,
-      "url": "https://www.easy.cl/adorno-colgante-navideno-diseno-surtido-para-puertas-78-cm-mkk7mgrzfm/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "2737-854-COT26": {
   "codigo": "2737-854-COT26",
   "demo": false,
@@ -799,45 +478,6 @@
       "titulo": "Juguete Tren Caminador 5 En 1 Didactico Con Sonidos Rosado Infantil",
       "precio_clp": 45990,
       "url": "https://www.easy.cl/juguete-tren-caminador-5-en-1-didactico-con-sonidos-rosado-infantil-mkmy2ggjek/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1943-209-COT26": {
-  "codigo": "1943-209-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-06T21:28:35+00:00",
-  "fecha_cierre": "2026-12-08 08:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 30201706,
-    "nombre": "Baños portátiles",
-    "descripcion": "Arriendo por un periodo de 120 días corridos de un carro de arrastre equipado con dos (2) Baños Químicos.\n(VER CARACTERISTICAS MINIMAS REQUERIDAS, CONDICIONES DE ENTREGA/RETIRO EN TERMINOS DE REFERENCIA ADJUNTOS.",
-    "cantidad": 120.0,
-    "unidad": "DAY"
-   }
-  ],
-  "resultados_precio": {
-   "Baños portátiles": {
-    "query": "baños portátiles",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "12 Sobres Gel Solidificante Absorbente Baño Inodoro Portátil Plateado",
-      "precio_clp": 28990,
-      "url": "https://www.easy.cl/12-sobres-gel-solidificante-absorbente-bano-inodoro-portatil-plateado-mk4cpxsmlh/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "12 Sobres Gel Solidificante Absorbente Baño Inodoro Portátil Plateado",
-      "precio_clp": 28990,
-      "url": "https://www.easy.cl/12-sobres-gel-solidificante-absorbente-bano-inodoro-portatil-plateado-mkb37ko6kd/p",
       "disponible": true
      }
     ],
@@ -2666,7 +2306,7 @@
  "1612-88-COT26": {
   "codigo": "1612-88-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
   "fecha_cierre": "2026-12-10 15:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -2955,7 +2595,7 @@
  "1422259-36-COT26": {
   "codigo": "1422259-36-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
   "fecha_cierre": "2026-12-09 13:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -2979,7 +2619,7 @@
  "1263172-3-COT26": {
   "codigo": "1263172-3-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
   "fecha_cierre": "2026-12-09 11:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -3011,7 +2651,7 @@
  "1005498-110-COT26": {
   "codigo": "1005498-110-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
   "fecha_cierre": "2026-12-09 18:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -3132,7 +2772,7 @@
  "2494-349-COT26": {
   "codigo": "2494-349-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
   "fecha_cierre": "2026-12-09 08:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -3199,7 +2839,7 @@
  "2680-392-COT26": {
   "codigo": "2680-392-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
   "fecha_cierre": "2026-12-09 09:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -3297,94 +2937,10 @@
   },
   "mejor_cotizacion_neta": null
  },
- "2731-1364-COT26": {
-  "codigo": "2731-1364-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
-  "fecha_cierre": "2026-12-08 18:30",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 80141607,
-    "nombre": "Producción de eventos",
-    "descripcion": "SERVICIO DE PRODUCCIÓN TECNICA, segun especificaciones tecnicas descritas en Anexo N°1 adjunto.",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Producción de eventos": {
-    "query": "producción de eventos",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Humo Y Luces 600w Para Fiestas Eventos",
-      "precio_clp": 53990,
-      "url": "https://www.easy.cl/maquina-de-humo-y-luces-600w-para-fiestas-eventos-mkg9ro43as/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Vinilo Adhesivo Dorado Espejo Decorativo 1 Mt X 30 Cm",
-      "precio_clp": 3990,
-      "url": "https://www.easy.cl/vinilo-adhesivo-dorado-espejo-decorativo-1-mt-x-30-cm-mkt0w62gbv/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Verde Menta",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-verde-menta-mkhux45j4t/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Rosada",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-rosada-mkuv73nybj/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Hielo Portatil Haxly Gelo 12 Kg 24h Hielo En 8min",
-      "precio_clp": 139990,
-      "url": "https://www.easy.cl/maquina-de-hielo-portatil-haxly-gelo-12-kg-24h-hielo-en-8min-mk5hzr7jx8/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1233623-1294-COT26": {
-  "codigo": "1233623-1294-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
-  "fecha_cierre": "2026-12-08 18:20",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 30221007,
-    "nombre": "Teatro",
-    "descripcion": "4 FUNCIONES DE TEATRO,PARA ALUMNOS DE 5° A 8' BÁSICO. fecha a coordinar con director. objetivo\nabordar y fortalecer los valores de la empatia, el trabajo en equipo, la resolucion de conflictos, esto en 4\nfunciones independientes, una por cada nivel de enseñanza de 5' a 8° básico.",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Teatro": {
-    "query": "teatro 4 funciones de teatro para alumnos de 5 a 8 básico fecha a coordinar con director objetivo abordar y fortalecer los valores de la empatia el trabajo en equipo la resolucion de conflictos esto en 4 funciones independientes una por cada nivel de enseñanza de 5 a 8 básico",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "707419-69-COT26": {
   "codigo": "707419-69-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
   "fecha_cierre": "2026-12-10 15:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -4085,432 +3641,1344 @@
   },
   "mejor_cotizacion_neta": null
  },
- "1080286-254-COT26": {
-  "codigo": "1080286-254-COT26",
+ "1057491-2229-COT26": {
+  "codigo": "1057491-2229-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-08T03:08:27+00:00",
-  "fecha_cierre": "2026-12-08 18:00",
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 16:40",
   "veredicto": "SIN DATOS",
   "productos": [
    {
-    "codigo_producto": 22101610,
-    "nombre": "Distribuidoras de áridos",
-    "descripcion": "Arena gruesa en saco de 25 kg.",
-    "cantidad": 10.0,
-    "unidad": "SA"
+    "codigo_producto": 42221504,
+    "nombre": "Catéteres intravenosos periféricos para uso general",
+    "descripcion": "202-0843\tCATETER POWER PICC LINE 4FR DE 2 LÚMENES CON INTRODUCTOR",
+    "cantidad": 1.0,
+    "unidad": "EA"
    },
    {
-    "codigo_producto": 23231302,
-    "nombre": "Rodillo de fijación",
-    "descripcion": "Rodillo de fijación\tRodillo antigoteo de 23 cm (tipo Kolor o equivalente técnico).",
+    "codigo_producto": 42221504,
+    "nombre": "Catéteres intravenosos periféricos para uso general",
+    "descripcion": "202-0123\tCATETER LOW PROFILE RESERVORIO 10 -12 MM. 5.8 FR (Cod 21-4483-24)",
     "cantidad": 6.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 25172906,
-    "nombre": "Reflectores",
-    "descripcion": "Reflector / proyector LED exterior PRO de 150W, 18.850 lm IP65 (certificado SEC).",
-    "cantidad": 7.0,
+    "codigo_producto": 42221504,
+    "nombre": "Catéteres intravenosos periféricos para uso general",
+    "descripcion": "206-0050\tAGUJA BIOPSIA  15G  MIELOGRAMA(MCN03 MIELO-CAN 15G X 50mm 10-30mm)",
+    "cantidad": 80.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 26121614,
-    "nombre": "Cable de construcción",
-    "descripcion": "Cable eléctrico libre de halógeno H07Z1-K 1x2,5 mm² color verde, rollo 100 m (certificado SEC).",
+    "codigo_producto": 42221504,
+    "nombre": "Catéteres intravenosos periféricos para uso general",
+    "descripcion": "202-0135\tCATETER STANDARD RESERVORIO 14-15 MM 7.8 FR (Cod 21-4455-24)",
+    "cantidad": 4.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 42221504,
+    "nombre": "Catéteres intravenosos periféricos para uso general",
+    "descripcion": "204-0309\tBAJADA PCA EPIDURAL (AMARILLA)",
+    "cantidad": 24.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Catéteres intravenosos periféricos para uso general": {
+    "query": "catéteres intravenosos periféricos para uso general",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "697057-170-COT26": {
+  "codigo": "697057-170-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-11 12:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 72131702,
+    "nombre": "Construcción de obras civiles",
+    "descripcion": "Se requiere la remodelación de 2 áreas a intervenir en el sector norte del 4° piso, donde en uno de los recintos se deberá eliminar un tabique divisorio para conformar 1 sólo recinto, mientras que al otro recinto se le deberá instalar un tabique divisorio que conforme finalmente 2 oficinas.\n\nTodo lo anterior, se realizará en general con tabiquería del tipo metalcon, tabiques a media altura, pintura, luminarias, instalación de puntos de red y trabajos de terminación respectivos.",
     "cantidad": 1.0,
-    "unidad": "EA"
-   },
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Construcción de obras civiles": {
+    "query": "construcción de obras civiles",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Topper De Camiones De Construcción",
+      "precio_clp": 2990,
+      "url": "https://www.easy.cl/topper-de-camiones-de-construccion-mkai8mx6xk/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Topper Camiones De Construcción 7pcs",
+      "precio_clp": 2990,
+      "url": "https://www.easy.cl/topper-camiones-de-construccion-7pcs-mkzsloz9r1/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Canastillo de fierro Alt-355 mm 17x17 cm para poste Hex 23 mm",
+      "precio_clp": 39000,
+      "url": "https://www.easy.cl/canastillo-de-fierro-alt-355-mm-17x17-cm-para-poste-hex-23-mm-mku292xmn0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Canastillo de fierro Alt-590 mm 18x18 cm para poste Hex 23 mm",
+      "precio_clp": 46500,
+      "url": "https://www.easy.cl/canastillo-de-fierro-alt-590-mm-18x18-cm-para-poste-hex-23-mm-mkwg7s39u5/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "BOMBA SUMERGIBLE DRENAJE TSURUMI HSZ2.4S-50 | 0,5 HP, DESCARGA 2' | LODERA | AGUA TURBIA",
+      "precio_clp": 689900,
+      "url": "https://www.easy.cl/bomba-sumergible-drenaje-tsurumi-hsz24s-50-05-hp-descarga-2-lodera-agua-turbia-mkva2yog2z/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1224957-775-COT26": {
+  "codigo": "1224957-775-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 14:30",
+  "veredicto": "SIN DATOS",
+  "productos": [
    {
-    "codigo_producto": 26121614,
-    "nombre": "Cable de construcción",
-    "descripcion": "Cable eléctrico libre de halógeno H07Z1-K 1x2,5 mm² color rojo, rollo 100 m (certificado SEC).",
+    "codigo_producto": 42251503,
+    "nombre": "Juegos terapéuticos",
+    "descripcion": "Ofertar detalladamente la totalidad de insumos del TDR adjunto",
     "cantidad": 1.0,
-    "unidad": "EA"
-   },
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Juegos terapéuticos": {
+    "query": "juegos terapéuticos",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "875646-2990-COT26": {
+  "codigo": "875646-2990-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 13:40",
+  "veredicto": "RENTABLE",
+  "productos": [
    {
-    "codigo_producto": 26121614,
-    "nombre": "Cable de construcción",
-    "descripcion": "Cable eléctrico libre de halógeno H07Z1-K 1x2,5 mm² color blanco, rollo 100 m (certificado SEC).",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 27112801,
-    "nombre": "Brocas",
-    "descripcion": "Brocas\tBroca multipropósito de 3 mm.",
+    "codigo_producto": 42291620,
+    "nombre": "Trocares quirúrgicos para uso general o accesorios",
+    "descripcion": "VAINA PRESURIZADA 12 A 24 FR x 33 y 45 cm. Vaina hidrofílica; material acero inoxidable y PTFE; Debe poseer válvula siliconada con membrana interna de PTFE (obligatorio); Debe minimizar la pérdida de sangre durante la inserción de dispositivos endovascul",
     "cantidad": 6.0,
     "unidad": "EA"
-   },
+   }
+  ],
+  "resultados_precio": {
+   "Trocares quirúrgicos para uso general o accesorios": {
+    "query": "trocares quirúrgicos para uso general o accesorios",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Juego Accesorios para Minitorno 73 Piezas Total",
+      "precio_clp": 5592,
+      "url": "https://www.easy.cl/juego-accesorios-para-minitorno-73-piezas-total-mkcf3zi5vy/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Secador De Cabello Profesional 18187 Con Accesorios 3500w",
+      "precio_clp": 17990,
+      "url": "https://www.easy.cl/secador-de-cabello-profesional-18187-con-accesorios-3500w-mk051vwaab/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Kit Taladro y Esmeril Angular MÁS Accesorios",
+      "precio_clp": 34990,
+      "url": "https://www.easy.cl/kit-taladro-y-esmeril-angular-mas-accesorios-mknqqon60y/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Kit De Herramientas 40 Piezas Completo Full Accesorios",
+      "precio_clp": 33990,
+      "url": "https://www.easy.cl/kit-de-herramientas-40-piezas-completo-full-accesorios-mkdbj936ha/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Kit De Herramientas 40 Piezas Completo Full Accesorios",
+      "precio_clp": 19950,
+      "url": "https://www.easy.cl/kit-de-herramientas-40-piezas-completo-full-accesorios-mkap4nkt7d/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1058024-1917-COT26": {
+  "codigo": "1058024-1917-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 14:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
    {
-    "codigo_producto": 27112801,
-    "nombre": "Brocas",
-    "descripcion": "Brocas, Punta atornillador PH2 hexagonal de 50 mm para impacto.",
-    "cantidad": 10.0,
-    "unidad": "EA"
-   },
+    "codigo_producto": 51142106,
+    "nombre": "Ibuprofeno",
+    "descripcion": "511-0104 ZUCLOPENTIXOL 200 MG/ML SOLUCION INYECTABLE",
+    "cantidad": 160.0,
+    "unidad": "AMP"
+   }
+  ],
+  "resultados_precio": {
+   "Ibuprofeno": {
+    "query": "ibuprofeno 511 0104 zuclopentixol 200 mg ml solucion inyectable",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "3877-674-COT26": {
+  "codigo": "3877-674-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 12:50",
+  "veredicto": "RENTABLE",
+  "productos": [
    {
-    "codigo_producto": 30151602,
-    "nombre": "Planchas de escurrimiento",
-    "descripcion": "Plancha de yeso-cartón borde rebajado (REB) de 10 mm, 1,20 x 2,40 m.",
-    "cantidad": 30.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 30151602,
-    "nombre": "Planchas de escurrimiento",
-    "descripcion": "Plancha de fibrocemento lisa de 6 mm, 1,20 x 2,40 m.",
-    "cantidad": 8.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 30151602,
-    "nombre": "Planchas de escurrimiento",
-    "descripcion": "Plancha de poliestireno expandido (aislapol) de 30 mm, paquete de 20 unidades.",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 30151602,
-    "nombre": "Planchas de escurrimiento",
-    "descripcion": "Plancha de acero recubierto Zinc-Alum AZM150 acanalada de 0,4 mm x 851 x 3.660 mm.",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 30181504,
-    "nombre": "Lavamanos",
-    "descripcion": "Monomando lavatorio bajo cromado con flexibles (tipo línea Vittorio o equivalente técnico).",
-    "cantidad": 5.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 30181505,
-    "nombre": "Taza de WC",
-    "descripcion": "Sanitario completo de dos piezas (taza + estanque) con descarga dual (tipo Zulú o equivalente técnico).",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 30181505,
-    "nombre": "Taza de WC",
-    "descripcion": "Urinario cerámico de muro color blanco con fijaciones (tipo New Campus o equivalente técnico).",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31161508,
-    "nombre": "Tornillos para madera",
-    "descripcion": "Tornillo yeso-cartón punta broca #6 x 1 1/4\", caja de 1.000 unidades.",
-    "cantidad": 3.0,
-    "unidad": "BX"
-   },
-   {
-    "codigo_producto": 31161508,
-    "nombre": "Tornillos para madera",
-    "descripcion": "Tornillo drywall punta fina (CRS) #6 x 1 1/4\", caja de 1.000 unidades.",
-    "cantidad": 3.0,
-    "unidad": "BX"
-   },
-   {
-    "codigo_producto": 31162301,
-    "nombre": "Perfiles de montaje",
-    "descripcion": "Perfil C estructural galvanizado 2x3\" x 0,85 mm x 2,40 m.",
+    "codigo_producto": 30201706,
+    "nombre": "Baños portátiles",
+    "descripcion": "Arriendo 12 baños químicos convencionales con las siguientes características: Fabricación de polietileno de alta densidad. Color: verde, naranjado, celeste, azul o gris. Inodoro químico con tapa, estanque de 200 litros., como mínimo. Papel higiénico Dimensiones: ancho 109 cm,largo 119 cm, alto 234 cm (medidas referenciales)  El servicio debe incluir: Traslados, instalación y desinstalación; mantención diaria, papel higiénico y jabón líquido.Detalle del servicio y periodo en ficha y dex adjunto.",
     "cantidad": 12.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 31162301,
-    "nombre": "Perfiles de montaje",
-    "descripcion": "Perfil C estructural galvanizado 2x3\" x 0,85 mm x 4,00 m. [LÍNEA FALTANTE RECUPERADA]",
-    "cantidad": 14.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31181602,
-    "nombre": "Sellos de caucho",
-    "descripcion": "Sello de cera antifugas con guía para instalación de sanitario.",
+    "codigo_producto": 30201706,
+    "nombre": "Baños portátiles",
+    "descripcion": "Arriendo de 04 baños químicos con accesibilidad universal (con barandas y rampas)con las siguientes características: Fabricado de polietileno de alta densidad Manilla interior de agarre de acero inoxidable, con el fin de favorecer la movilidad y uso del WC  Color: verde, anaranjado, celeste, azul o gris. Inodoro químico con tapa, estanque de 150 litros. Como mínimo. Dimensiones: ancho 155 cm, largo 155 cm, alto 220 cm (medidas referenciales), Detalle del servicio y periodo en ficha y dex adjunto",
     "cantidad": 4.0,
     "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Baños portátiles": {
+    "query": "baños portátiles",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "12 Sobres Gel Solidificante Absorbente Baño Inodoro Portátil Plateado",
+      "precio_clp": 28990,
+      "url": "https://www.easy.cl/12-sobres-gel-solidificante-absorbente-bano-inodoro-portatil-plateado-mk4cpxsmlh/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "12 Sobres Gel Solidificante Absorbente Baño Inodoro Portátil Plateado",
+      "precio_clp": 28990,
+      "url": "https://www.easy.cl/12-sobres-gel-solidificante-absorbente-bano-inodoro-portatil-plateado-mkb37ko6kd/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4987-COT26": {
+  "codigo": "1549-4987-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:45",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42272401,
+    "nombre": "Agujas de toracentesis",
+    "descripcion": "(224-1368) 42272401 AGUJA BLOQUEO NERVIOSO 22G*50MM/DESPACHO PARCIALIZADO",
+    "cantidad": 500.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Agujas de toracentesis": {
+    "query": "agujas de toracentesis",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4986-COT26": {
+  "codigo": "1549-4986-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:30",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42181503,
+    "nombre": "Lubricantes personales o gelatinas del examen",
+    "descripcion": "(224-5041) 42181503 GELITA HEMOSTATICA(LYOSTYPT)",
+    "cantidad": 600.0,
+    "unidad": "SOBR"
+   }
+  ],
+  "resultados_precio": {
+   "Lubricantes personales o gelatinas del examen": {
+    "query": "lubricantes personales o gelatinas del examen",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1428670-150-COT26": {
+  "codigo": "1428670-150-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-11 13:00",
+  "veredicto": "NO RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 44102403,
+    "nombre": "Máquinas de prensa de tarjetas de identificación (ID)",
+    "descripcion": "Credencial Corporativa\nMaterial: Tarjeta de PVC rígido de alta durabilidad\nDimensiones: Norma ISO CR-80 equivalente a 8,56 x 5,4 cm (85,6 x 54 mm), de idéntico tamaño a una tarjeta de crédito, débito o Cédula de Identidad\nEspesor: 0,76 mm\nImpresión: A todo color (CMYK) por ambas caras (frente y dorso), con cobertura del 100% del área\nAcabado superficial: Brillante o mate (con opción de termolaminado o impresión UV directa)\nSe solicita que las credencial vengan con el nombre, Rut, cargo y foto",
+    "cantidad": 1000.0,
+    "unidad": "EA"
    },
    {
-    "codigo_producto": 31201518,
-    "nombre": "Cinta conductor de electricidad",
-    "descripcion": "Cinta aislante eléctrica 175 de 19 mm x 18 m color negro.",
+    "codigo_producto": 44102403,
+    "nombre": "Máquinas de prensa de tarjetas de identificación (ID)",
+    "descripcion": "Porta credencial\nMaterial: Plástico rígido de calidad marcas como Durable o genéricos, referencial\nTamaño compatible: Credenciales estándar tamaño tarjeta de crédito\nVisibilidad: Por doble cara.\nSujeción: Clip giratorio de 360° (doble función vertical/horizontal) o pinza metálica.\nColor: Negro",
+    "cantidad": 1000.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 44102403,
+    "nombre": "Máquinas de prensa de tarjetas de identificación (ID)",
+    "descripcion": "Lanyard\nCinta: Poliéster de alta densidad (Calidad AA) de 20 mm (2 cm) de ancho. Esla medida ideal para que el logo y el nombre de la empresa sean perfectamente legibles a distancia.\nTécnica: Sublimación full color por ambos lados (así el diseño se ve impecable, aunque la cinta se gire).\nTerminal: Mosquetón metálico simple o tipo \"langosta\" de alta resistencia para colgar la porta credencial.\nColor: Negro.\nEl lanyard debe tener el logo institucional para hacerlo más personalizado",
+    "cantidad": 1000.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Máquinas de prensa de tarjetas de identificación (ID)": {
+    "query": "máquinas de prensa de tarjetas de identificación id",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Prensa flores plantas 28x28 cm",
+      "precio_clp": 85990,
+      "url": "https://www.easy.cl/prensa-flores-plantas-28x28-cm-mkbrz7cxd0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Máquina de chapitas 2 en 1 - Colores · Celeste",
+      "precio_clp": 122990,
+      "url": "https://www.easy.cl/maquina-de-chapitas-2-en-1-colores-celeste-mkl7i6zmpv/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Peine De Alzada Guia N 1 3mm Degrade Alzadas Negro",
+      "precio_clp": 6490,
+      "url": "https://www.easy.cl/peine-de-alzada-guia-n-1-3mm-degrade-alzadas-negro-mk6opzv616/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "FONO STEELPRO SAMURAI 501 SNR 26DB ISP PARA CASCO",
+      "precio_clp": 11490,
+      "url": "https://www.easy.cl/fono-steelpro-samurai-501-snr-26db-isp-para-casco-mk6y7fqpe0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Fono Steelpro Zen 7 Cintillo",
+      "precio_clp": 13090,
+      "url": "https://www.easy.cl/fono-steelpro-zen-7-cintillo-mkzp5g1kue/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4985-COT26": {
+  "codigo": "1549-4985-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:30",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42292904,
+    "nombre": "Sutura quirúrgica o agarradores de alambre o productos relacionados",
+    "descripcion": "(223-4010) 42292904 STRATAFIX SYMMETRIC PDS PLUS 1 (45CM)",
+    "cantidad": 204.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Sutura quirúrgica o agarradores de alambre o productos relacionados": {
+    "query": "sutura quirúrgica o agarradores de alambre o productos relacionados",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4984-COT26": {
+  "codigo": "1549-4984-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:30",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42281902,
+    "nombre": "Envolturas parciales o completas de esterilización",
+    "descripcion": "(225-9790) 42281902 IOBAN 60X60 CAMPO QUIRURGICO",
+    "cantidad": 300.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Envolturas parciales o completas de esterilización": {
+    "query": "envolturas parciales o completas de esterilización",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2069-3101-COT26": {
+  "codigo": "2069-3101-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 12:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 51152002,
+    "nombre": "Cloruro de mivacurio",
+    "descripcion": "2200066\tMIVACURIO CLORURO 10 MG/5 ML",
+    "cantidad": 5.0,
+    "unidad": "AMP"
+   }
+  ],
+  "resultados_precio": {
+   "Cloruro de mivacurio": {
+    "query": "cloruro de mivacurio",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2069-3100-COT26": {
+  "codigo": "2069-3100-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 12:00",
+  "veredicto": "NO RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 51171501,
+    "nombre": "Carbonato de calcio",
+    "descripcion": "2140045\tCALCIO CARBONATO 500MG COMPRIMIDO",
+    "cantidad": 49500.0,
+    "unidad": "CMP"
+   }
+  ],
+  "resultados_precio": {
+   "Carbonato de calcio": {
+    "query": "carbonato de calcio",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Hills Hypo Treats Premios para Perros 340gr",
+      "precio_clp": 15990,
+      "url": "https://www.easy.cl/hills-hypo-treats-premios-para-perros-340gr-mk5a0a6mq6/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Hills Z D Gatos 1 8kg Hipoalergenico",
+      "precio_clp": 39990,
+      "url": "https://www.easy.cl/hills-z-d-gatos-1-8kg-hipoalergenico-mku0ow80bp/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4983-COT26": {
+  "codigo": "1549-4983-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42311515,
+    "nombre": "Vendajes hidrocoloides",
+    "descripcion": "(225-7100) 42311515 APOSITO HIDROCOLOIDE 15X15 EXTRA FINO LAMINA/DESPACHO PARCIALIZADO",
+    "cantidad": 1100.0,
+    "unidad": "SOBR"
+   }
+  ],
+  "resultados_precio": {
+   "Vendajes hidrocoloides": {
+    "query": "vendajes hidrocoloides",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4982-COT26": {
+  "codigo": "1549-4982-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42312006,
+    "nombre": "Aplicadores de grapas médicas para uso interno",
+    "descripcion": "(224-9930) 42312006 KIT GASTRECTOMÍA TOTAL LAPAROSCOPICA",
+    "cantidad": 5.0,
+    "unidad": "KIT"
+   }
+  ],
+  "resultados_precio": {
+   "Aplicadores de grapas médicas para uso interno": {
+    "query": "aplicadores de grapas médicas para uso interno",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1057417-4858-COT26": {
+  "codigo": "1057417-4858-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-10 12:00",
+  "veredicto": "NO RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 50111511,
+    "nombre": "Carne de ave o carne congelada",
+    "descripcion": "504-0468 PECHUGA DE POLLO DESHUESADA, MARINADA, CONGELADA, DESPACHO DOS VECES X SEMANA PARA EL MES DE ENERO 2027, SUBIR FICHA CON IMAGEN PARA EVALUACIÓN Y RESOL. SANITARIA DE LOCAL Y VEHÍCULO.",
+    "cantidad": 1320.0,
+    "unidad": "KGM"
+   }
+  ],
+  "resultados_precio": {
+   "Carne de ave o carne congelada": {
+    "query": "carne de ave o carne congelada",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Bravery Iberian Pork Large Medium Adulto Perro 12 Kg",
+      "precio_clp": 83890,
+      "url": "https://www.easy.cl/bravery-iberian-pork-large-medium-adulto-perro-12-kg-mkydkrv6tz/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Fit formula perro adulto 20 kg",
+      "precio_clp": 56990,
+      "url": "https://www.easy.cl/fit-formula-perro-adulto-20-kg-mkoh48tnwg/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Bravery Lamb Large Medium Adulto Perro 12 Kg",
+      "precio_clp": 85790,
+      "url": "https://www.easy.cl/bravery-lamb-large-medium-adulto-perro-12-kg-mk687dix26/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Alimento Bravery Gato Adulto Chicken 7kg",
+      "precio_clp": 62250,
+      "url": "https://www.easy.cl/alimento-bravery-gato-adulto-chicken-7kg-mkinse5lpo/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Alimento Bravery Salmon Super Premium Adulto Perro 12 Kg",
+      "precio_clp": 84990,
+      "url": "https://www.easy.cl/alimento-bravery-salmon-super-premium-adulto-perro-12-kg-mk6ybrgikz/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Carne de Jaiba Premium Congelada 500 g",
+      "precio_clp": 12190,
+      "url": "https://www.jumbo.cl/carna-de-jaiba-congelada-500-g/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Carne Molida Vacuno 4% Grasa Congelada 500 g",
+      "precio_clp": 7090,
+      "url": "https://www.jumbo.cl/carne-molida-de-vacuno-congelada-4-c-and-co-1941140/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Carne Molida Vacuno 10% Grasa Congelada 500 g",
+      "precio_clp": 5290,
+      "url": "https://www.jumbo.cl/carne-molida-vacuno-congelado-10-500-g/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Fideos Instantáneos Traverso para Sopa Sabor Carne 65 g",
+      "precio_clp": 1060,
+      "url": "https://www.jumbo.cl/sopa-instantanea-con-fideos-y-carne-traverso-65-g/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4981-COT26": {
+  "codigo": "1549-4981-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42312006,
+    "nombre": "Aplicadores de grapas médicas para uso interno",
+    "descripcion": "(224-9915) 42312006 KIT HERNIOPLASTIA HIATAL C/MALLA LAPAROSCOPICA/DESPACHO PARCILAIZADO",
+    "cantidad": 5.0,
+    "unidad": "KIT"
+   }
+  ],
+  "resultados_precio": {
+   "Aplicadores de grapas médicas para uso interno": {
+    "query": "aplicadores de grapas médicas para uso interno",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4980-COT26": {
+  "codigo": "1549-4980-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 42312312,
+    "nombre": "Bandejas de cuidado o limpieza cutáneos",
+    "descripcion": "(224-0018) 42312312 PINZA QUIRURGICA SONICISION 5MMM-26CM",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Bandejas de cuidado o limpieza cutáneos": {
+    "query": "bandejas de cuidado o limpieza cutáneos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Arenero Moderno De Entrenamiento Para Gatos - Baño Sanitario",
+      "precio_clp": 78990,
+      "url": "https://www.easy.cl/arenero-moderno-de-entrenamiento-para-gatos-bano-sanitario-mkx5n0nds7/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4979-COT26": {
+  "codigo": "1549-4979-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42312201,
+    "nombre": "Sutura",
+    "descripcion": "(223-9814) 42312201 VICRYL 4/0 C/AG.INCOLORO(J122)/DESPACHO PARCIALIZADO",
+    "cantidad": 3276.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Sutura": {
+    "query": "sutura 223 9814 42312201 vicryl 4 0 c ag incoloro j122 despacho parcializado",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4978-COT26": {
+  "codigo": "1549-4978-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 11:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42312201,
+    "nombre": "Sutura",
+    "descripcion": "(223-9811) 42312201 MONOCRYL PLUS 4/0 PS-2 (MPC496G)/DESPACHO PARCIALIZADO",
+    "cantidad": 864.0,
+    "unidad": "SOBR"
+   }
+  ],
+  "resultados_precio": {
+   "Sutura": {
+    "query": "sutura 223 9814 42312201 vicryl 4 0 c ag incoloro j122 despacho parcializado",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "5702-470-COT26": {
+  "codigo": "5702-470-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 18:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 11101502,
+    "nombre": "Esmeril",
+    "descripcion": "esmeril angular eléctrico 4.5\"",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 12162302,
+    "nombre": "Aceleradores de cemento",
+    "descripcion": "Sika acelerante de fraguado bidón de 4.5 litros.",
+    "cantidad": 3.0,
+    "unidad": "BD"
+   },
+   {
+    "codigo_producto": 13102013,
+    "nombre": "Policarbonato (PC)",
+    "descripcion": "plancha policarbonato alveolar color cobre, 1.05 x 2.9x8mm",
+    "cantidad": 30.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 13111012,
+    "nombre": "Resina de policarbonato",
+    "descripcion": "unión policarbonato alveolar de 8 a 10mm x 5.8 mt.",
+    "cantidad": 16.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 15121802,
+    "nombre": "Lubricantes anticorrosivos",
+    "descripcion": "anticorrosivo epóxido 1 galón",
+    "cantidad": 5.0,
+    "unidad": "A76"
+   },
+   {
+    "codigo_producto": 22101606,
+    "nombre": "Esparcidoras de gravilla",
+    "descripcion": "gravilla M3",
+    "cantidad": 1.0,
+    "unidad": "MTQ"
+   },
+   {
+    "codigo_producto": 27111905,
+    "nombre": "Esmeriladoras",
+    "descripcion": "esmeril angular de 9\" 260 W",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 27112102,
+    "nombre": "Tornillos de banco",
+    "descripcion": "golillas de presión 1 1/4",
+    "cantidad": 8.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 27112801,
+    "nombre": "Brocas",
+    "descripcion": "broca metal cobalto de 5.0 mm.",
     "cantidad": 5.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 31201601,
-    "nombre": "Adhesivos químicos",
-    "descripcion": "Adhesivos químicos, Adhesivo PVC / humedad envase de 240 cc.",
-    "cantidad": 6.0,
+    "codigo_producto": 30102204,
+    "nombre": "Plancha de acero",
+    "descripcion": "plancha de acero laminada en caliente de 1 x 3x3 mm.",
+    "cantidad": 1.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 31201601,
-    "nombre": "Adhesivos químicos",
-    "descripcion": "Adhesivo cerámico en polvo Express DA, saco de 25 kg.",
+    "codigo_producto": 30102304,
+    "nombre": "Perfiles de acero",
+    "descripcion": "perfil cuadrado 75x75x2mm",
     "cantidad": 20.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 31201602,
-    "nombre": "Pastas",
-    "descripcion": "Pasta muro F-15 interior/exterior, saco o tineta de 25 kg.",
+    "codigo_producto": 30111601,
+    "nombre": "Cemento",
+    "descripcion": "sacos de cemento de 25 kg.",
+    "cantidad": 20.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 31111514,
+    "nombre": "Extrusiones de perfiles de acero",
+    "descripcion": "perfil cuadrado de 100x100x2mm",
     "cantidad": 4.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 31201605,
-    "nombre": "Masillas",
-    "descripcion": "Masilla base para juntas en saco de 25 kg.",
-    "cantidad": 5.0,
-    "unidad": "EA"
+    "codigo_producto": 31161514,
+    "nombre": "Tornillos de soldadura",
+    "descripcion": "soldadura electrodo 6011 3 3/32\"",
+    "cantidad": 30.0,
+    "unidad": "KGM"
    },
    {
-    "codigo_producto": 31201617,
-    "nombre": "Cementos disolventes",
-    "descripcion": "Cemento corriente/alta resistencia en saco de 25 kg (tipo Polpaico o equivalente técnico).",
-    "cantidad": 10.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211501,
-    "nombre": "Pinturas al esmalte",
-    "descripcion": "Pinturas al esmalte\tEsmalte al agua satinado interior/exterior color blanco, tineta de 4 galones (tipo Kolor o equivalente técnico).",
-    "cantidad": 5.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31231313,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubo PVC hidráulico / agua presión 75 mm x 3 m sin campana.\tTira",
+    "codigo_producto": 31161609,
+    "nombre": "Tornillo de fiador",
+    "descripcion": "tornillo de techo auto perforante con sello de goma de 1 1/2\" (100 unidades)",
     "cantidad": 4.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 31231313,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubería de plástico Codo PVC sanitario gris 75 mm x 87,5° cementar.\tUnidad",
+    "codigo_producto": 31161705,
+    "nombre": "Tuerca tapa",
+    "descripcion": "tuerca hexagonal zancada de 1 1/4",
     "cantidad": 8.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 31231313,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubería de plástico Tee PVC sanitaria gris 75 x 75 mm cementar.",
-    "cantidad": 8.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31231313,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubería de plástico, Copla PVC sanitaria gris 75 mm cementar.",
-    "cantidad": 8.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31231313,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubería de plástico, Tubo PVC hidráulico / agua presión 110 mm x 6 m sin campana.",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31231313,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubería de plástico, Codo PVC sanitario gris 110 mm x 87,5° cementar.",
-    "cantidad": 10.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31231313,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubería de plástico, Tee PVC sanitaria gris 110 x 110 mm cementar.",
-    "cantidad": 10.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31231313,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubería de plástico, Copla PVC sanitaria gris 110 mm cementar.",
-    "cantidad": 10.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 39111603,
-    "nombre": "Alumbrado público",
-    "descripcion": "Perfil estructural Omega galvanizado 38 x 38 x 300 cm (3,00 m).",
-    "cantidad": 21.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 39121103,
-    "nombre": "Paneles",
-    "descripcion": "Panel LED empotrado cuadrado de 24W luz fría (certificado SEC).",
-    "cantidad": 25.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 40101502,
-    "nombre": "Expulsores de aire",
-    "descripcion": "Extractor de aire de 4 pulgadas (tipo Ministyle o equivalente técnico).",
+    "codigo_producto": 31161808,
+    "nombre": "Golillas abiertas",
+    "descripcion": "golillas plana neopreno de 1 1/4 (4 unidades)",
     "cantidad": 2.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 40141702,
-    "nombre": "Grifos",
-    "descripcion": "Monomando ducha exterior cromado (tipo línea Modena o equivalente técnico).",
+    "codigo_producto": 31162201,
+    "nombre": "Remaches ciegos",
+    "descripcion": "remachadora manual de 2.4 a 4.8 mm.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 31162210,
+    "nombre": "Remaches articulados",
+    "descripcion": "remaches de reja 30 4.80 mm de diámetro x 21mm largo x 16mm de ala",
+    "cantidad": 750.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 31162301,
+    "nombre": "Perfiles de montaje",
+    "descripcion": "perfil cuadrado 40x40x2mm",
+    "cantidad": 54.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 31191502,
+    "nombre": "Discos bruñidores",
+    "descripcion": "discos de corte de metal de 14\"",
     "cantidad": 4.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 40142115,
-    "nombre": "Tubería de plástico",
-    "descripcion": "Tubo conduit PVC eléctrico 40 mm Clase II x 3 m.",
-    "cantidad": 6.0,
+    "codigo_producto": 31191506,
+    "nombre": "Discos abrasivos",
+    "descripcion": "discos de corte de metal de 9\"",
+    "cantidad": 30.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 40142310,
-    "nombre": "Tapa de tubería",
-    "descripcion": "Tapa cámara registro 60x60 cm con marco.",
-    "cantidad": 1.0,
+    "codigo_producto": 31191515,
+    "nombre": "Malla abrasiva",
+    "descripcion": "malla cerco urbano galvanizado 2.40 x 2.50 mt. 4.2 mm.",
+    "cantidad": 26.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 40142315,
-    "nombre": "Acoplamientos de tubería",
-    "descripcion": "Acoplamientos de tubería, Copla simple termofusión PPR de 25 mm.",
+    "codigo_producto": 31211604,
+    "nombre": "Diluyentes para pinturas",
+    "descripcion": "diluyente duco 5 litros",
+    "cantidad": 4.0,
+    "unidad": "BD"
+   },
+   {
+    "codigo_producto": 31211701,
+    "nombre": "Esmaltes",
+    "descripcion": "esmalte sintético galón negro",
+    "cantidad": 8.0,
+    "unidad": "A76"
+   },
+   {
+    "codigo_producto": 41114626,
+    "nombre": "Aparatos probadores de soldadura",
+    "descripcion": "soldadura electrodo 7018 3 3/32\"",
     "cantidad": 10.0,
+    "unidad": "KGM"
+   },
+   {
+    "codigo_producto": 43222806,
+    "nombre": "Bloques de perforaciones",
+    "descripcion": "fijación doble con perforación para cercos de 5mm galvanizado",
+    "cantidad": 300.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 48101714,
-    "nombre": "Dispensadores de agua caliente o termos",
-    "descripcion": "Termo eléctrico de pie/mural de 30 litros, 220V (tipo Rheem o equivalente técnico, certificado SEC).",
+    "codigo_producto": 44121710,
+    "nombre": "Tiza para escribir o accesorios",
+    "descripcion": "set de porta tiza ara herrería con tiza",
+    "cantidad": 3.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 49171602,
+    "nombre": "Bolsas de arena",
+    "descripcion": "arena gruesa M3",
+    "cantidad": 1.0,
+    "unidad": "MTQ"
+   },
+   {
+    "codigo_producto": 50221202,
+    "nombre": "Cereales en barra",
+    "descripcion": "barra de hilo acero de 1 1/4\"",
     "cantidad": 1.0,
     "unidad": "EA"
    },
    {
-    "codigo_producto": 48101714,
-    "nombre": "Dispensadores de agua caliente o termos",
-    "descripcion": "Termo eléctrico mural de 30 litros, 220V (certificado SEC).",
-    "cantidad": 1.0,
+    "codigo_producto": 71121704,
+    "nombre": "Servicios de recuperación de despojos de fierro en el campo petrolífero",
+    "descripcion": "fierro 12mm",
+    "cantidad": 20.0,
     "unidad": "EA"
-   },
-   {
-    "codigo_producto": 60104911,
-    "nombre": "Campanas eléctricas o accesorios",
-    "descripcion": "Campana industrial LED tipo UFO de 100W luz fría (tipo Mega o equivalente técnico, certificado SEC).",
-    "cantidad": 38.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 72102702,
-    "nombre": "Revestimiento, instalación o mantenimiento de suelos",
-    "descripcion": "Cerámica color blanco formato 20x30 cm, caja (rendimiento 1,5 m² aprox. por caja).",
-    "cantidad": 15.0,
-    "unidad": "BX"
    }
   ],
   "resultados_precio": {
-   "Distribuidoras de áridos": {
-    "query": "distribuidoras de áridos",
-    "precios": [],
-    "errores": []
-   },
-   "Rodillo de fijación": {
-    "query": "rodillo de fijación",
-    "precios": [],
-    "errores": []
-   },
-   "Reflectores": {
-    "query": "reflectores reflector proyector led exterior pro de 150w 18 850 lm ip65 certificado sec",
-    "precios": [],
-    "errores": []
-   },
-   "Cable de construcción": {
-    "query": "cable de construcción",
+   "Esmeril": {
+    "query": "esmeril esmeril angular eléctrico 4 5",
     "precios": [
      {
       "fuente": "easy",
-      "titulo": "CABLE MICROFONO 3MTS CLM XMXF3",
-      "precio_clp": 10290,
-      "url": "https://www.easy.cl/cable-microfono-3mts-clm-xmxf3-mk1zhct2dp/p",
+      "titulo": "Esmeril angular eléctrico 4,5\" 500W Karson",
+      "precio_clp": 27990,
+      "url": "https://www.easy.cl/esmeril-angular-electrico-45-500w-karson-mkbb8w7fkr/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "CABLE MICROFONO 20MTS CLM XMXF20",
-      "precio_clp": 26990,
-      "url": "https://www.easy.cl/cable-microfono-20mts-clm-xmxf20-mk7xyrosa6/p",
+      "titulo": "Esmeril Angular Eléctrico 1.100W SJS Makita 9564P",
+      "precio_clp": 169990,
+      "url": "https://www.easy.cl/esmeril-angular-electrico-1100w-sjs-makita-9564p-mk0uapbn8j/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "CABLE MICROFONO 10 MTS CLM XMXF10",
-      "precio_clp": 16500,
-      "url": "https://www.easy.cl/cable-microfono-10-mts-clm-xmxf10-mkvxuflns9/p",
+      "titulo": "Esmeril Angular Eléctrico LERNEN 125mm – 720W",
+      "precio_clp": 24990,
+      "url": "https://www.easy.cl/esmeril-angular-electrico-lernen-125mm-720w-mkztlas07k/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Extensores De Cable Speediance Para Gym Monster",
-      "precio_clp": 69900,
-      "url": "https://www.easy.cl/extensores-de-cable-para-gym-monster-mksig3rn64/p",
+      "titulo": "ESMERIL ANGULAR ELECTRICO INDUSTRIAL 4 1/2\" 750W/115MM",
+      "precio_clp": 41990,
+      "url": "https://www.easy.cl/esmeril-angular-electrico-industrial-4-12-750w115mm-mk4ofba29c/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Cable De Red Lbn High Speed 10 Metros Blanco",
-      "precio_clp": 5990,
-      "url": "https://www.easy.cl/cable-de-red-lbn-high-speed-10-metros-blanco-mkp7gcuoq5/p",
+      "titulo": "Esmeril Angular Bosch Gws 9-125 5",
+      "precio_clp": 101990,
+      "url": "https://www.easy.cl/esmeril-angular-bosch-gws-9-125-5-mkb3q09ccs/p",
       "disponible": true
      }
     ],
     "errores": []
    },
-   "Brocas": {
-    "query": "brocas brocas broca multipropósito de 3 mm",
+   "Aceleradores de cemento": {
+    "query": "aceleradores de cemento",
+    "precios": [],
+    "errores": []
+   },
+   "Policarbonato (PC)": {
+    "query": "policarbonato pc",
     "precios": [
      {
       "fuente": "easy",
-      "titulo": "8 Topes Metálicos Para Brocas 3 A 16 Mm",
-      "precio_clp": 5990,
-      "url": "https://www.easy.cl/8-topes-metalicos-para-brocas-3-a-16-mm-mkk2cxc2yw/p",
+      "titulo": "Aplique Wind Acero Inoxidable Policarbonato",
+      "precio_clp": 19990,
+      "url": "https://www.easy.cl/aplique-wind-acero-inoxidable-policarbonato-mksmup5w60/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "3 Brocas Mechas Cónicas Escalonadas Metal 4-12 4-20 4-32 Mm",
-      "precio_clp": 11990,
-      "url": "https://www.easy.cl/3-brocas-mechas-conicas-escalonadas-metal-4-12-4-20-4-32-mm-mkljhb7bh1/p",
+      "titulo": "LENTES BICI TRIP FEMM 5 MICAS AZUL/ROSA",
+      "precio_clp": 28990,
+      "url": "https://www.easy.cl/lentes-bici-trip-femm-5-micas-azulrosa-mk36qle27a/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Set 8 Brocas Piedra 3 a 10 mm Long Life",
-      "precio_clp": 20409,
-      "url": "https://www.easy.cl/set-8-brocas-piedra-3-a-10-mm-long-life-mko4s9nscj/p",
+      "titulo": "LENTES BICI TRIP ECO 5 MICAS NEGRO",
+      "precio_clp": 22990,
+      "url": "https://www.easy.cl/lentes-bici-trip-eco-5-micas-negro-mkoekmr4wi/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Juego De Brocas Escalonada 4-12mm / 4-20mm / 4-32mm Titanio",
-      "precio_clp": 8990,
-      "url": "https://www.easy.cl/juego-de-brocas-escalonada-4-12mm-4-20mm-4-32mm-titanio-mkutcezp47/p",
+      "titulo": "LENTES BICI TRIP FEMM 5 MICAS BLANCO/PURPURA",
+      "precio_clp": 28990,
+      "url": "https://www.easy.cl/lentes-bici-trip-femm-5-micas-blancopurpura-mku00tgkht/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Brocas Hormigón 14 mm Largo 260mm Toma SDS F4 Forte Alpen",
-      "precio_clp": 16500,
-      "url": "https://www.easy.cl/brocas-hormigon-14-mm-largo-260mm-toma-sds-f4-forte-alpen-mkmxswnxnb/p",
+      "titulo": "LENTES BICI TRIP PRO 3 MICAS NARANJO/AZUL",
+      "precio_clp": 28990,
+      "url": "https://www.easy.cl/lentes-bici-trip-pro-3-micas-naranjoazul-mkctdm16f3/p",
       "disponible": true
      }
     ],
+    "errores": []
+   },
+   "Resina de policarbonato": {
+    "query": "resina de policarbonato",
+    "precios": [],
+    "errores": []
+   },
+   "Lubricantes anticorrosivos": {
+    "query": "lubricantes anticorrosivos",
+    "precios": [],
+    "errores": []
+   },
+   "Esparcidoras de gravilla": {
+    "query": "esparcidoras de gravilla",
+    "precios": [],
+    "errores": []
+   },
+   "Esmeriladoras": {
+    "query": "esmeriladoras",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Disco Traslapado Zirconia Dewalt 4-1/2x7/8 Gr 40 DW8307-BR",
+      "precio_clp": 4400,
+      "url": "https://www.easy.cl/disco-traslapado-zirconia-dewalt-4-12x78-gr-40-dw8307-br-mkcpgvb6dy/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Disco de Corte para Metal Total TAC2211151 115 mm Ultra Delgado",
+      "precio_clp": 2190,
+      "url": "https://www.easy.cl/disco-de-corte-para-metal-total-tac2211151-115-mm-ultra-delgado-mk9eef3vn9/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Tornillos de banco": {
+    "query": "tornillos de banco",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Banco Simonwork BT0 900x600 Gris/Madera",
+      "precio_clp": 119990,
+      "url": "https://www.easy.cl/banco-simonwork-bt0-900x600-grismadera-mkiui8stm0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Banco Simonwork BT2 900 Azul/Madera",
+      "precio_clp": 139990,
+      "url": "https://www.easy.cl/banco-simonwork-bt2-900-azulmadera-mkaazkpl5l/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Banco Simonwork BT0 900x600 Azul/Madera",
+      "precio_clp": 109990,
+      "url": "https://www.easy.cl/banco-simonwork-bt0-900x600-azulmadera-mk065mcnzg/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Banco de Trabajo SimonWork BT0 900x600 Antracita / Madera",
+      "precio_clp": 119990,
+      "url": "https://www.easy.cl/banco-de-trabajo-simonwork-bt0-900x600-antracita-madera-mkd05dwh8s/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Banco De Trabajo Plegable Stanley Stst83492-1",
+      "precio_clp": 99990,
+      "url": "https://www.easy.cl/banco-de-trabajo-plegable-stanley-stst83492-1-mkcqijng1t/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4977-COT26": {
+  "codigo": "1549-4977-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 10:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42312201,
+    "nombre": "Sutura",
+    "descripcion": "(223-7715) 42312201 PROLENE 6/0 C/AG/DESPACHO PARCIALIZADO",
+    "cantidad": 1476.0,
+    "unidad": "SOBR"
+   }
+  ],
+  "resultados_precio": {
+   "Sutura": {
+    "query": "sutura 223 9814 42312201 vicryl 4 0 c ag incoloro j122 despacho parcializado",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4976-COT26": {
+  "codigo": "1549-4976-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 10:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42312201,
+    "nombre": "Sutura",
+    "descripcion": "(223-7695) 42312201 PROLENE 2/0 (CP423)(8423T)",
+    "cantidad": 2844.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Sutura": {
+    "query": "sutura 223 9814 42312201 vicryl 4 0 c ag incoloro j122 despacho parcializado",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4975-COT26": {
+  "codigo": "1549-4975-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 09:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 42142513,
+    "nombre": "Agujas de procedimiento radiológico",
+    "descripcion": "(224-0005) 42142513 AGUJA CHIBA 18GA X 20CM C/CAMISA P/GUIAS 0,35-038/DESPACHO PARCIALIZADO",
+    "cantidad": 200.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Agujas de procedimiento radiológico": {
+    "query": "agujas de procedimiento radiológico",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Pinza Quirurgica 14cm Hegar Porta Aguja Acero Inoxidable",
+      "precio_clp": 6490,
+      "url": "https://www.easy.cl/pinza-quirurgica-14cm-hegar-porta-aguja-acero-inoxidable-mke1aw2s03/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Porta Aguja 16cm Hegar Pinza Quirurgica Acero Inoxidable",
+      "precio_clp": 7390,
+      "url": "https://www.easy.cl/porta-aguja-16cm-hegar-pinza-quirurgica-acero-inoxidable-mk4knkjtm8/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pinza Quirurgica 14cm Hegar Porta Aguja Acero Inoxidable",
+      "precio_clp": 6190,
+      "url": "https://www.easy.cl/pinza-quirurgica-14cm-hegar-porta-aguja-acero-inoxidable-mko63k6via/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4974-COT26": {
+  "codigo": "1549-4974-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 09:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42294935,
+    "nombre": "Agujas de punción, revestimientos, obturadores o cánulas para endoscopia, o bandejas de procedimiento, kits o productos relacionados",
+    "descripcion": "(224-9285) TROCAR EPIDURAL G18 X 150 MM.DESECH./DESPACHO PARCIALIZADO",
+    "cantidad": 200.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Agujas de punción, revestimientos, obturadores o cánulas para endoscopia, o bandejas de procedimiento, kits o productos relacionados": {
+    "query": "agujas de punción revestimientos obturadores o cánulas para endoscopia o bandejas de procedimiento kits o productos relacionados",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1549-4973-COT26": {
+  "codigo": "1549-4973-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 09:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42312006,
+    "nombre": "Aplicadores de grapas médicas para uso interno",
+    "descripcion": "(225-6030) 42312006 CANISTER 400CC/EC3600 P/VAC/DESPACHO PARCIALIZADO",
+    "cantidad": 100.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Aplicadores de grapas médicas para uso interno": {
+    "query": "aplicadores de grapas médicas para uso interno",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "4887-61-COT26": {
+  "codigo": "4887-61-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-11 02:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 72131502,
+    "nombre": "Construcción de casas",
+    "descripcion": "La Secretaría Regional Ministerial de las Culturas,  las Artes y el Patrimonio Región de La Araucanía, ubicado en Calle Phillippi 672, Temuco, requiere contratar los  SERVICIOS   DE MANTENIMIENTO Y REPARACIÓN DE INMUEBLE Y OFICINAS UBICADAS EN CALLE PHILLPPI 672, TEMUCO,  con el objetivo de mejorar las condiciones de infraestructura de las dependencias. \nPara este efecto se convoca a la presente cotización a través de Compra Ágil y se invita a los oferentes del área.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Construcción de casas": {
+    "query": "construcción de casas",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "RUEDA PORTON A80 100MM UYU",
+      "precio_clp": 16132,
+      "url": "https://www.easy.cl/rueda-porton-a80-100mm-uyu-mkxnlwurnd/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "ELECTROBOMBA CENTRIFUGA 1HP 1\" X 1\" 220V 50HZ AQUASTRONG",
+      "precio_clp": 129530,
+      "url": "https://www.easy.cl/electrobomba-centrifuga-1hp-1-x-1-220v-50hz-aquastrong-mksgi05e4t/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Electrobomba Centrífuga Jet 1.2hp 220v Aquastrong",
+      "precio_clp": 176253,
+      "url": "https://www.easy.cl/electrobomba-centrifuga-jet-12hp-220v-aquastrong-mkhw0pylqj/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2111-1475-COT26": {
+  "codigo": "2111-1475-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-09T00:17:42+00:00",
+  "fecha_cierre": "2026-12-09 17:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42192404,
+    "nombre": "Carros médicos o accesorios",
+    "descripcion": "Carro Transporte para Material Estéril\n•\tEstructura en acero inoxidable calidad AISI 304 o en polímero de alta dureza con protección antimicrobiana.\n•\tManillas ergonómicas para transporte\n•\t01 bandeja interior en acero inoxidable, capacidad de 60 kilos o 6 STU \n•\tCapacidad de carga del carro mínimo 100 kilos.\n•\t02 puertas en acero inoxidable, apertura 270°\n•\tSistema de cierre seguro / pestillo o cerradura\n•\tProtector contra golpes en su perímetro o en ruedas que eviten los golpes.\n•\t4 ruedas con",
+    "cantidad": 3.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Carros médicos o accesorios": {
+    "query": "carros médicos o accesorios",
+    "precios": [],
     "errores": []
    }
   },

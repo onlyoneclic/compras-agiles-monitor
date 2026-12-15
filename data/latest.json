@@ -1,22 +1,23 @@
 {
- "corrida": "2026-12-14_0431",
- "ruta": "data/runs/2026-12-14_0431",
- "generado_utc": "2026-12-14T04:33:48+00:00",
+ "corrida": "2026-12-15_1056",
+ "ruta": "data/runs/2026-12-15_1056",
+ "generado_utc": "2026-12-15T10:59:20+00:00",
  "resumen": {
   "demo": false,
   "fuente": "API Compra Ágil v2 (api2.mercadopublico.cl)",
-  "generado_utc": "2026-12-14T04:33:48+00:00",
-  "ruta_corrida": "data/runs/2026-12-14_0431",
-  "nuevas_analizadas": 292,
-  "reutilizadas": 8,
+  "generado_utc": "2026-12-15T10:59:20+00:00",
+  "ruta_corrida": "data/runs/2026-12-15_1056",
+  "nuevas_analizadas": 300,
+  "reutilizadas": 0,
   "total": 300,
   "por_veredicto": {
-   "SIN DATOS": 284,
+   "SIN DATOS": 283,
    "RENTABLE": 14,
-   "NO RENTABLE": 2
+   "NO RENTABLE": 2,
+   "MARGINAL": 1
   },
-  "monto_total_disponible": 513727963,
-  "monto_rentable": 83379954,
-  "utilidad_potencial": 78844214.0
+  "monto_total_disponible": 627930567,
+  "monto_rentable": 98601647,
+  "utilidad_potencial": 87354257.0
  }
 }

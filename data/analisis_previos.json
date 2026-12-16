@@ -207,100 +207,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "3981-33-COT26": {
-  "codigo": "3981-33-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-11T06:46:07+00:00",
-  "fecha_cierre": "2026-12-15 11:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 30121601,
-    "nombre": "Asfalto",
-    "descripcion": "MEJORAMIENTO DE VIALIDAD URBANA, VEREDAS Y CALLES, COMUNA DE PAREDONES, según documentación adjunta",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Asfalto": {
-    "query": "asfalto mejoramiento de vialidad urbana veredas y calles comuna de paredones según documentación adjunta",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "5542-152-COT26": {
-  "codigo": "5542-152-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-11T06:46:07+00:00",
-  "fecha_cierre": "2026-12-15 12:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 90101701,
-    "nombre": "Gestión de cafetería",
-    "descripcion": "Se requiere un servicio de coffee para evento de 50 personas, según detalle adjunto.",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Gestión de cafetería": {
-    "query": "gestión de cafetería",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "2735-1559-COT26": {
-  "codigo": "2735-1559-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-11T06:46:07+00:00",
-  "fecha_cierre": "2026-12-15 18:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 80111506,
-    "nombre": "Estudios y programas de reubicación de personal",
-    "descripcion": "Contratación de un Servicio de Estudio de Cabida para el Centro Cívico, segun especificaciones y condiciones en archivo adjunto.",
-    "cantidad": 1.0,
-    "unidad": "000"
-   }
-  ],
-  "resultados_precio": {
-   "Estudios y programas de reubicación de personal": {
-    "query": "estudios y programas de reubicación de personal",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Licuadora Personal Moulinex Blend Up 1000W Moulinex",
-      "precio_clp": 79990,
-      "url": "https://www.easy.cl/licuadora-personal-moulinex-blend-up-1000w-moulinex-mk10cvqp61/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Tabla Palasado Futbol Camiseta Personalizable",
-      "precio_clp": 29990,
-      "url": "https://www.easy.cl/tabla-palasado-futbol-camiseta-personalizable-mkqzgp7odu/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Organizador de Escritorio Porta L pices Beige",
-      "precio_clp": 15390,
-      "url": "https://www.easy.cl/organizador-de-escritorio-porta-l-pices-beige-mktnstkr4c/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "751-94-COT26": {
   "codigo": "751-94-COT26",
   "demo": false,
@@ -413,188 +319,6 @@
       "titulo": "Dos Lienzos Moderno Regalo De Impresión Digital 140x70 Cm",
       "precio_clp": 120990,
       "url": "https://www.easy.cl/dos-lienzos-moderno-regalo-de-impresion-digital-140x70-cm-mkdthkak0j/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "2013-2491-COT26": {
-  "codigo": "2013-2491-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-12T06:43:04+00:00",
-  "fecha_cierre": "2026-12-15 13:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 72101601,
-    "nombre": "Instalación o reparación de techos",
-    "descripcion": "“Servicio de renovación de estructura de techumbre e instalación de malla antiáfido en Unidad Base – Módulo Huerto Escolar, Campus Huayquique”",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Instalación o reparación de techos": {
-    "query": "instalación o reparación de techos",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Sellador Bituminoso Asfaltico Akfix 602 Reparacion Techos",
-      "precio_clp": 7920,
-      "url": "https://www.easy.cl/sellador-bituminoso-asfaltico-akfix-602-reparacion-techos-mkr747ah9u/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Llave Multi-función Gásfiter Instalación/reparación Grifería Rojo",
-      "precio_clp": 11990,
-      "url": "https://www.easy.cl/llave-multi-funcion-gasfiter-instalacionreparacion-griferia-rojo-mkxqyu659z/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Parlante Pasivo Behringer EUROCOM CL206T de Instalación",
-      "precio_clp": 477720,
-      "url": "https://www.easy.cl/parlante-pasivo-behringer-eurocom-cl206t-de-instalacion-mkh3jrjz3f/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Kit De Reparación Roscas Dañadas Insertos Helicoil Negro",
-      "precio_clp": 112990,
-      "url": "https://www.easy.cl/kit-de-reparacion-roscas-danadas-insertos-helicoil-negro-mk0up4fczy/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "TAPA GOTERA SELLANTE PARA TECHOS Y CANALETAS 300ML  WALTEK",
-      "precio_clp": 5513,
-      "url": "https://www.easy.cl/tapa-gotera-sellante-para-techos-y-canaletas-300ml-waltek-mk02f1a3n5/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1230848-46-COT26": {
-  "codigo": "1230848-46-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-12T06:43:04+00:00",
-  "fecha_cierre": "2026-12-15 12:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 40101701,
-    "nombre": "Aires acondicionados",
-    "descripcion": "Equipo de aire acondicionado Split muro con compresor de velocidad variable tipo inverter, con capacidad de 24.000 BTU/h en refrigeración y calefacción por equipo, equivalentes a aproximadamente 7,03 kW térmicos. REVISAR DOCUMENTOS ADJUNTOS PARA REQUERIMIENTOS TÉCNICOS Y ADMINISTRATIVOS",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 40101701,
-    "nombre": "Aires acondicionados",
-    "descripcion": "Equipo de aire acondicionado Split muro con compresor de velocidad variable tipo inverter, con capacidad de 24.000 BTU/h en refrigeración y calefacción por equipo, equivalentes a aproximadamente 7,03 kW térmicos. REVISAR DOCUMENTOS ADJUNTOS PARA REQUERIMIENTOS TÉCNICOS Y ADMINISTRATIVOS",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 40101701,
-    "nombre": "Aires acondicionados",
-    "descripcion": "Equipo de aire acondicionado Split muro con compresor de velocidad variable tipo inverter, con capacidad de 24.000 BTU/h en refrigeración y calefacción por equipo, equivalentes a aproximadamente 7,03 kW térmicos. REVISAR DOCUMENTOS ADJUNTOS PARA REQUERIMIENTOS TÉCNICOS Y ADMINISTRATIVOS",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 72102305,
-    "nombre": "Servicios de reparación, mantenimiento o reparación de aire acondicionado",
-    "descripcion": "Retiro: Desconexión y desmontaje del equipo trifásico de 380 V y 48.000 BTU/h, actualmente en mal estado. La partida incluye el retiro de las unidades interior y exterior, los soportes, las tuberías frigoríficas, el drenaje de condensados, los ductos de distribución de aire y sus rejillas, según corresponda. REVISAR DOCUMENTOS ADJUNTOS PARA REQUERIMIENTOS TÉCNICOS Y ADMINISTRATIVOS.",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Aires acondicionados": {
-    "query": "aires acondicionados",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Kit Mantención Aires Acondicionados, Liquidos 1l Y Bolsa",
-      "precio_clp": 35000,
-      "url": "https://www.easy.cl/kit-mantencion-aires-acondicionados-liquidos-1l-y-bolsa-mk6rytfy73/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Pack De Liquidos D Limpieza Para Aires Acondicionados Marpro",
-      "precio_clp": 59000,
-      "url": "https://www.easy.cl/pack-de-liquidos-d-limpieza-para-aires-acondicionados-marpro-mkmuvcucvd/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Liquido D Limpieza Aires Acondicionados  condensador Marpro 4 litros",
-      "precio_clp": 19990,
-      "url": "https://www.easy.cl/liquido-d-limpieza-aires-acondicionados-condensador-marpro-4-litros-mkznqczin4/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Cobertor para Mantenci n Equipos Comerciales Cassette",
-      "precio_clp": 58000,
-      "url": "https://www.easy.cl/cobertor-para-mantenci-n-equipos-comerciales-cassette-mkv1e845j2/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Base Soporte De Goma Compresor 4pcs",
-      "precio_clp": 6990,
-      "url": "https://www.easy.cl/base-soporte-de-goma-compresor-4pcs-mk61omsy1r/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Servicios de reparación, mantenimiento o reparación de aire acondicionado": {
-    "query": "servicios de reparación mantenimiento o reparación de aire acondicionado",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Filtro De Aire Moto Suzuki GIXXER 250 SF / DI",
-      "precio_clp": 14990,
-      "url": "https://www.easy.cl/filtro-de-aire-moto-suzuki-gixxer-250-sf-di-japones-mkoe5bc3ip/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Bolsa Bomba de Aire para Coches / Cuña / Cerrajería / Ganzúa",
-      "precio_clp": 32990,
-      "url": "https://www.easy.cl/bolsa-bomba-de-aire-para-coches-cuna-cerrajeria-ganzua-mkhdbtu5lc/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Bolsa Bomba de Aire para Coches / Cuña / Cerrajería / Ganzúa",
-      "precio_clp": 24990,
-      "url": "https://www.easy.cl/bolsa-bomba-de-aire-para-coches-cuna-cerrajeria-ganzua-mkw0cioswy/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Kit Filtros Voge 300 Rally",
-      "precio_clp": 64990,
-      "url": "https://www.easy.cl/kit-filtros-voge-300-rally-airecombustibleaceitebujia-mkk6xwbn0g/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Kit Mantención Honda NEW ELITE FI",
-      "precio_clp": 41990,
-      "url": "https://www.easy.cl/kit-mantencion-honda-new-elite-fi-125-aire-bujia-aceite-mkp3rx4ese/p",
       "disponible": true
      }
     ],
@@ -918,218 +642,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "188-545-COT26": {
-  "codigo": "188-545-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-14T04:33:48+00:00",
-  "fecha_cierre": "2026-12-15 15:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 30181504,
-    "nombre": "Lavamanos",
-    "descripcion": "Lavamanos acción pedal",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Velador clínico",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Colchón 3 pliegues",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Monitor signos vitales",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Monitor signos vitales M10",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Bomba de infusión",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Proyector Data",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Electrocardiógrafo",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Tanda pro",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42192207,
-    "nombre": "Camillas de paciente o accesorios de camilla",
-    "descripcion": "Alcohol Isopropilico",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42201812,
-    "nombre": "Mesas, repisas, sillas o armarios de radiografía médica, o accesorios",
-    "descripcion": "Catre clínico",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Lavamanos": {
-    "query": "lavamanos lavamanos acción pedal",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Llave Accion Pedal para Lavamanos Industrial",
-      "precio_clp": 49990,
-      "url": "https://www.easy.cl/llave-accion-pedal-para-lavamanos-industrial-mk17xshsaz/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Lavamanos Accion Pedal Acero Inox. con griferia",
-      "precio_clp": 184990,
-      "url": "https://www.easy.cl/lavamanos-accion-pedal-acero-inox-con-griferia-mkgn585jr0/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Llave Acción de Rodilla para Lavamanos Prochef",
-      "precio_clp": 57990,
-      "url": "https://www.easy.cl/llave-accion-de-rodilla-para-lavamanos-prochef-mkodn6n7br/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Lavamanos Accion Rodilla Acero Inox. con griferia",
-      "precio_clp": 184990,
-      "url": "https://www.easy.cl/lavamanos-accion-rodilla-acero-inox-con-griferia-mklg4exrhh/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Camillas de paciente o accesorios de camilla": {
-    "query": "camillas de paciente o accesorios de camilla",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1079694-413-COT26": {
-  "codigo": "1079694-413-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-14T04:33:48+00:00",
-  "fecha_cierre": "2026-12-15 12:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 25172004,
-    "nombre": "Amortiguadores para automóviles",
-    "descripcion": "Para verificar el cumplimiento de los requerimientos técnicos se solicita adjuntar una cotización formal, detallada y anexo N°02., de la oferta presentada, debiendo indicar el nombre del taller y dirección donde se efectuará el servicio correspondiente; Aquella oferta que no adjunte dicha cotización no será considerada en la evaluación.",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Amortiguadores para automóviles": {
-    "query": "amortiguadores para automóviles",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Traba Volantes De Seguridad Para Automoviles",
-      "precio_clp": 17490,
-      "url": "https://www.easy.cl/traba-volantes-de-seguridad-para-automoviles-mkfxxvdsbb/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Traba Volantes De Seguridad Para Automoviles",
-      "precio_clp": 17490,
-      "url": "https://www.easy.cl/traba-volantes-de-seguridad-para-automoviles-mksqjsijee/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Kit de 620 Clips de Retencion para Automoviles",
-      "precio_clp": 15990,
-      "url": "https://www.easy.cl/kit-de-620-clips-de-retencion-para-automoviles-mkgo6626t1/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Compresor De Aire Portátil Inalámbrica Para Automóviles",
-      "precio_clp": 33990,
-      "url": "https://www.easy.cl/compresor-de-aire-portatil-inalambrica-para-automoviles-mke01niu07/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Limpieza De Parabrisas De Automóviles Desengrasante",
-      "precio_clp": 5990,
-      "url": "https://www.easy.cl/limpieza-de-parabrisas-de-automoviles-desengrasante-mk03ygfp3v/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "780724-84-COT26": {
-  "codigo": "780724-84-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-14T04:33:48+00:00",
-  "fecha_cierre": "2026-12-15 15:30",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 72101603,
-    "nombre": "Servicios de canalones (canaletas) y tubos de bajada",
-    "descripcion": "Servicio de recambio de canaletas y bajadas de aguas lluvias del edificio del Tercer Tribunal Ambiental Se adjunta archivo con detalle del requerimiento.",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Servicios de canalones (canaletas) y tubos de bajada": {
-    "query": "servicios de canalones canaletas y tubos de bajada",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "1217466-92-COT26": {
   "codigo": "1217466-92-COT26",
   "demo": false,
@@ -1242,112 +754,6 @@
       "titulo": "Pack X50 Rinon Desechable Esteril 700cc Cleancarrier Bandeja",
       "precio_clp": 37242,
       "url": "https://www.easy.cl/pack-x50-rinon-desechable-esteril-700cc-cleancarrier-bandeja-mkkk0fczip/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1533460-153-COT26": {
-  "codigo": "1533460-153-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 20:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 43231512,
-    "nombre": "Software de gestión de licencias",
-    "descripcion": "Adquisición de licencias anuales de Inteligencia Artificial SEGUN TDR ADJUNTO",
-    "cantidad": 18.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Software de gestión de licencias": {
-    "query": "software de gestión de licencias",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Scanner Interfaz OP-COM V1.99 OBD2 Opel Chevrolet",
-      "precio_clp": 85990,
-      "url": "https://www.easy.cl/scanner-interfaz-op-com-v199-obd2-opel-chevrolet-mkls26mzbl/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Scanner Interfaz OP-COM V1.99 OBD2 Opel Chevrolet",
-      "precio_clp": 111990,
-      "url": "https://www.easy.cl/scanner-interfaz-op-com-v199-obd2-opel-chevrolet-mkvu8lhdqj/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Marca Ubhome M10 robot cortacesped RTK AI Vision para una navegacion precisa",
-      "precio_clp": 1164990,
-      "url": "https://www.easy.cl/marca-ubhome-m10-cortac-sped-robot-robot-cortac-sped-rtk-ai-vision-para-una-navegaci-n-precisa-mk2pb0qcjn/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Ubhome M10 Cortacesped robot robot cortacesped RTK AI Vision",
-      "precio_clp": 1399990,
-      "url": "https://www.easy.cl/ubhome-m10-cortacesped-robot-robot-cortacesped-rtk-ai-vision-mkctgp203l/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Cerradura Inteligente WiFi Ezviz DL05 con Huella Digital",
-      "precio_clp": 157990,
-      "url": "https://www.easy.cl/cerradura-inteligente-wifi-ezviz-dl05-con-huella-digital-mkhd7qk4tr/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1533460-152-COT26": {
-  "codigo": "1533460-152-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 19:50",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 25101802,
-    "nombre": "Escuters o motos pequeñas",
-    "descripcion": "Adquisición de Cuatrimoto (ATV) SEGUN TDR  ADJUNTO",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Escuters o motos pequeñas": {
-    "query": "escuters o motos pequeñas",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "CARGADOR DE BATERIA PARA AUTOS Y MOTOS 6 12V 8A NCB 165 8A NAGASHI",
-      "precio_clp": 8990,
-      "url": "https://www.easy.cl/cargador-de-bateria-para-autos-y-motos-6-12v-8a-ncb-165-8a-nagashi-mkyb2vde5j/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Candado On Guard U-Lock Bulldog Medium DT Cab",
-      "precio_clp": 36693,
-      "url": "https://www.easy.cl/candado-on-guard-u-lock-bulldog-medium-dt-cab-mkcav296r5/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Liquido de Freno Dot3 Arlon 500 Ml",
-      "precio_clp": 10200,
-      "url": "https://www.easy.cl/liquido-de-freno-dot3-arlon-500-ml-mk1nyr2ykw/p",
       "disponible": true
      }
     ],
@@ -1798,66 +1204,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "1533460-150-COT26": {
-  "codigo": "1533460-150-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:40",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 40101701,
-    "nombre": "Aires acondicionados",
-    "descripcion": "ADQUISICIÓN E INSTALACIÓN DE 2 EQUIPOS SEGUN TDR ADJUTO",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Aires acondicionados": {
-    "query": "aires acondicionados",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Pack De Liquidos D Limpieza Para Aires Acondicionados Marpro",
-      "precio_clp": 59000,
-      "url": "https://www.easy.cl/pack-de-liquidos-d-limpieza-para-aires-acondicionados-marpro-mkmuvcucvd/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Kit Mantención Aires Acondicionados, Liquidos 1l Y Bolsa",
-      "precio_clp": 35000,
-      "url": "https://www.easy.cl/kit-mantencion-aires-acondicionados-liquidos-1l-y-bolsa-mk6rytfy73/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Liquido D Limpieza Aires Acondicionados  condensador Marpro 4 litros",
-      "precio_clp": 19990,
-      "url": "https://www.easy.cl/liquido-d-limpieza-aires-acondicionados-condensador-marpro-4-litros-mkznqczin4/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Cobertor para Mantenci n Equipos Comerciales Cassette",
-      "precio_clp": 58000,
-      "url": "https://www.easy.cl/cobertor-para-mantenci-n-equipos-comerciales-cassette-mkv1e845j2/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Base Soporte De Goma Compresor 4pcs",
-      "precio_clp": 6990,
-      "url": "https://www.easy.cl/base-soporte-de-goma-compresor-4pcs-mk61omsy1r/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "1393495-1214-COT26": {
   "codigo": "1393495-1214-COT26",
   "demo": false,
@@ -2104,504 +1450,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "1655-210-COT26": {
-  "codigo": "1655-210-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:30",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 42182304,
-    "nombre": "Sets o kits de pruebas psicodiagnósticas",
-    "descripcion": "BATERIA PARA APLICACION DEL EEDP\nEscala de Evaluación del Desarrollo Psicomotor, elaborada por las psicólogas Soledad Rodríguez, Violeta Arancibia y Consuelo Undurraga.",
-    "cantidad": 41.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42182304,
-    "nombre": "Sets o kits de pruebas psicodiagnósticas",
-    "descripcion": "BATERIA PARA APLICACION DEL TEPSI\nAutor(es): Haeussler, Isabel M., Marchant, Teresa\nEditorial: Ediciones UC\nNúmero de páginas: 149",
-    "cantidad": 40.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Sets o kits de pruebas psicodiagnósticas": {
-    "query": "sets o kits de pruebas psicodiagnósticas",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "993-87-COT26": {
-  "codigo": "993-87-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:10",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 27111701,
-    "nombre": "Destornilladores",
-    "descripcion": "JUEGO DESTORNILLADORES 6 PZAS. PUNTA MAGNETICA, 3 CRUZ Y 3 PALETA",
-    "cantidad": 14.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 27111721,
-    "nombre": "Manivelas",
-    "descripcion": "NIVEL ALUMINIO 3 AGUAS DE 24",
-    "cantidad": 14.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 27112128,
-    "nombre": "Alicates de punta curvada",
-    "descripcion": "JUEGO DE ALICATE - 3 PIEZAS",
-    "cantidad": 14.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 30103206,
-    "nombre": "Rejilla de plástico",
-    "descripcion": "PARRILLA PARA PISO 6000 X 995 MM TIPO ARS-3, según ficha técnica adjunta",
-    "cantidad": 15.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31151504,
-    "nombre": "Cuerda de nilon",
-    "descripcion": "CORDEL POLIPROPILENO TRENZADO DE 8 MM",
-    "cantidad": 400.0,
-    "unidad": "MTR"
-   },
-   {
-    "codigo_producto": 31161620,
-    "nombre": "Pernos de cabeza hexagonal",
-    "descripcion": "PERNO HEXAGONAL P/SEÑAL (GRADO 2) 1/4\" - 20 X 2.1/2\" RTL",
-    "cantidad": 2000.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211906,
-    "nombre": "Rodillos de pintar",
-    "descripcion": "RODILLO DE ESPONJA (POLIESTER) DE 18 CM (7\")",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211906,
-    "nombre": "Rodillos de pintar",
-    "descripcion": "RODILLO DE ESPONJA (POLIESTER) 9 - 10 CM (4\")",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211906,
-    "nombre": "Rodillos de pintar",
-    "descripcion": "RODILLO CHIPORRO NATURAL DE 18 CM (7\")",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211906,
-    "nombre": "Rodillos de pintar",
-    "descripcion": "RODILLO CHIPORRO NATURAL DE 10 - 12 CM (4\" - 5\")",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 41111616,
-    "nombre": "Ruedas de medición para distancias",
-    "descripcion": "RUEDA ODOMETRO PLEGABLE, MANGO PLASTICO",
-    "cantidad": 14.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 41114201,
-    "nombre": "Cintas de medir",
-    "descripcion": "HUINCHA PLASTICA MANILLA Y MANGO 100 M",
-    "cantidad": 28.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 41114201,
-    "nombre": "Cintas de medir",
-    "descripcion": "HUINCHA MEDIR 10 M",
-    "cantidad": 28.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44122111,
-    "nombre": "Arandelas autoadhesivas",
-    "descripcion": "ARANDELA / GOLILLA PLANA P/PERNO SEÑAL 1/4\"",
-    "cantidad": 2000.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Destornilladores": {
-    "query": "destornilladores",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Kit 100 Destornilladores Lernen",
-      "precio_clp": 55990,
-      "url": "https://www.easy.cl/kit-100-destornilladores-lernen-mk6t00op1u/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set destornilladores 10 piezas",
-      "precio_clp": 8990,
-      "url": "https://www.easy.cl/set-de-10destornilladores-1455213/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Se destornilladores magnéticos 4 piezas",
-      "precio_clp": 16990,
-      "url": "https://www.easy.cl/se-destornilladores-magneticos-4-piezas-1144058/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 5 destornilladores magnéticos",
-      "precio_clp": 17990,
-      "url": "https://www.easy.cl/set-5-destornilladores-magneticos-1358415/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 2 destornilladores Total",
-      "precio_clp": 33990,
-      "url": "https://www.easy.cl/set-2-destornilladores-total-mkrwvhkibr/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Manivelas": {
-    "query": "manivelas nivel aluminio 3 aguas de 24",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Nivel 3 aguas 24'' Stanley",
-      "precio_clp": 18990,
-      "url": "https://www.easy.cl/nivel-3-aguas-24-stanley-120353/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Nivel 3 aguas 24'' S@nlon",
-      "precio_clp": 9990,
-      "url": "https://www.easy.cl/nivel-3-aguas-24-snlon-441076/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Nivel 3 aguas 24'' RU-076N Robust",
-      "precio_clp": 16990,
-      "url": "https://www.easy.cl/nivel-3-aguas-24-ru-076n-robust-9009666/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Nivel Clasico Aluminio 36 (93cm) Truper Profesional 3 Aguas",
-      "precio_clp": 24990,
-      "url": "https://www.easy.cl/nivel-clasico-aluminio-36-93cm-truper-profesional-3-aguas-mkr1kdhs01/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Nivel de Aluminio 18” Smart Tools - 3 Aguas Heavy Duty",
-      "precio_clp": 14900,
-      "url": "https://www.easy.cl/nivel-de-aluminio-18-smart-tools-3-aguas-heavy-duty-mkud3fxzq5/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Alicates de punta curvada": {
-    "query": "alicates de punta curvada",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "JUEGO ALICATES 3 PCS  (UNIV-CORTE-PUNTA) UYUSTOOLS",
-      "precio_clp": 13201,
-      "url": "https://www.easy.cl/juego-alicates-3-pcs-univ-corte-punta-uyustools-mk5mjwagsi/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 3 Alicates Profesional Punta Larga Corte Diagonal",
-      "precio_clp": 17990,
-      "url": "https://www.easy.cl/set-3-alicates-profesional-punta-larga-corte-diagonal-mkawv3z3tw/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set Alicates Universal/Punta/Corte Mango Bicomponentes Bahco",
-      "precio_clp": 32990,
-      "url": "https://www.easy.cl/set-alicates-universalpuntacorte-mango-bicomponentes-bahco-mkc4fxq1jj/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set De Alicates 3 Piezas Universal, Punta, Corte Recubiertos Onsite",
-      "precio_clp": 17990,
-      "url": "https://www.easy.cl/set-de-alicates-3-piezas-universal-punta-corte-recubiertos-onsite-mkt6rezj4m/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 3 Alicates Total Alto Apalancamiento Univ Punta Corte",
-      "precio_clp": 18500,
-      "url": "https://www.easy.cl/set-3-alicates-total-alto-apalancamiento-univ-punta-corte-mkhsw1ozpx/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Rejilla de plástico": {
-    "query": "rejilla de plástico",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Rejilla de plástico para lavamanos Grifesa",
-      "precio_clp": 1980,
-      "url": "https://www.easy.cl/rejilla-de-plastico-para-lavamanos-grifesa-771153/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "DESAGUE LAVAPLATO PLASTICO CON REJILLA INOX 1 1/2\" FERRAWYY",
-      "precio_clp": 3230,
-      "url": "https://www.easy.cl/desague-lavaplato-plastico-con-rejilla-inox-1-12-ferrawyy-mkm3kqfaov/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Desague Lavaplatos Plástico c/ salida 1 1/2; Rejilla; s/Reb s/Cola",
-      "precio_clp": 7290,
-      "url": "https://www.easy.cl/desague-lavaplatos-plastico-c-salida-1-12-rejilla-sreb-scola-mkm4mzaz8m/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Tendedero De Ropa Plegable Con Alas Y Rejilla Interior",
-      "precio_clp": 19980,
-      "url": "https://www.easy.cl/tendedero-de-ropa-plegable-con-alas-y-rejilla-interior-mk4fqegpr1/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Extractor De Aire 5 Pulgadas Drl Cuadrado Baño Cocina Sec Blanco",
-      "precio_clp": 11990,
-      "url": "https://www.easy.cl/extractor-de-aire-5-pulgadas-drl-cuadrado-bano-cocina-sec-blanco-mkcygwwfej/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Cuerda de nilon": {
-    "query": "cuerda de nilon",
-    "precios": [],
-    "errores": []
-   },
-   "Pernos de cabeza hexagonal": {
-    "query": "pernos de cabeza hexagonal",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Tirafondo 3/8x3’’ cabeza hexagonal gris. Vhe",
-      "precio_clp": 2010,
-      "url": "https://www.easy.cl/tirafondo-38x3-cabeza-hexagonal-gris-vhe-387956/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Tirafondo 3/8x2’’ cabeza hexagonal gris. Vhe",
-      "precio_clp": 1860,
-      "url": "https://www.easy.cl/tirafondo-38x2-cabeza-hexagonal-gris-vhe-387972/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Tirafondo cabeza hexagonal 1/4x4'' 4 unidades Arnik",
-      "precio_clp": 1480,
-      "url": "https://www.easy.cl/tirafondo-cabeza-hexagonal-14x4-4-unidades-arnik-1253494/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Tirafondo cabeza hexagonal 1/4x5'' zincado 20 unidades Mamut",
-      "precio_clp": 6190,
-      "url": "https://www.easy.cl/tirafondo-cabeza-hexagonal-14x5-zincado-20-unidades-mamut-1253506/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Tirafondo cabeza hexagonal 1/4x4'' zincado 20 unidades Mamut",
-      "precio_clp": 5200,
-      "url": "https://www.easy.cl/tirafondo-cabeza-hexagonal-14x4-zincado-20-unidades-mamut-1253504/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Rodillos de pintar": {
-    "query": "rodillos de pintar",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Set 3 Rodillos Esponja 9 Pulgadas Mango Plastico Pintar",
-      "precio_clp": 10190,
-      "url": "https://www.easy.cl/set-3-rodillos-esponja-9-pulgadas-mango-plastico-pintar-mk8mrho8ut/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 10 Rodillos Esponja 9 Pulgadas Mango Plastico Pintar",
-      "precio_clp": 32390,
-      "url": "https://www.easy.cl/set-10-rodillos-esponja-9-pulgadas-mango-plastico-pintar-mky1an4m58/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 3 Rodillos Esponja 2 Pulgadas Mango Plastico Pintar",
-      "precio_clp": 3990,
-      "url": "https://www.easy.cl/set-3-rodillos-esponja-2-pulgadas-mango-plastico-pintar-mk1ygpzfmw/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Kit para Pintar Bandeja con Rodillos 8 Piezas Total",
-      "precio_clp": 12990,
-      "url": "https://www.easy.cl/kit-para-pintar-bandeja-con-rodillos-8-piezas-total-mkx57tex0o/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 6 Rodillos Esponja 9 Pulgadas Mango Plastico Pintar",
-      "precio_clp": 18990,
-      "url": "https://www.easy.cl/set-6-rodillos-esponja-9-pulgadas-mango-plastico-pintar-mkj87o83i0/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "3153-206-COT26": {
-  "codigo": "3153-206-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:30",
-  "veredicto": "MARGINAL",
-  "productos": [
-   {
-    "codigo_producto": 72102401,
-    "nombre": "Servicios de pintura de exteriores",
-    "descripcion": "servicio de demarcacion de pintura termoplastica con reflectante, se adjunta documento con detalle tecnico para la oferta.",
-    "cantidad": 410.0,
-    "unidad": "MTK"
-   }
-  ],
-  "resultados_precio": {
-   "Servicios de pintura de exteriores": {
-    "query": "servicios de pintura de exteriores",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Pintura Spray Ultra Cover 2X Negro Mate 340 g Rust-Oleum",
-      "precio_clp": 8890,
-      "url": "https://www.easy.cl/pintura-spray-ultra-cover-2x-negro-mate-340-g-rust-oleum-mkkolxbur6/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Pistola Pulverizadora de Pintura Nappo",
-      "precio_clp": 24990,
-      "url": "https://www.easy.cl/pistola-pulverizadora-de-pintura-nappo-mkk19s3ho6/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Pintura Spray Ultra Cover 2X Blanco Mate 340 g Rust-Oleum",
-      "precio_clp": 8890,
-      "url": "https://www.easy.cl/pintura-spray-ultra-cover-2x-blanco-mate-340-g-rust-oleum-mkn4k4a9sm/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Pintura Impermeable Pisos Atérmicos-piscinas 4 lts Crema",
-      "precio_clp": 59990,
-      "url": "https://www.easy.cl/pintura-impermeable-pisos-atermicos-piscinas-4-lts-crema-mkcau01zni/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Pintura Para Parachoques Gris Texturado MTN WEPRO 400 ml",
-      "precio_clp": 18990,
-      "url": "https://www.easy.cl/pintura-para-parachoques-gris-texturado-mtn-wepro-400-ml-mkrpnncknx/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "5585-82-COT26": {
-  "codigo": "5585-82-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:00",
-  "veredicto": "NO RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 50192501,
-    "nombre": "Sandwiches y canapés con relleno frescos",
-    "descripcion": "Suministro de Sándwich fríos opciones clásicos y veganos, para las capacitaciones de los monitores e instructores y para la Semana de ingreso de los nuevos estudiantes de la FCFM. Según archivo adjunto.",
-    "cantidad": 1983.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Sandwiches y canapés con relleno frescos": {
-    "query": "sandwiches y canapés con relleno frescos",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Lonchera Infantil Azul con Compartimentos y Cuchara Para Comida y Snacks Niños",
-      "precio_clp": 7990,
-      "url": "https://www.easy.cl/lonchera-infantil-azul-con-compartimentos-y-cuchara-para-comida-y-snacks-ninos-mk8a4z9i54/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Lonchera Infantil Azul con Compartimentos y Cuchara Para Comida y Snacks Niños",
-      "precio_clp": 8990,
-      "url": "https://www.easy.cl/lonchera-infantil-azul-con-compartimentos-y-cuchara-para-comida-y-snacks-ninos-mk0ibp2q5n/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Tostadora Panini Oster 2880 1400w Revestimiento Ceramica",
-      "precio_clp": 68990,
-      "url": "https://www.easy.cl/tostadora-panini-oster-2880-1400w-revestimiento-ceramica-mkavp5zdxa/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "3497-582-COT26": {
   "codigo": "3497-582-COT26",
   "demo": false,
@@ -2657,135 +1505,6 @@
       "disponible": true
      }
     ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "765-64-COT26": {
-  "codigo": "765-64-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "TK-5382K",
-    "cantidad": 6.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "TK-5382C",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "TK-5382M",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "TK-5382Y",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 508A / CF363A",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 508A / CF361A",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 508A / CF362A",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 508A / CF360A",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 414A / W2023A",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 414A / W2021A",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 414A / W2022A",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 414A / W2020A",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 202A / CF503A",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 202A / CF501A",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 202A / CF502A",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 44103103,
-    "nombre": "Tóner",
-    "descripcion": "HP 202A / CF500A",
-    "cantidad": 2.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Tóner": {
-    "query": "tóner toners y tintas según requerimiento técnico adjunto",
-    "precios": [],
     "errores": []
    }
   },
@@ -3457,44 +2176,6 @@
   },
   "mejor_cotizacion_neta": null
  },
- "3808-207-COT26": {
-  "codigo": "3808-207-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 90121503,
-    "nombre": "Servicio de fletes",
-    "descripcion": "Recorrido de reemplazo",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 90121503,
-    "nombre": "Servicio de fletes",
-    "descripcion": "Purén – Parque Nacional Tolhuaca Purén 338 kilómetros aprox. ida y regreso",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 90121503,
-    "nombre": "Servicio de fletes",
-    "descripcion": "Purén -  Caleta  Chome, ida y regreso 526 kilómetros aprox.",
-    "cantidad": 1.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Servicio de fletes": {
-    "query": "servicio de fletes",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "3179-361-COT26": {
   "codigo": "3179-361-COT26",
   "demo": false,
@@ -3555,50 +2236,1481 @@
   },
   "mejor_cotizacion_neta": null
  },
- "1627-531-COT26": {
-  "codigo": "1627-531-COT26",
+ "696750-93-COT26": {
+  "codigo": "696750-93-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:00",
-  "veredicto": "SIN DATOS",
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-17 12:00",
+  "veredicto": "RENTABLE",
   "productos": [
    {
-    "codigo_producto": 42295501,
-    "nombre": "Implantes cardiovasculares",
-    "descripcion": "Prótesis vascular lisa recta pared estándar de 6 mm de diámetro por ENTRE 40 a 50 cm de largo, hecha de politetrafluoroetileno expandido (ePTFE), estéril, desechable.",
-    "cantidad": 12.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 42295501,
-    "nombre": "Implantes cardiovasculares",
-    "descripcion": "Parche vascular de carótida de 10 x 75 mm, fabricado en poliéster tejido tipo knitted (tejido de punto), precoagulado con colágeno. Grosor de pared aproximado de 0,65 mm y permeabilidad al agua igual o menor a 5 ml/cm²/min a 120 mmHg. Dispositivo estéril (óxido de etileno), de un solo uso",
-    "cantidad": 3.0,
-    "unidad": "EA"
+    "codigo_producto": 72131702,
+    "nombre": "Construcción de obras civiles",
+    "descripcion": "Servicio integral de revestimiento interior de muros tipo Volcapol (51,8 m²) y pintura interior (170 m², incluye cielos 3° piso) en Sala de Reuniones y 5 oficinas de Fiscalía Local de Valdivia, Av. Francia 2690. Incluye terminación de madera en ventanas, retiro/reinstalación de radiadores y A/C. Plazo fatal: 31/12/2026 (inicio desde aviso de adjudicación). Cotizar con desglose de partidas y adjuntar Declaración Jurada MP. Ver EETT y fotos adjuntas.",
+    "cantidad": 1.0,
+    "unidad": "000"
    }
   ],
   "resultados_precio": {
-   "Implantes cardiovasculares": {
-    "query": "implantes cardiovasculares",
+   "Construcción de obras civiles": {
+    "query": "construcción de obras civiles",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Topper De Camiones De Construcción",
+      "precio_clp": 2990,
+      "url": "https://www.easy.cl/topper-de-camiones-de-construccion-mkai8mx6xk/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Topper Camiones De Construcción 7pcs",
+      "precio_clp": 2990,
+      "url": "https://www.easy.cl/topper-camiones-de-construccion-7pcs-mkzsloz9r1/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Canastillo de fierro Alt-590 mm 18x18 cm para poste Hex 23 mm",
+      "precio_clp": 46500,
+      "url": "https://www.easy.cl/canastillo-de-fierro-alt-590-mm-18x18-cm-para-poste-hex-23-mm-mkwg7s39u5/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Canastillo de fierro Alt-355 mm 17x17 cm para poste Hex 23 mm",
+      "precio_clp": 39000,
+      "url": "https://www.easy.cl/canastillo-de-fierro-alt-355-mm-17x17-cm-para-poste-hex-23-mm-mku292xmn0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "BOMBA SUMERGIBLE DRENAJE TSURUMI HS2.4S-50 | 0,5 HP, DESCARGA 2' | LODERA | AGUA TURBIA",
+      "precio_clp": 639900,
+      "url": "https://www.easy.cl/bomba-sumergible-drenaje-tsurumi-hs24s-50-05-hp-descarga-2-lodera-agua-turbia-mk7zt4g45e/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "5855-227-COT26": {
+  "codigo": "5855-227-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 22:30",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 78111803,
+    "nombre": "Servicios de autobuses contratados",
+    "descripcion": "10 recorridos en microbús (ida y retorno) para el 18 de diciembre de 2026, con arribo al Pueblo de Camarones a las 08:30 horas y retorno desde las 17:18 horas, cada servicio debe prestarse en microbuses año 2021 o posterior, con capacidad mínima para 25 pasajeros, documentación y equipamiento de seguridad al día, combustible incluido y conductor con licencia vigente y experiencia demostrable en la ruta, conforme bases técnicas adjuntas (complete formulario de postulacion).",
+    "cantidad": 1.0,
+    "unidad": "000"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de autobuses contratados": {
+    "query": "servicios de autobuses contratados",
     "precios": [],
     "errores": []
    }
   },
   "mejor_cotizacion_neta": null
  },
- "2446-1260-COT26": {
-  "codigo": "2446-1260-COT26",
+ "1533460-160-COT26": {
+  "codigo": "1533460-160-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:00",
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 20:40",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 53102502,
+    "nombre": "Corbatas, bufandas, echarpes o pañuelos para cuellos",
+    "descripcion": "Adquisición de gorro legionario, gorro tipo jockey y bandanas SEGUN TDR ADJUNTO",
+    "cantidad": 50.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 53102503,
+    "nombre": "Sombreros",
+    "descripcion": "Adquisición de gorro legionario, gorro tipo jockey y bandanas SEGUN TDR ADJUNTO",
+    "cantidad": 100.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Corbatas, bufandas, echarpes o pañuelos para cuellos": {
+    "query": "corbatas bufandas echarpes o pañuelos para cuellos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Set De Organizadores De Cajones Ropa Interior Plegable X4",
+      "precio_clp": 5990,
+      "url": "https://www.easy.cl/set-de-organizadores-de-cajones-ropa-interior-plegable-x4-mk0vip3yho/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Set De Organizadores De Cajones Ropa Interior Plegable X4",
+      "precio_clp": 5990,
+      "url": "https://www.easy.cl/set-de-organizadores-de-cajones-ropa-interior-plegable-x4-mkzttxy336/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Sombreros": {
+    "query": "sombreros adquisición de gorro legionario gorro tipo jockey y bandanas segun tdr adjunto",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1533460-159-COT26": {
+  "codigo": "1533460-159-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 20:35",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 42132205,
+    "nombre": "Guantes quirúrgicos",
+    "descripcion": "Adquisición de guantes de nitrilo, chalecos reflectantes, overoles desechables y protección auditiva SEGUN TDR ADJUNTO",
+    "cantidad": 15.0,
+    "unidad": "BX"
+   },
+   {
+    "codigo_producto": 46181531,
+    "nombre": "Ropa reflectante o accesorios",
+    "descripcion": "Adquisición de guantes de nitrilo, chalecos reflectantes, overoles desechables y protección auditiva SEGUN TDR ADJUNTO",
+    "cantidad": 20.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46181901,
+    "nombre": "Protectores de oídos",
+    "descripcion": "Adquisición de guantes de nitrilo, chalecos reflectantes, overoles desechables y protección auditiva SEGUN TDR ADJUNTO",
+    "cantidad": 20.0,
+    "unidad": "PR"
+   },
+   {
+    "codigo_producto": 53102102,
+    "nombre": "Overol y sobretodo para hombre",
+    "descripcion": "Adquisición de guantes de nitrilo, chalecos reflectantes, overoles desechables y protección auditiva SEGUN TDR ADJUNTO",
+    "cantidad": 20.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Guantes quirúrgicos": {
+    "query": "guantes quirúrgicos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "PACK DE 100 GUANTES DESECHABLE QUIRURGICOS TALLA M LAU",
+      "precio_clp": 27990,
+      "url": "https://www.easy.cl/pack-de-100-guantes-desechable-quirurgicos-talla-m-lau-mk4r3yhyuq/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Guante Esteril Quirurgico Cranberry Talla 7 Caja X 50 Pares",
+      "precio_clp": 19980,
+      "url": "https://www.easy.cl/guante-esteril-quirurgico-cranberry-talla-7-caja-x-50-pares-mkgytdvngm/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Quirurgico Esteril Cranberry Talla 8 Caja 50 Pares Blanco",
+      "precio_clp": 22990,
+      "url": "https://www.easy.cl/quirurgico-esteril-cranberry-talla-8-caja-50-pares-blanco-mkns5gmc5h/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Guante Quirurgico Esteril Cranberry Talla 8 Caja 50 Pares",
+      "precio_clp": 21480,
+      "url": "https://www.easy.cl/guante-quirurgico-esteril-cranberry-talla-8-caja-50-pares-mkmr32chnn/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Guante Quirurgico Esteril Talla 6 Caja X 50 Pares Cranberry",
+      "precio_clp": 21480,
+      "url": "https://www.easy.cl/guante-quirurgico-esteril-talla-6-caja-x-50-pares-cranberry-mkbk8g8l9d/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Ropa reflectante o accesorios": {
+    "query": "ropa reflectante o accesorios",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Organizador 8 Divisiones Ropa Interior Accesorios",
+      "precio_clp": 7990,
+      "url": "https://www.easy.cl/organizador-8-divisiones-ropa-interior-accesorios-mk46bqiz7q/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Plancha De Ropa A Vapor Portatil Vaporizador Accesorios",
+      "precio_clp": 41545,
+      "url": "https://www.easy.cl/plancha-de-ropa-a-vapor-portatil-vaporizador-accesorios-mklisjnl81/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Perchero Multifuncional Organizador Ropa Zapatos Accesorios",
+      "precio_clp": 16990,
+      "url": "https://www.easy.cl/perchero-multifuncional-organizador-ropa-zapatos-accesorios-mk9aca03kb/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Organizador De Bebé: Ropa, Calcetines Y Accesorios Beige Beige",
+      "precio_clp": 8860,
+      "url": "https://www.easy.cl/organizador-de-bebe-ropa-calcetines-y-accesorios-beige-beige-mksch97gto/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Organizador De Bebé: Ropa, Calcetines Y Accesorios Beige Beige",
+      "precio_clp": 8250,
+      "url": "https://www.easy.cl/organizador-de-bebe-ropa-calcetines-y-accesorios-beige-beige-mk6j75g3zk/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Protectores de oídos": {
+    "query": "protectores de oídos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Pack 10 Parches Impermeable Protector Oidos Para Bebes Bano",
+      "precio_clp": 8990,
+      "url": "https://www.easy.cl/pack-10-parches-impermeable-protector-oidos-para-bebes-ba-o-mk6htcoaw6/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Tapones Auditivos Ni os Pluggies 26 dB",
+      "precio_clp": 34990,
+      "url": "https://www.easy.cl/tapones-auditivos-ni-os-pluggies-26-db-mk6oicmn35/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Woo Kids – Tapones Auditivos para Niños desde 4 Años 23 dB",
+      "precio_clp": 17990,
+      "url": "https://www.easy.cl/woo-kids-tapones-auditivos-para-ninos-desde-4-anos-23-db-mk098lzrpr/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Woo Zen 2 – Tapones Auditivos para Dormir de Silicona 27 dB",
+      "precio_clp": 16990,
+      "url": "https://www.easy.cl/woo-zen-2-tapones-auditivos-para-dormir-de-silicona-265-db-mkbzybuhno/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Woo Pro – Tapones Auditivos de Máxima Reducción de Ruido 38 dB",
+      "precio_clp": 19990,
+      "url": "https://www.easy.cl/woo-pro-tapones-auditivos-de-maxima-reduccion-de-ruido-378-db-mkxhdqclye/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Overol y sobretodo para hombre": {
+    "query": "overol y sobretodo para hombre",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Overol Reflectante Gabardina Hombre Alta Visibilidad Trabajo",
+      "precio_clp": 11990,
+      "url": "https://www.easy.cl/overol-reflectante-gabardina-hombre-alta-visibilidad-trabajo-mk9jwmp1ru/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "OVEROL POPLIN AZUL",
+      "precio_clp": 5990,
+      "url": "https://www.easy.cl/overol-poplin-azul-mkfvccvtxa/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Overol de Trabajo Actium Canvas",
+      "precio_clp": 40990,
+      "url": "https://www.easy.cl/overol-de-trabajo-actium-canvas-mkhdsiegg3/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "OVEROL POPLIN C/CINTA AZUL",
+      "precio_clp": 7990,
+      "url": "https://www.easy.cl/overol-poplin-ccinta-azul-mk7bpw6n25/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "OVEROL POPLIN C/CINTA NARANJO",
+      "precio_clp": 7990,
+      "url": "https://www.easy.cl/overol-poplin-ccinta-naranjo-mk9n536xew/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1533460-158-COT26": {
+  "codigo": "1533460-158-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 20:30",
+  "veredicto": "NO RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 53102710,
+    "nombre": "Uniformes corporativos",
+    "descripcion": "Adquisición de poleras y cortavientos de verano SEGUN TDR ADJUNTO",
+    "cantidad": 150.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Uniformes corporativos": {
+    "query": "uniformes corporativos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Estampadora Térmica 38x38 Cm Bandeja Deslizable Verde",
+      "precio_clp": 335990,
+      "url": "https://www.easy.cl/estampadora-termica-38x38-cm-bandeja-deslizable-verde-mkkc56bubn/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Estampadora de jockey - Automática · Rosada",
+      "precio_clp": 245990,
+      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-rosada-mkuv73nybj/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Estampadora de jockey - Automática · Verde Menta",
+      "precio_clp": 245990,
+      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-verde-menta-mkhux45j4t/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1533460-157-COT26": {
+  "codigo": "1533460-157-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 20:20",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 46181504,
+    "nombre": "Guantes protectores",
+    "descripcion": "Adquisición de guantes de seguridad y cascos SEGUN TDR ADJUNTO",
+    "cantidad": 100.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 46181704,
+    "nombre": "Cascos de protección",
+    "descripcion": "Adquisición de guantes de seguridad y cascos SEGUN TDR ADJUNTO",
+    "cantidad": 50.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Guantes protectores": {
+    "query": "guantes protectores",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Guantilla Protectores Para Taekwondo Guardamanos Guantes",
+      "precio_clp": 14090,
+      "url": "https://www.easy.cl/guantilla-protectores-para-taekwondo-guardamanos-guantes-mky9h2s4nu/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Guantes Cuero Liso Para Moto Motowolf Con Protectores",
+      "precio_clp": 29990,
+      "url": "https://www.easy.cl/guantes-cuero-liso-para-moto-motowolf-con-protectores-mkcr6oq2mp/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Cascos de protección": {
+    "query": "cascos de protección",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "CASCOS MULTISPORT TRIP INVICTUS NEGRO",
+      "precio_clp": 54990,
+      "url": "https://www.easy.cl/cascos-multisport-trip-invictus-negro-mkidtltvon/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "FONO STEELPRO SAMURAI 501 SNR 26DB ISP PARA CASCO",
+      "precio_clp": 11490,
+      "url": "https://www.easy.cl/fono-steelpro-samurai-501-snr-26db-isp-para-casco-mk6y7fqpe0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Casco de Moto MT Helmets - ATOM SV Híbrido B7 azul Brillo + Antiempañante Fogoff",
+      "precio_clp": 95990,
+      "url": "https://www.easy.cl/casco-de-moto-mt-helmets-atom-sv-hibrido-b7-azul-brillo-antiempanante-fogoff-mkbrq0n5mf/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "CASCO BICICLETA LAZER GENESIS MIPS CE DEEP OCEAN L",
+      "precio_clp": 385960,
+      "url": "https://www.easy.cl/casco-bicicleta-lazer-genesis-mips-ce-deep-ocean-l-mkvegnjxnv/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "CASCO LAZER GENESIS MIPS CE BLACK S",
+      "precio_clp": 385960,
+      "url": "https://www.easy.cl/casco-lazer-genesis-mips-ce-black-s-mkl0dt94d1/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1533460-156-COT26": {
+  "codigo": "1533460-156-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 20:10",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 53111601,
+    "nombre": "Zapatos de hombre",
+    "descripcion": "Adquisición de zapatos de seguridad SEGUN TDR ADJUNTO",
+    "cantidad": 55.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Zapatos de hombre": {
+    "query": "zapatos de hombre",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Zapatos de playa hombre azul",
+      "precio_clp": 14990,
+      "url": "https://www.easy.cl/zapatos-de-playa-hombre-samia-azul-mkol825z27/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Zapatos de playa hombre color negro",
+      "precio_clp": 14990,
+      "url": "https://www.easy.cl/zapatos-de-playa-hombre-color-negro-mk8qhx1sja/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Hombre Mujer Zapatos Trabajo Tenis De Seguridad Industrial",
+      "precio_clp": 25990,
+      "url": "https://www.easy.cl/hombre-mujer-zapatos-trabajo-tenis-de-seguridad-industrial-mk9a6s4sc2/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Mochila de cuero hombre Guante negro",
+      "precio_clp": 149990,
+      "url": "https://www.easy.cl/mochila-de-cuero-hombre-guante-negro-mkbhfujcvk/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Mochila de cuero hombre Guante chocolate",
+      "precio_clp": 99990,
+      "url": "https://www.easy.cl/mochila-de-cuero-hombre-guante-chocolate-mk9bk83ayr/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "696750-92-COT26": {
+  "codigo": "696750-92-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-17 08:30",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 72131502,
+    "nombre": "Construcción de casas",
+    "descripcion": "Servicio de pintura exterior y techumbre para la Fiscalía Local de San José de la Mariquina (13x13x7,5 m). Incluye preparación de superficies, muros Gris Perla (RAL 7047), marcos, cornisas, volúmenes, rejas y pilares Gris Marengo/Antracita (RAL 7016), puerta Gris Carbón y techo con pintura y anticorrosivo Grafito Oscuro (persianas de aluminio sin pintar). Entrega máx.: 31/12/2026. Ver EETT y anexo adjunto.",
+    "cantidad": 1.0,
+    "unidad": "000"
+   }
+  ],
+  "resultados_precio": {
+   "Construcción de casas": {
+    "query": "construcción de casas",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "RUEDA PORTON A80 100MM UYU",
+      "precio_clp": 16132,
+      "url": "https://www.easy.cl/rueda-porton-a80-100mm-uyu-mkxnlwurnd/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "ELECTROBOMBA CENTRIFUGA 1HP 1\" X 1\" 220V 50HZ AQUASTRONG",
+      "precio_clp": 129530,
+      "url": "https://www.easy.cl/electrobomba-centrifuga-1hp-1-x-1-220v-50hz-aquastrong-mksgi05e4t/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Electrobomba Centrífuga Jet 1.2hp 220v Aquastrong",
+      "precio_clp": 176253,
+      "url": "https://www.easy.cl/electrobomba-centrifuga-jet-12hp-220v-aquastrong-mkhw0pylqj/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Grada de Goma Estriada 151 x 32cm x 5mm Negro Amarillo Alto Tr fico",
+      "precio_clp": 17990,
+      "url": "https://www.easy.cl/grada-de-goma-estriada-151-x-32cm-x-5mm-negro-amarillo-alto-tr-fico-mkqz8nnsco/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Grada de Goma Estriada 121 x 32cm x 5mm Negro Amarillo Alto Tr fico",
+      "precio_clp": 13990,
+      "url": "https://www.easy.cl/grada-de-goma-estriada-121-x-32cm-x-5mm-negro-amarillo-alto-tr-fico-mk93xfn2o1/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1359575-180-COT26": {
+  "codigo": "1359575-180-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 19:17",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 41122104,
+    "nombre": "Matraces de cultivo de tejidos",
+    "descripcion": "Ver terminos de referencia.",
+    "cantidad": 1.0,
+    "unidad": "000"
+   }
+  ],
+  "resultados_precio": {
+   "Matraces de cultivo de tejidos": {
+    "query": "matraces de cultivo de tejidos",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1233613-594-COT26": {
+  "codigo": "1233613-594-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 19:30",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 32101514,
+    "nombre": "Amplificadores",
+    "descripcion": "Amplificador De Guitarra Marca Sugerida O Similar A Code50 – Marshall (Scorpion 45w) Para la Escuela Elba Ojeda RBD 8449",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 32101514,
+    "nombre": "Amplificadores",
+    "descripcion": "Amplificador De Guitarra Marca Sugerida O Similar A Code50 Marshall (Scorpion 45w) Para la Escuela Villa Las Nieves RBD 24313",
+    "cantidad": 3.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 32101514,
+    "nombre": "Amplificadores",
+    "descripcion": "Ampli Bajo 150w Hiwatt Bulldog 77.  Para la Escuela España RBD 8434",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 45111704,
+    "nombre": "Consolas de mezcla de sonidos",
+    "descripcion": "Mixer Análogo Behringer Xenyx 1204usb. Para la Escuela Arturo Prat RBD 8437",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161512,
+    "nombre": "Parlantes",
+    "descripcion": "Caja Acústica 15 Activa Jblpromax 15. Para la Escuela Portugal RBD 8436",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161512,
+    "nombre": "Parlantes",
+    "descripcion": "Cajas Mackie Activas. Para la Escuela Croacia RBD 8438",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161512,
+    "nombre": "Parlantes",
+    "descripcion": "Caja Acústica Pasiva 700 W Programa / 1400 W Peak Para el Liceo Hernando De Magallanes RBD 8474",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Microfonia Básico Para La Batería. Para la Escuela Croacia RBD 8438",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Micrófono Ambientales. Para la Escuela Croacia RBD 8438",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Kit De Micrófono Batería Shure Pgadrumkit7. Para la Escuela Villa Las Nieves RBD 24313",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Micrófonos Jbl Micbr2 Inalámbrico Dual-Channel Cardioide Negro. Para el Liceo María Behety RBD 8425",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Dji Micrófono Inalámbrico Mic Mini 2 Tx + 1 Rx - Negro. Para la Escuela Manuel Bulnes RBD 24302",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Micrófono Inalámbrico Solapa Lavalier Linkon-Negro. Para el Liceo Politécnico Raúl Silva Henríquez RBD 24316",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Micrófono Inalámbrico Marca Sugerida O Similar A  Jbl (Dos Micrófonos Con Receptor De Doble Canal) Para la Escuela Pampa Guanaco RBD 24341",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Micrófono Inalámbrico Marca Sugerida O Similar A  Jbl (Dos Micrófonos Con Receptor De Doble Canal) Para el Jardín Infantil Piececitos RBD 12101025",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 52161520,
+    "nombre": "Micrófonos",
+    "descripcion": "Micrófono Dinámico, Sugerencia Marca: Shure Sv200. Para el Jardín Infantil Shenu RBD 12401009",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 60131507,
+    "nombre": "Accesorios para instrumentos de percusión",
+    "descripcion": "Cajón (Cuerdas) Headliner Meinl Percussion Hcaj1nt. Para la Escuela España RBD 8434",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Amplificadores": {
+    "query": "amplificadores",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Pack 2 Amplificadores RGB HS Compact 12 24V 3x120W Metal Negro",
+      "precio_clp": 32090,
+      "url": "https://www.easy.cl/pack-2-amplificadores-rgb-hs-compact-12-24v-3x120w-metal-negro-mkqu7hj7a6/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pro-Ject Phono Box S2 Ultra - Preamplificador para tornamesa - Negro",
+      "precio_clp": 257000,
+      "url": "https://www.easy.cl/pro-ject-phono-box-s2-ultra-preamplificador-para-tornamesa-negro-mklsn3fput/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pro-Ject Phono Box S2 Ultra - Preamplificador para tornamesa - Plata",
+      "precio_clp": 257000,
+      "url": "https://www.easy.cl/pro-ject-phono-box-s2-ultra-preamplificador-para-tornamesa-plata-mk4r142ju9/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cable USB A - B Connect 0.75m QED",
+      "precio_clp": 11990,
+      "url": "https://www.easy.cl/cable-usb-a-b-connect-075m-qed-mk3yklfnye/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cable USB A - B Connect 1.5M QED",
+      "precio_clp": 16990,
+      "url": "https://www.easy.cl/cable-usb-a-b-connect-15m-qed-mkhdamyvwm/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Consolas de mezcla de sonidos": {
+    "query": "consolas de mezcla de sonidos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Micrófono Audio-Technica Dinámico Cardioide Ae4100",
+      "precio_clp": 179990,
+      "url": "https://www.easy.cl/microfono-audio-technica-dinamico-cardioide-ae4100-mk0jgrai2u/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Audifonos Beyerdynamic DT 990 PRO 80 Ohmios",
+      "precio_clp": 241500,
+      "url": "https://www.easy.cl/audifonos-beyerdynamic-dt-990-pro-80-ohmios-mk1h83iou1/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Audifonos Beyerdynamic DT 770 PRO X",
+      "precio_clp": 281750,
+      "url": "https://www.easy.cl/audifonos-beyerdynamic-dt-770-pro-x-mkchcan5te/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Parlantes": {
+    "query": "parlantes caja acústica 15 activa jblpromax 15 para la escuela portugal rbd 8436",
+    "precios": [],
+    "errores": []
+   },
+   "Micrófonos": {
+    "query": "micrófonos microfonia básico para la batería para la escuela croacia rbd 8438",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1552-210-COT26": {
+  "codigo": "1552-210-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-18 16:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 23181506,
+    "nombre": "Maquinaria de lavado",
+    "descripcion": "Hidrolavadora portátil con asa para transporte.\tMotor de 2.2 kW o superior.\n\nDe acuerdo a las EETT.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 47121702,
+    "nombre": "Envases para residuos o forros rígidos",
+    "descripcion": "- 3 contenedor Polietileno de Alta Densidad con tapa pedal 1.100 lt (gris)\n- 10 contenedor Polietileno de Alta Densidad con tapa y pedal 120 lt (6 gris, 2\namarillo, 2 rojos)\n- 70 contenedor Polietileno de Alta Densidad con tapa y pedal 20 lt (gris)\n- 129 contenedor Polietileno de Alta Densidad con tapa y pedal 50 lt (2 rojos, 13\namarillos, 114 grises)\n\nDe acuerdo a las EETT.",
+    "cantidad": 212.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Maquinaria de lavado": {
+    "query": "maquinaria de lavado",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "HIDROLAVADORA INDUSTRIAL 3100W SOIN",
+      "precio_clp": 286990,
+      "url": "https://www.easy.cl/hidrolavadora-industrial-3100w-soin-mkhl66v2ud/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Grasa Multiproposito Mobil XHP222 Azul 390 Grs",
+      "precio_clp": 13500,
+      "url": "https://www.easy.cl/grasa-multiproposito-mobil-xhp222-azul-390-grs-mkk9iln17a/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Alfombra De Baño Ovalada Antideslizante Súper Absorbente #2",
+      "precio_clp": 37990,
+      "url": "https://www.easy.cl/alfombra-de-bano-ovalada-antideslizante-super-absorbente-2-mklx1yz9aw/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Alfombra De Baño Antideslizante Super Absorbente #10",
+      "precio_clp": 37990,
+      "url": "https://www.easy.cl/alfombra-de-bano-antideslizante-super-absorbente-10-mk30axu4b4/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Alfombra De Baño Ovalada Antideslizante Súper Absorbente #2",
+      "precio_clp": 37990,
+      "url": "https://www.easy.cl/alfombra-de-bano-ovalada-antideslizante-super-absorbente-2-mkm9t1nx6f/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Envases para residuos o forros rígidos": {
+    "query": "envases para residuos o forros rígidos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Dispensador Jabón Espuma Vidrio Transparente",
+      "precio_clp": 33990,
+      "url": "https://www.easy.cl/dispensador-jabon-espuma-vidrio-transparente-mkonobrp8l/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Dispensador Jabón Espuma Vidrio Transparente",
+      "precio_clp": 19950,
+      "url": "https://www.easy.cl/dispensador-jabon-espuma-vidrio-transparente-mk2xkmmhnw/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Termo Sifon De Vidrio Thermos 1 9lt Agua Caliente Fria",
+      "precio_clp": 19490,
+      "url": "https://www.easy.cl/termo-sifon-de-vidrio-thermos-1-9lt-agua-caliente-fria-mkhji0rs6c/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "4293-38-COT26": {
+  "codigo": "4293-38-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 19:15",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 80151503,
+    "nombre": "Información comercial",
+    "descripcion": "Se requiere adquirir una bolsa de 5.000 consultas de Acceso Bases de Datos de informes comerciales (INDICAR MONTO TOTAL DEL SERVICIO REQUERIDO, NO EL VALOR POR CONSULTA)\n\nMINIMO DE 25.000.000 DE PERSONAS NATURALES Y JURÍDICAS QUE INTEGRAN LA BASE DE DATOS EN SU TOTALIDAD.\nNIVEL DE UTILIZACIÓN DEL SISTEMA EN EL MERCADO.\nCOSTO TOTAL DE LA PROPUESTA.",
+    "cantidad": 1.0,
+    "unidad": "BG"
+   }
+  ],
+  "resultados_precio": {
+   "Información comercial": {
+    "query": "información comercial",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Limpiador Exterior de Carburadores y Equipos de Inyeccion",
+      "precio_clp": 19200,
+      "url": "https://www.easy.cl/limpiador-exterior-de-carburadores-y-equipos-de-inyeccion-mkarvh4r35/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Spray Repelente de Roedores o Ratones Wurth 250 Ml",
+      "precio_clp": 13200,
+      "url": "https://www.easy.cl/spray-repelente-de-roedores-o-ratones-wurth-250-ml-mkalljqomq/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Hervidor de Agua con Chaqueta 10 Lts Ecobeck",
+      "precio_clp": 85990,
+      "url": "https://www.easy.cl/hervidor-de-agua-con-chaqueta-10-lts-ecobeck-mknlakr24a/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Partidor en Frio marca Abro 312 Grs",
+      "precio_clp": 13200,
+      "url": "https://www.easy.cl/partidor-en-frio-marca-abro-312-grs-mk27j171w1/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Limpiador de Frenos Embrague Cambios y Otros Liqui Moly",
+      "precio_clp": 16200,
+      "url": "https://www.easy.cl/limpiador-de-frenos-embrague-cambios-y-otros-liqui-moly-mkl3lisnw7/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2735-1580-COT26": {
+  "codigo": "2735-1580-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-21 19:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 39121311,
+    "nombre": "Accesorios eléctricos",
+    "descripcion": "Adquisición de Materiales Eléctricos segun especificaciones, condiciones e imagenes de referencia en archivo adjunto.",
+    "cantidad": 1.0,
+    "unidad": "000"
+   }
+  ],
+  "resultados_precio": {
+   "Accesorios eléctricos": {
+    "query": "accesorios eléctricos",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Kit Funda Cubre Asiento Auto Premium Luxury",
+      "precio_clp": 188990,
+      "url": "https://www.easy.cl/kit-funda-cubre-asiento-auto-premium-luxury-mkpj83w13d/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Electroestimulador digital terapéutico con pantalla LCD",
+      "precio_clp": 11990,
+      "url": "https://www.easy.cl/electroestimulador-digital-terapeutico-con-pantalla-lcd-mk4k516tyi/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Probador Circuito Eléctrico Batería Automotriz 6V 12V 24V",
+      "precio_clp": 25990,
+      "url": "https://www.easy.cl/probador-circuito-electrico-bateria-automotriz-6v-12v-24v-mkntmae0xp/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Probador Circuito Eléctrico Batería Automotriz 6V 12V 24V",
+      "precio_clp": 25990,
+      "url": "https://www.easy.cl/probador-circuito-electrico-bateria-automotriz-6v-12v-24v-mkmkca0wat/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Estante Cocina Para Horno Microondas Rack Organizador Hogar",
+      "precio_clp": 16983,
+      "url": "https://www.easy.cl/estante-cocina-para-horno-microondas-rack-organizador-hogar-mkt9eit1if/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1411-1805-COT26": {
+  "codigo": "1411-1805-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-19 08:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 76121701,
+    "nombre": "Tratamiento de aguas servidas",
+    "descripcion": "REPRACIÓN Y REPOSICIÓN DE DUCTO COLECTOR SANITARIO HORIZONTAL \"ANTEJARDIN A DESCARGA VERTICAL INTERIOR EN PVC D=110MM Y TERMINACIONES\" SEGUN ANEXO REQUERIMIENTO ESPECIFICACIONES TECNICAS DE LA OBRA, SE ADJUNTA ETIMATIZADO DE PRESUPUESTO, ESPECIFICACIONES TECNICAS Y ANEXO 1.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Tratamiento de aguas servidas": {
+    "query": "tratamiento de aguas servidas",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Bacterias para fosas sépticas Fosalimbio 100 gr",
+      "precio_clp": 5990,
+      "url": "https://www.easy.cl/bacterias-para-fosas-septicas-fosalimbio-100-gr-elimina-olores-y-desintegra-materia-organica-mkoo877ele/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "4013-303-COT26": {
+  "codigo": "4013-303-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 18:59",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42171701,
+    "nombre": "Mantas de rescate o de urgencia",
+    "descripcion": "ANT.\tPRODUCTO\tDESCRIPCIÓN\tVALOR UNITARIO NETO\tVALOR TOTAL NETO\n1.500 unidades\tScalp Vein N.º 21 G Vacutainer\tMariposa estéril para extracción y administración IV, calibre 21 G.\t \n100 unidades\tClorhexidina 2%\tSolución para lavado de heridas, frasco de 125 ml.\t \n20 cajas\tGuantes estériles 6.5\tGuantes quirúrgicos de látex estériles. 400 pares por caja; total \n100 unidades\tMantas térmicas\tManta isotérmica de emergencia para conservación de tempe",
+    "cantidad": 1.0,
+    "unidad": "PACK"
+   }
+  ],
+  "resultados_precio": {
+   "Mantas de rescate o de urgencia": {
+    "query": "mantas de rescate o de urgencia",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1126922-1247-COT26": {
+  "codigo": "1126922-1247-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-17 10:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 21101901,
+    "nombre": "Ordeñadoras",
+    "descripcion": "BALANZA PESAJE ANIMAL, SEGÚN TDR",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 21101901,
+    "nombre": "Ordeñadoras",
+    "descripcion": "BRETE, SEGÚN TDR",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 21101901,
+    "nombre": "Ordeñadoras",
+    "descripcion": "EQUIPO DE ORDEÑA, SEGÚN TDR",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 21101901,
+    "nombre": "Ordeñadoras",
+    "descripcion": "LECTOR DE ARETES, SEGÚN TDR",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Ordeñadoras": {
+    "query": "ordeñadoras balanza pesaje animal según tdr",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2583-955-COT26": {
+  "codigo": "2583-955-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 18:35",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 42192207,
+    "nombre": "Camillas de paciente o accesorios de camilla",
+    "descripcion": "Se solicitan Camillas Clínicas Hidráulicas para atención y traslado de pacientes. Estructura metálica acero esmaltado o similar, que sea resistente de superficie lavable. Altura y respaldo regulable, barandas laterales abatibles o retráctiles. Se anexa archivo con descripción completa del requerimiento (las ofertas deben regirse en un 100% a lo solicitado). Se solicita anexar ficha o descripción completa y fotografía de la oferta como obligatorio. Indicar garantía.",
+    "cantidad": 4.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Camillas de paciente o accesorios de camilla": {
+    "query": "camillas de paciente o accesorios de camilla",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2626-786-COT26": {
+  "codigo": "2626-786-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-17 10:30",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 30222059,
+    "nombre": "Estaciones de bombeo alcantarillado",
+    "descripcion": "SERVICIOS SEGÚN LO INDICADO EN TÉRMINOS TÉCNICOS DE REFERENCIA, PARA LOS ANEXOS ADJUNTOS Y DECLARACIÓN JURADA EN LA PRESENTE COMPRA ÁGIL DEBEN SER COMPLETADOS Y ADJUNTADOS POR EL OFERENTE.EL PROVEEDOR QUE NO ADJUNTA LOS DOCUMENTOS SOLICITADOS, ANEXOS Y DECLARACIÓN JURADA DEBIDAMENTE COMPLETADOS, Y NO CUMPLE CON EL PRESUPUESTO DISPONIBLE SERÁ DECLARADO INADMISIBLE.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Estaciones de bombeo alcantarillado": {
+    "query": "estaciones de bombeo alcantarillado",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "4013-281-COT26": {
+  "codigo": "4013-281-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 18:32",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 14111509,
+    "nombre": "Artículos de papelería",
+    "descripcion": "15 cajas de lapiz mina (12 unidades c/u)\n5 cajas de goma de borrar (12 unidades c/u)\n30 reglas plásticas\n50 Archivadores lomo ancho tamaño oficio color azul RHEIN\n30 cuchillos cartoneros\n50 correctores líquidos\n30 corcheteras (16cm)\n30 perforadoras (30 hojas)\n15 dedal de goma (talla m)\n15 dedal de goma (talla l)\n300 láminas para termolaminar (oficio)\n5 cajas de destacadores (diferentes colores)\n10 cajas de",
+    "cantidad": 1.0,
+    "unidad": "KIT"
+   }
+  ],
+  "resultados_precio": {
+   "Artículos de papelería": {
+    "query": "artículos de papelería",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "ESCRITORIO DE NIÑO AJUSTABLE EN ALTURA CON SOPORTE MAS SILLA",
+      "precio_clp": 319990,
+      "url": "https://www.easy.cl/escritorio-de-nino-ajustable-en-altura-con-soporte-mas-silla-mksw0kgfyk/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Escritorio infantil ergonómico altura ajustable + tablero inclinable +Silla",
+      "precio_clp": 319990,
+      "url": "https://www.easy.cl/escritorio-infantil-ergonomico-altura-ajustable-tablero-inclinable-silla-mk8bv5yra8/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Escritorio infantil ergonómico altura ajustable + tablero inclinable +Silla",
+      "precio_clp": 319990,
+      "url": "https://www.easy.cl/escritorio-infantil-ergonomico-altura-ajustable-tablero-inclinable-silla-mkrgmcei52/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "ESCRITORIO DE NIÑA AJUSTABLE EN ALTURA CON SOPORTE MAS SILLA",
+      "precio_clp": 310990,
+      "url": "https://www.easy.cl/escritorio-de-nina-ajustable-en-altura-con-soporte-mas-silla-mkk8kajgjf/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "ESCRITORIO DE NIÑA AJUSTABLE EN ALTURA CON SOPORTE MAS SILLA",
+      "precio_clp": 320990,
+      "url": "https://www.easy.cl/escritorio-de-nina-ajustable-en-altura-con-soporte-mas-silla-mkbqnu64do/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2080-1125-COT26": {
+  "codigo": "2080-1125-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 18:25",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 42242003,
+    "nombre": "Dispositivos de sujeción protésica o accesorios",
+    "descripcion": "PAB-0730 Campo quirúrgico de incisión yodado adhesivo. Campo de dimensión 66x60cm., superficie con yodo 60x60cm.",
+    "cantidad": 300.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Dispositivos de sujeción protésica o accesorios": {
+    "query": "dispositivos de sujeción protésica o accesorios",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Kit Destornilladores De Precisión 26 En 1 Magnético",
+      "precio_clp": 11990,
+      "url": "https://www.easy.cl/kit-destornilladores-de-precision-26-en-1-magnetico-mks0ffzjxr/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Kit De Herramientas Precisión Ifixit Pro Tech Go 32 Puntas",
+      "precio_clp": 328990,
+      "url": "https://www.easy.cl/kit-de-herramientas-precision-ifixit-pro-tech-go-32-puntas-mkyliqf5br/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pegamento Liquido Mechanic B7000 Para Pantallas 55 ml",
+      "precio_clp": 6990,
+      "url": "https://www.easy.cl/pegamento-liquido-mechanic-b7000-para-pantallas-55-ml-mky76yl1qj/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1098710-284-COT26": {
+  "codigo": "1098710-284-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 18:30",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 43231512,
+    "nombre": "Software de gestión de licencias",
+    "descripcion": "Suscripción anual a plataforma y API de Inteligencia Artificial Conversacional (Plan Tier A, 6 asientos)",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Software de gestión de licencias": {
+    "query": "software de gestión de licencias",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Scanner Interfaz OP-COM V1.99 OBD2 Opel Chevrolet",
+      "precio_clp": 85990,
+      "url": "https://www.easy.cl/scanner-interfaz-op-com-v199-obd2-opel-chevrolet-mkls26mzbl/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Scanner Interfaz OP-COM V1.99 OBD2 Opel Chevrolet",
+      "precio_clp": 111990,
+      "url": "https://www.easy.cl/scanner-interfaz-op-com-v199-obd2-opel-chevrolet-mkvu8lhdqj/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Marca Ubhome M10 robot cortacesped RTK AI Vision para una navegacion precisa",
+      "precio_clp": 1164990,
+      "url": "https://www.easy.cl/marca-ubhome-m10-cortac-sped-robot-robot-cortac-sped-rtk-ai-vision-para-una-navegaci-n-precisa-mk2pb0qcjn/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Ubhome M10 Cortacesped robot robot cortacesped RTK AI Vision",
+      "precio_clp": 1399990,
+      "url": "https://www.easy.cl/ubhome-m10-cortacesped-robot-robot-cortacesped-rtk-ai-vision-mkctgp203l/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cerradura Inteligente WiFi Ezviz DL05 con Huella Digital",
+      "precio_clp": 157990,
+      "url": "https://www.easy.cl/cerradura-inteligente-wifi-ezviz-dl05-con-huella-digital-mkhd7qk4tr/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2920-248-COT26": {
+  "codigo": "2920-248-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-17 16:30",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 90121503,
+    "nombre": "Servicio de fletes",
+    "descripcion": "Servicio de Recepción, embalaje, bodegaje y embarque (flete) de carga municipal en Valparaiso la bodega deben ser en Valparaiso para asegurar así un embarque exitoso cumpliendo con las fechas y horarios de recepción que impone la Naviera. (indicar la dirección de las bodegas)\n\nEl detalle de la carga se detalla en documento adjunto. considerar que el volumen puede aumentar por posibles nuevas adjudicaciones de compras.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Servicio de fletes": {
+    "query": "servicio de fletes",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "873233-101-COT26": {
+  "codigo": "873233-101-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-18 09:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 76111503,
+    "nombre": "Servicios de mantenimiento de la iluminación",
+    "descripcion": "SERVICIO DE MANTENIMIENTO DE OFICINAS Y BAÑOS EN DEPENDENCIAS DEL POLICLÍNICO MÉDICO DENTAL DE PUERTO MONTT, SEGÚN ESPECIFICACIONES TÉCNICAS ADJUNTAS. VISITA A TERRENO OBLIGATORIA. FECHA DE LA VISITA: MIÉRCOLES 16 DE DICIEMBRE DE 2026 A LAS 15.00 HRS. EN LA DIRECCIÓN AVENIDA DIEGO PORTALES N° 2300, PUERTO MONTT, BASE NAVAL DE PUERTO MONTT. PLAZO DE ENTREGA EN DÍAS CORRIDOS E INDICAR GARANTÍA TRABAJOS.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de mantenimiento de la iluminación": {
+    "query": "servicios de mantenimiento de la iluminación",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Torre de Iluminacion Portatil TL 100 SITROL",
+      "precio_clp": 429000,
+      "url": "https://www.easy.cl/torre-de-iluminacion-portatil-tl-100-sitrol-mktxulitr0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Foco Led Solar Reflector Emergencia Camping 1000w",
+      "precio_clp": 24990,
+      "url": "https://www.easy.cl/foco-led-solar-reflector-emergencia-camping-1000w-mkbtji5m41/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Foco Proyector Led 50w Sensor De Movimiento Luz Fria Ip66",
+      "precio_clp": 12990,
+      "url": "https://www.easy.cl/foco-proyector-led-50w-sensor-de-movimiento-luz-fria-ip66-mk67nupu2x/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pack 3 Estacas Solares Led Jardin Farol Exterior Recargable",
+      "precio_clp": 9990,
+      "url": "https://www.easy.cl/pack-3-estacas-solares-led-jardin-farol-exterior-recargable-mkmk26kvff/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pack 10 Estacas Solares Led Jardin Farol Exterior Recargable",
+      "precio_clp": 19990,
+      "url": "https://www.easy.cl/pack-10-estacas-solares-led-jardin-farol-exterior-recargable-mkm1czk1aa/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1375753-183-COT26": {
+  "codigo": "1375753-183-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-17 09:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 45111620,
+    "nombre": "Proyectores multimedia",
+    "descripcion": "Proyector según especificaciones técnicas",
+    "cantidad": 16.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Proyectores multimedia": {
+    "query": "proyectores multimedia",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "3445-255-COT26": {
+  "codigo": "3445-255-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 17:59",
   "veredicto": "RENTABLE",
   "productos": [
    {
     "codigo_producto": 80141607,
     "nombre": "Producción de eventos",
-    "descripcion": "Servicio Integral de Producción Logística y Ambientación Urbana “Desarrollando Oportunidades” \nDURACIÓN DE LA ACTIVIDAD : 3 días\nFECHA DE EJECUCIÓN: Lunes 21 de diciembre al miércoles 23 de diciembre de 2026\nHORARIO: Desde las 10:00 hasta las 18:00 horas\nLUGAR: Centro de Coquimbo (Eje calle Aldunate / Sector Empalme hasta calle Bilbao)\n\nRevisar mayor información en las Especificaciones Técnicas Adjuntas",
+    "descripcion": "SERVICIO DE ATENCIÓN PARA  600 PERSONAS ASISTENTES A ENCUENTRO COMUNAL ADULTOS MAYORES “NAVIDAD DORADA” QUE SE REALIZARÁ EL DÍA 21 DE DICIEMBRE DE 2026 EN DEPENDENCIAS DE CASINO MUNICIPAL DE LA COMUNA DE RINCONADA DESDE 17:00 A 21:00 SEGÚN EETT ADJUNTAS",
     "cantidad": 1.0,
-    "unidad": "GL"
+    "unidad": "EA"
    }
   ],
   "resultados_precio": {
@@ -3635,9 +3747,9 @@
      },
      {
       "fuente": "easy",
-      "titulo": "Maquina De Hielo Hielera Thomas 45 Kg/dia 300w Acero Inoxidable",
-      "precio_clp": 579990,
-      "url": "https://www.easy.cl/maquina-de-hielo-hielera-thomas-45-kgdia-300w-acero-inoxidable-mk3o24iage/p",
+      "titulo": "Estampadora de jockey - Automática · Rosada",
+      "precio_clp": 245990,
+      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-rosada-mkuv73nybj/p",
       "disponible": true
      }
     ],
@@ -3646,432 +3758,65 @@
   },
   "mejor_cotizacion_neta": null
  },
- "5196-875-COT26": {
-  "codigo": "5196-875-COT26",
+ "1232820-139-COT26": {
+  "codigo": "1232820-139-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:00",
-  "veredicto": "SIN DATOS",
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-16 17:48",
+  "veredicto": "RENTABLE",
   "productos": [
    {
-    "codigo_producto": 11121611,
-    "nombre": "Tablero de partículas",
-    "descripcion": "PLACHA DE VULCANITA DE 8 MM.",
-    "cantidad": 10.0,
-    "unidad": "PL"
-   },
-   {
-    "codigo_producto": 11121611,
-    "nombre": "Tablero de partículas",
-    "descripcion": "TERCIADO ESTRUCTURADO DE 240X120 CM. DE 18 MM.",
-    "cantidad": 10.0,
-    "unidad": "PL"
-   },
-   {
-    "codigo_producto": 12352310,
-    "nombre": "Siliconas",
-    "descripcion": "SILICONA MONTAJE CARTUCHO DE 300 ML.",
-    "cantidad": 25.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 12352310,
-    "nombre": "Siliconas",
-    "descripcion": "SET DE ESPÁTULAS DE 3 UNIDADES.",
-    "cantidad": 10.0,
-    "unidad": "RACK"
-   },
-   {
-    "codigo_producto": 15121511,
-    "nombre": "Pasta para montaje",
-    "descripcion": "BOLSA PASTA MURO DE 1 KG",
-    "cantidad": 10.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 23171509,
-    "nombre": "Soldadura",
-    "descripcion": "ELECTRÓDO AWS E7014 SOLDADURA AL ARCO 1 KG.",
-    "cantidad": 10.0,
-    "unidad": "KGM"
-   },
-   {
-    "codigo_producto": 23171509,
-    "nombre": "Soldadura",
-    "descripcion": "ELECTRÓDO AWS E6013 SOLDADURA AL ARCO 1 KG.",
-    "cantidad": 10.0,
-    "unidad": "KGM"
-   },
-   {
-    "codigo_producto": 23171509,
-    "nombre": "Soldadura",
-    "descripcion": "ELECTRÓDO AWS E6011 SOLDADURA AL ARCO 1 KG.",
-    "cantidad": 10.0,
-    "unidad": "KGM"
-   },
-   {
-    "codigo_producto": 27112202,
-    "nombre": "Llanas de madera",
-    "descripcion": "LLANA DENTADA METÁLICA DE 305X150 MM.",
-    "cantidad": 10.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 30103605,
-    "nombre": "Tablas de madera",
-    "descripcion": "MADERA EN BRUTO DE 2”X3” DE 3.20 MT.",
-    "cantidad": 50.0,
-    "unidad": "SR"
-   },
-   {
-    "codigo_producto": 31161502,
-    "nombre": "Tornillos de anclaje",
-    "descripcion": "CAJA DE TORNILLO PARA VULCANITA DE 3”.",
-    "cantidad": 30.0,
-    "unidad": "BX"
-   },
-   {
-    "codigo_producto": 31211603,
-    "nombre": "Pintura secante",
-    "descripcion": "PINTURA DE ALTO TRÁFICO AMARILLO 1 GALÓN.",
-    "cantidad": 10.0,
-    "unidad": "A76"
-   },
-   {
-    "codigo_producto": 31211603,
-    "nombre": "Pintura secante",
-    "descripcion": "PINTURA DE ALTO TRÁFICO NEGRO 1 GALÓN",
-    "cantidad": 10.0,
-    "unidad": "BAL"
-   },
-   {
-    "codigo_producto": 31211603,
-    "nombre": "Pintura secante",
-    "descripcion": "ANTICORROSIVO EPÓXICO COLOR OCRE 1 GALÓN.",
-    "cantidad": 15.0,
-    "unidad": "A76"
-   },
-   {
-    "codigo_producto": 31211603,
-    "nombre": "Pintura secante",
-    "descripcion": "PINTURA EN SPRAY NEGRO BRILLANTE PARA METALES DE 350 CC.",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211603,
-    "nombre": "Pintura secante",
-    "descripcion": "GALÓN ESMALTE AL AGUA BLANCO SATINADO",
-    "cantidad": 20.0,
-    "unidad": "A76"
-   },
-   {
-    "codigo_producto": 31211603,
-    "nombre": "Pintura secante",
-    "descripcion": "GALÓN DE BLOQUEADOR DE HUMEDAD.",
-    "cantidad": 10.0,
-    "unidad": "A76"
-   },
-   {
-    "codigo_producto": 31211604,
-    "nombre": "Diluyentes para pinturas",
-    "descripcion": "DILUYENTE ALQUÍDICO SINTÉTICO DE 1 LT.",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211604,
-    "nombre": "Diluyentes para pinturas",
-    "descripcion": "HERBICIDA CONCENTRADO SOLUBLE EQUIVALENTE A ROUNDUP.",
-    "cantidad": 3.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211604,
-    "nombre": "Diluyentes para pinturas",
-    "descripcion": "DILUYENTE DUCO DE 1 LT.",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211904,
-    "nombre": "Brochas",
-    "descripcion": "BROCHAS CERDA SINTÉTICAS DE 9 PIEZA",
-    "cantidad": 20.0,
-    "unidad": "PACK"
-   },
-   {
-    "codigo_producto": 31211904,
-    "nombre": "Brochas",
-    "descripcion": "RODILLO ANTIGOTEO DE 23 CM.",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211904,
-    "nombre": "Brochas",
-    "descripcion": "BANDEJA PLÁSTICA PARA RODILLO PINTURA HASTA 23 CM.",
-    "cantidad": 20.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211904,
-    "nombre": "Brochas",
-    "descripcion": "BROCHA DE 2”.",
-    "cantidad": 50.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 31211906,
-    "nombre": "Rodillos de pintar",
-    "descripcion": "ROLLO CINTA ANTIDESLIZANTE NEGRO DE 5 MT.",
-    "cantidad": 20.0,
-    "unidad": "RO"
-   },
-   {
-    "codigo_producto": 72101603,
-    "nombre": "Servicios de canalones (canaletas) y tubos de bajada",
-    "descripcion": "CANALETA PATA TECHO UNIVERSAL 4 MT BLANCO VINILIT.",
-    "cantidad": 30.0,
-    "unidad": "SR"
+    "codigo_producto": 72102703,
+    "nombre": "Servicios de limpieza de suelos",
+    "descripcion": "Limpieza y habilitación en parque los pimientos -EETT EN ARCHIVO ADJUNTO",
+    "cantidad": 1.0,
+    "unidad": "GL"
    }
   ],
   "resultados_precio": {
-   "Tablero de partículas": {
-    "query": "tablero de partículas",
+   "Servicios de limpieza de suelos": {
+    "query": "servicios de limpieza de suelos",
     "precios": [
      {
       "fuente": "easy",
-      "titulo": "Alfombra Vinílica Living  Tablero Titanium 70x140 cm",
-      "precio_clp": 27390,
-      "url": "https://www.easy.cl/alfombra-vinilica-living-tablero-titanium-70x140-cm-mk8tof00ky/p",
+      "titulo": "Dreame H12 PRO – Aspiradora en seco y húmedo, limpiador inteligente para suelos",
+      "precio_clp": 426990,
+      "url": "https://www.easy.cl/dreame-h12-pro-aspiradora-en-seco-y-humedo-limpiador-inteligente-para-suelos-mkf0ial2hk/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Alfombra Vinílica Living  Tablero Redwood 50x70 cm",
-      "precio_clp": 12590,
-      "url": "https://www.easy.cl/alfombra-vinilica-living-tablero-redwood-50x70-cm-mkm6rb7t95/p",
+      "titulo": "Aspiradora Dreame H12 PRO – Aspiradora en seco y húmedo, limpiador inteligente para suelos",
+      "precio_clp": 426990,
+      "url": "https://www.easy.cl/aspiradora-dreame-h12-pro-aspiradora-en-seco-y-humedo-limpiador-inteligente-para-suelos-mk0jlhmtck/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Alfombra Vinílica Living  Tablero Spices 50x70 cm",
-      "precio_clp": 12590,
-      "url": "https://www.easy.cl/alfombra-vinilica-living-tablero-spices-50x70-cm-mkdverhb9z/p",
+      "titulo": "JONR ED12 Lite – Aspiradora en seco y húmedo, sin cable, con autolavado, limpieza de bordes",
+      "precio_clp": 160590,
+      "url": "https://www.easy.cl/jonr-ed12-lite-aspiradora-en-seco-y-humedo-sin-cable-con-autolavado-limpieza-de-bordes-mk9e6jkzbb/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Alfombra Vinílica  Tablero Black Mirror 50x70 cm",
-      "precio_clp": 12590,
-      "url": "https://www.easy.cl/alfombra-vinilica-tablero-black-mirror-50x70-cm-mkddljgj05/p",
+      "titulo": "JONR ED12 Lite – Aspiradora en seco y húmedo, sin cable, con autolavado, limpieza de bordes",
+      "precio_clp": 160590,
+      "url": "https://www.easy.cl/jonr-ed12-lite-aspiradora-en-seco-y-humedo-sin-cable-con-autolavado-limpieza-de-bordes-mk40eqytjq/p",
       "disponible": true
      },
      {
       "fuente": "easy",
-      "titulo": "Alfombra Vinílica Living  Tablero Mustard 70x100 cm",
-      "precio_clp": 20990,
-      "url": "https://www.easy.cl/alfombra-vinilica-living-tablero-mustard-70x100-cm-mks2xn74gm/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Siliconas": {
-    "query": "siliconas silicona montaje cartucho de 300 ml",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Silicona Sellante Cartucho 300 Ml Color Negro Total",
-      "precio_clp": 5500,
-      "url": "https://www.easy.cl/silicona-sellante-cartucho-300-ml-color-negro-total-mkyww8j508/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Silicona Sellante Cartucho 300 Ml Color Blanco Total",
-      "precio_clp": 4990,
-      "url": "https://www.easy.cl/silicona-sellante-cartucho-300-ml-color-blanco-total-mkmd42gaeu/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Silicona Sellante Cartucho 300 Ml Color Transparente Total",
-      "precio_clp": 4990,
-      "url": "https://www.easy.cl/silicona-sellante-cartucho-300-ml-color-transparente-total-mkyv7b42a9/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Silicona Sellante Cartucho Color Transparente 300 ML  Total",
-      "precio_clp": 4990,
-      "url": "https://www.easy.cl/silicona-sellante-cartucho-color-transparente-300-ml-total-mkutzhlyo4/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Silicona Sellante Cartucho Color Negro 300 ML Total",
-      "precio_clp": 5500,
-      "url": "https://www.easy.cl/silicona-sellante-cartucho-color-negro-300-ml-total-mk8dk68a1s/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Pasta para montaje": {
-    "query": "pasta para montaje",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Pasta De Montaje Cobre 450 Grs Anti Size",
-      "precio_clp": 25520,
-      "url": "https://www.easy.cl/pasta-de-montaje-cobre-450-grs-anti-size-mkqdda63ay/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Pasta De Montaje Anti Seize Niquel 120 Grs",
-      "precio_clp": 27780,
-      "url": "https://www.easy.cl/pasta-de-montaje-anti-seize-niquel-120-grs-mkrpmj4lrh/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Montaje Riel Din Teltonika para Router RUT95X RUT240 RUT200",
-      "precio_clp": 27500,
-      "url": "https://www.easy.cl/montaje-riel-din-teltonika-para-router-rut95x-rut240-rut200-mkg34n5ctk/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Adaptador de montaje Dahua para cámara PTZ",
-      "precio_clp": 14500,
-      "url": "https://www.easy.cl/adaptador-de-montaje-dahua-para-camara-ptz-mkflpt0o0c/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Cadenas de fácil montaje para la nieve SG709",
-      "precio_clp": 52990,
-      "url": "https://www.easy.cl/cadenas-de-facil-montaje-para-la-nieve-sg709-mkveaoukso/p",
+      "titulo": "Limpiador de pisos Glade Floral Perfection 4 L",
+      "precio_clp": 15010,
+      "url": "https://www.easy.cl/limpiador-de-pisos-glade-floral-perfection-4-l-mkrdkl22gp/p",
       "disponible": true
      },
      {
       "fuente": "jumbo",
-      "titulo": "Pasta Para Modelar Das 500 g",
-      "precio_clp": 2690,
-      "url": "https://www.jumbo.cl/pasta-para-modelar-das-500-g/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Pasta para Modelar Jovi Blanca 500 g",
-      "precio_clp": 2590,
-      "url": "https://www.jumbo.cl/pasta-p-modelar-jovi-blanca-500gr-292259/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Salsa para Pasta The Fresh Market Orgánica Marinara 708 g",
-      "precio_clp": 6290,
-      "url": "https://www.jumbo.cl/salsa-para-pasta-org-marinara-tfm-708g-1949935/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Salsa para Pasta The Fresh Market Orgánica Ajo 708 g",
-      "precio_clp": 6290,
-      "url": "https://www.jumbo.cl/salsa-para-pasta-org-ajo-tfm-708g-1949933/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Pasta Dental Sensodyne Repara & Protege Blanqueadora 2 un. 100 g",
-      "precio_clp": 12590,
-      "url": "https://www.jumbo.cl/cr-dental-sdy-rep-and-prot-whiteninx2-100g-1933911/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Soldadura": {
-    "query": "soldadura electródo aws e7014 soldadura al arco 1 kg",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Cancamo Soldable D-ring Gr80 2.000kg (1 Unidad) Rojo",
-      "precio_clp": 34990,
-      "url": "https://www.easy.cl/cancamo-soldable-d-ring-gr80-2000kg-1-unidad-rojo-mkt1wqpndp/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Cancamo Soldable D-ring Gr80 2.000kg (1 Unidad) Rojo",
-      "precio_clp": 34990,
-      "url": "https://www.easy.cl/cancamo-soldable-d-ring-gr80-2000kg-1-unidad-rojo-mk8c2aoq2w/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Soldadora Inverter Igbt Mig Tig Arco 300 Amp Alambre",
-      "precio_clp": 109770,
-      "url": "https://www.easy.cl/soldadora-inverter-igbt-mig-tig-arco-300-amp-alambre-mkp02kptxr/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Soldadora Multiproceso Mig Tig Arco 300a Alambre Booniga",
-      "precio_clp": 96770,
-      "url": "https://www.easy.cl/soldadora-multiproceso-mig-tig-arco-300a-alambre-booniga-mk3cl9achi/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "MARTILLO ESCORIA 300G UYUSTOOLS",
-      "precio_clp": 6856,
-      "url": "https://www.easy.cl/martillo-escoria-300g-uyustools-mklnkkuwcf/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   },
-   "Rodillos de pintar": {
-    "query": "rodillos de pintar",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Set 3 Rodillos Esponja 9 Pulgadas Mango Plastico Pintar",
-      "precio_clp": 10190,
-      "url": "https://www.easy.cl/set-3-rodillos-esponja-9-pulgadas-mango-plastico-pintar-mk8mrho8ut/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 10 Rodillos Esponja 9 Pulgadas Mango Plastico Pintar",
-      "precio_clp": 32390,
-      "url": "https://www.easy.cl/set-10-rodillos-esponja-9-pulgadas-mango-plastico-pintar-mky1an4m58/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 3 Rodillos Esponja 2 Pulgadas Mango Plastico Pintar",
-      "precio_clp": 3990,
-      "url": "https://www.easy.cl/set-3-rodillos-esponja-2-pulgadas-mango-plastico-pintar-mk1ygpzfmw/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Kit para Pintar Bandeja con Rodillos 8 Piezas Total",
-      "precio_clp": 12990,
-      "url": "https://www.easy.cl/kit-para-pintar-bandeja-con-rodillos-8-piezas-total-mkx57tex0o/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Set 6 Rodillos Esponja 9 Pulgadas Mango Plastico Pintar",
-      "precio_clp": 18990,
-      "url": "https://www.easy.cl/set-6-rodillos-esponja-9-pulgadas-mango-plastico-pintar-mkj87o83i0/p",
+      "titulo": "Desinfectante Sanytol Limpia Suelos 1 L",
+      "precio_clp": 3350,
+      "url": "https://www.jumbo.cl/limpiador-y-desinfectante-sanytol-envase-1-l-2/p",
       "disponible": true
      }
     ],
@@ -4080,39 +3825,33 @@
   },
   "mejor_cotizacion_neta": null
  },
- "5517-629-COT26": {
-  "codigo": "5517-629-COT26",
+ "707425-161-COT26": {
+  "codigo": "707425-161-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-15T10:59:20+00:00",
-  "fecha_cierre": "2026-12-15 18:00",
-  "veredicto": "SIN DATOS",
+  "guardado_utc": "2026-12-16T06:45:44+00:00",
+  "fecha_cierre": "2026-12-18 10:00",
+  "veredicto": "RENTABLE",
   "productos": [
    {
-    "codigo_producto": 56101504,
-    "nombre": "Sillas",
-    "descripcion": "Sofá de dos cuerpos – 4 unidades\n\nSofá de dos cuerpos para 2 personas, de uso institucional en espacios de reunión, espera y descanso.\n\nDimensiones: 150 cm de ancho, 72 cm de profundidad, 75 cm de altura total y 42 cm de altura del asiento.\nEstructura de acero de 1,5 mm y patas de acero de 2 mm.\nAsiento y respaldo con espuma de alta densidad, tapizados en tela gris.\nSoporte interior con marco de madera y resortes tipo S de 3,5 mm.\nSegùn ficha tècnica",
-    "cantidad": 4.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 56101504,
-    "nombre": "Sillas",
-    "descripcion": "Silla de polipropileno gris – 12 unidades\n\nSilla fija de cuatro patas, sin apoyabrazos, sin ruedas y sin tapizado.\n\nAsiento, respaldo y patas de polipropileno lavable.\nColor gris uniforme. Las 12 sillas deben ser del mismo modelo, color y terminación.\nContorno suave, sin rebabas, fisuras ni aristas cortantes.\nApta para uso interior frecuente por adultos, con las cuatro patas apoyadas firmemente.\nDebe poder usarse con una mesa de 75 cm de altura y entrar bajo la cubierta.\nSegùn ficha tècnica",
-    "cantidad": 12.0,
-    "unidad": "EA"
-   },
-   {
-    "codigo_producto": 56101504,
-    "nombre": "Sillas",
-    "descripcion": "Mesa multiuso rectangular – 1 unidad\n\nMesa rectangular de uso compartido para 12 personas (cinco por cada lado largo y una en cada cabecera).\nSegùn ficha tècnica",
+    "codigo_producto": 92101603,
+    "nombre": "Servicios de prevención de incendios",
+    "descripcion": "Segun TDR Nº AM057-2026, adjunta.",
     "cantidad": 1.0,
     "unidad": "EA"
    }
   ],
   "resultados_precio": {
-   "Sillas": {
-    "query": "sillas sofá de dos cuerpos 4 unidades sofá de dos cuerpos para 2 personas de uso institucional en espacios de reunión espera y descanso dimensiones 150 cm de ancho 72 cm de profundidad 75 cm de altura total y 42 cm de altura del asiento estructura de acero de 1 5 mm y patas de acero de 2 mm asiento y respaldo con espuma de alta densidad tapizados en tela gris soporte interior con marco de madera y resortes tipo s de 3 5 mm segùn ficha tècnica",
-    "precios": [],
+   "Servicios de prevención de incendios": {
+    "query": "servicios de prevención de incendios",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Carro de Acero para Escaleras tipo yegua robusto DOER Cap. 120KG Acero.",
+      "precio_clp": 55990,
+      "url": "https://www.easy.cl/carro-de-acero-para-escaleras-tipo-yegua-robusto-doer-cap-120kg-acero-mk529aeja6/p",
+      "disponible": true
+     }
+    ],
     "errores": []
    }
   },

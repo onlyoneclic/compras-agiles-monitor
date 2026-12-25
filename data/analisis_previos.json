@@ -1,64 +1,4 @@
 {
- "3836-406-COT26": {
-  "codigo": "3836-406-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-22T20:02:36+00:00",
-  "fecha_cierre": "2026-12-25 15:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 80141607,
-    "nombre": "Producción de eventos",
-    "descripcion": "Servicio de producción para la \"Feria El Leñador de Boroa Norte\", el 09 de enero 2027, acorde a lo solicitado en documento adjunto.",
-    "cantidad": 1.0,
-    "unidad": "000"
-   }
-  ],
-  "resultados_precio": {
-   "Producción de eventos": {
-    "query": "producción de eventos",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Humo Y Luces 600w Para Fiestas Eventos",
-      "precio_clp": 53990,
-      "url": "https://www.easy.cl/maquina-de-humo-y-luces-600w-para-fiestas-eventos-mkg9ro43as/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Liquido 5l Maquina De Burbujas Bidon Alta Calidad Fiesta",
-      "precio_clp": 14990,
-      "url": "https://www.easy.cl/liquido-5l-maquina-de-burbujas-bidon-alta-calidad-fiesta-mkagtvzn5y/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Vinilo Adhesivo Dorado Espejo Decorativo 1 Mt X 30 Cm",
-      "precio_clp": 3990,
-      "url": "https://www.easy.cl/vinilo-adhesivo-dorado-espejo-decorativo-1-mt-x-30-cm-mkt0w62gbv/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Verde Menta",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-verde-menta-mkhux45j4t/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Hielo Hielera Thomas 45 Kg/dia 300w Acero Inoxidable",
-      "precio_clp": 579990,
-      "url": "https://www.easy.cl/maquina-de-hielo-hielera-thomas-45-kgdia-300w-acero-inoxidable-mk3o24iage/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "3228-59-COT26": {
   "codigo": "3228-59-COT26",
   "demo": false,
@@ -734,7 +674,7 @@
  "5297-42-COT26": {
   "codigo": "5297-42-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-29 17:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -790,6 +730,13 @@
      },
      {
       "fuente": "easy",
+      "titulo": "Botas de agua hombre Cubrecalzado alto negro",
+      "precio_clp": 36290,
+      "url": "https://www.easy.cl/botas-de-agua-hombre-cubrecalzado-alto-negro-1517371/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
       "titulo": "Botas de seguridad hombre Snow cuero café",
       "precio_clp": 76990,
       "url": "https://www.easy.cl/botas-de-seguridad-hombre-snow-cuero-cafe-1517339/p",
@@ -801,381 +748,6 @@
       "precio_clp": 110990,
       "url": "https://www.easy.cl/botas-de-seguridad-hombre-bolster-cuero-negro-1517337/p",
       "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Botas de agua hombre Cubrecalzado alto negro",
-      "precio_clp": 36290,
-      "url": "https://www.easy.cl/botas-de-agua-hombre-cubrecalzado-alto-negro-1517371/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1110404-418-COT26": {
-  "codigo": "1110404-418-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 16:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 49211806,
-    "nombre": "Tienda de deporte",
-    "descripcion": "CARROS TRANSPORTADOR DE BALONES CON RUEDAS - DE ACUERDO CON ANEXO ADJUNTO",
-    "cantidad": 14.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Tienda de deporte": {
-    "query": "tienda de deporte",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "RODILLERA MULTIDEPORTE TRIP",
-      "precio_clp": 10990,
-      "url": "https://www.easy.cl/rodillera-multideporte-trip-mk0ohpmqkj/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Lentes de sol moda y clasica mujer Anteojos hombre UV400",
-      "precio_clp": 18990,
-      "url": "https://www.easy.cl/lentes-de-sol-moda-y-clasica-mujer-anteojos-hombre-uv400-mknmcqvw5r/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Lentes de sol con un diseno cl sico atemporal y unico mucho estilo",
-      "precio_clp": 18990,
-      "url": "https://www.easy.cl/lentes-de-sol-con-un-diseno-cl-sico-atemporal-y-unico-mucho-estilo-mkasphr59k/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1110404-417-COT26": {
-  "codigo": "1110404-417-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 15:45",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 60124515,
-    "nombre": "Juguetes cognitivos",
-    "descripcion": "PISCINA SENSORIAL DE ESPUMA - DE ACUERDO CON ANEXO ADJUNTO",
-    "cantidad": 13.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Juguetes cognitivos": {
-    "query": "juguetes cognitivos",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1110404-416-COT26": {
-  "codigo": "1110404-416-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 15:30",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 42251503,
-    "nombre": "Juegos terapéuticos",
-    "descripcion": "KIT DEPORTIVO SENSORIAL INCLUSIVO- DE ACUERDO CON ANEXO ADJUNTO",
-    "cantidad": 13.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Juegos terapéuticos": {
-    "query": "juegos terapéuticos",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1110404-415-COT26": {
-  "codigo": "1110404-415-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 15:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 56101603,
-    "nombre": "Mesas al aire libre o mesas de picnic",
-    "descripcion": "MESAS DE AJEDREZ Y DAMA EXTERIOR - DE ACUERDO CON ANEXO ADJUNTO",
-    "cantidad": 8.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Mesas al aire libre o mesas de picnic": {
-    "query": "mesas al aire libre o mesas de picnic",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Manta de suelo plegable para picnic camping playa y actividades al aire libre",
-      "precio_clp": 20779,
-      "url": "https://www.easy.cl/manta-de-suelo-plegable-para-picnic-camping-playa-y-actividades-al-aire-libre-mkao18imfy/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Mesa De Picnic Plegable Aire Libre Con Soporte Copas De Vino Geométrico Color Madera",
-      "precio_clp": 28990,
-      "url": "https://www.easy.cl/mesa-de-picnic-plegable-aire-libre-con-soporte-copas-de-vino-geometrico-color-madera-mkcdnh3igr/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Colchoneta Plegable Camping Outdoor Trekking Aire Libre",
-      "precio_clp": 34990,
-      "url": "https://www.easy.cl/colchoneta-plegable-camping-outdoor-trekking-aire-libre-mkpunm060n/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Colchoneta Plegable Camping Outdoor Trekking Aire Libre",
-      "precio_clp": 34990,
-      "url": "https://www.easy.cl/colchoneta-plegable-camping-outdoor-trekking-aire-libre-mk4baxwz9a/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Mesa Pleglable Madera Camping Picnic",
-      "precio_clp": 411125,
-      "url": "https://www.easy.cl/mesa-pleglable-madera-camping-picnic-mk3aktsdrw/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1110404-414-COT26": {
-  "codigo": "1110404-414-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 14:45",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 49181507,
-    "nombre": "Mesas de ping-pong",
-    "descripcion": "MESAS DE TENIS DE MESA MÓVILES EXTERIOR SIMILAR A MARCA DOIBLE FISH - DE ACUERDO CON ANEXO ADJUNTO",
-    "cantidad": 10.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Mesas de ping-pong": {
-    "query": "mesas de ping pong",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Mesa De Ping Pong Profesional",
-      "precio_clp": 364990,
-      "url": "https://www.easy.cl/mesa-de-ping-pong-profesional-mkcfz4s69i/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Mesa De Ping Pong Profesional",
-      "precio_clp": 331990,
-      "url": "https://www.easy.cl/mesa-de-ping-pong-profesional-mk28072aiq/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Mesa de Ping Pong Plegable Profesional",
-      "precio_clp": 359990,
-      "url": "https://www.easy.cl/mesa-de-ping-pong-plegable-profesional-mk5lyygi9n/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Paleta ping pong 4 Star",
-      "precio_clp": 13990,
-      "url": "https://www.easy.cl/paleta-ping-pong-4-star-1420434/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Paleta ping pong 5 Star",
-      "precio_clp": 15990,
-      "url": "https://www.easy.cl/paleta-ping-pong-5-star-1420433/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Set 6 Pelotas Ping Pong Radost",
-      "precio_clp": 1990,
-      "url": "https://www.jumbo.cl/set-6-pelotas-ping-pong-radost-1923845/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Ping Pong Pelotas 3 Estrellas Dribbling 6 un.",
-      "precio_clp": 3990,
-      "url": "https://www.jumbo.cl/ping-pong-pelotas-3-estrellas-dribbling-6-un-122074/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Pelota de Ping Pong Dribbling Sensei 1 Estrella",
-      "precio_clp": 2990,
-      "url": "https://www.jumbo.cl/pelota-de-ping-pong-dribbling-sensei-1-estrella-613533/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Set Ping Pong 2 Paletas y 3 Pelotas Radost",
-      "precio_clp": 14990,
-      "url": "https://www.jumbo.cl/set-ping-pong-2-paletas-y-3-pelotas-radost-933817/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Set Ping Pong Dribbling 2 Paletas y 3 Pelotas",
-      "precio_clp": 9990,
-      "url": "https://www.jumbo.cl/set-ping-pong-dribbling-2-paletas-y-3-pelotas-551055/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1110404-413-COT26": {
-  "codigo": "1110404-413-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 17:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 60141005,
-    "nombre": "Casitas de juego,",
-    "descripcion": "MAYOR DETALLE EN ANEXO ADJUNTO",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Casitas de juego,": {
-    "query": "casitas de juego",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
- "1110404-412-COT26": {
-  "codigo": "1110404-412-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 14:30",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 49181510,
-    "nombre": "Taca-Taca o futbolines",
-    "descripcion": "TACA TACA OUTDOOR - DE ACUERDO CON ANEXO ADJUNTO",
-    "cantidad": 5.0,
-    "unidad": "EA"
-   }
-  ],
-  "resultados_precio": {
-   "Taca-Taca o futbolines": {
-    "query": "taca taca o futbolines",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Taca taca Ultímate Talbot",
-      "precio_clp": 125990,
-      "url": "https://www.easy.cl/taca-taca-ultimate-talbot-1265699/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Taca Taca Profesional Reforzado",
-      "precio_clp": 279990,
-      "url": "https://www.easy.cl/taca-taca-profesional-reforzado-mkg7c9hnf4/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Taca Taca Profesional Reforzado",
-      "precio_clp": 279990,
-      "url": "https://www.easy.cl/taca-taca-profesional-reforzado-mkqyz4v4vd/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Pelotas De Taca Taca 10 Unidades",
-      "precio_clp": 5900,
-      "url": "https://www.easy.cl/pelotas-de-taca-taca-10-unidades-mkvqvhdje0/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Taca Taca Profesional Plegable Reforzado",
-      "precio_clp": 279990,
-      "url": "https://www.easy.cl/taca-taca-profesional-plegable-reforzado-mk6vjr72zn/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Destacador Colores Pasteles 3 un.",
-      "precio_clp": 1990,
-      "url": "https://www.jumbo.cl/destacador-artel-x3-pastel-1901714/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Ají Red Inferno Petaca 200 g",
-      "precio_clp": 3350,
-      "url": "https://www.jumbo.cl/aji-inferno-red-petaca-200-gr-1871158/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Sal de Atacama Etnia Frasco 230 g",
-      "precio_clp": 3530,
-      "url": "https://www.jumbo.cl/sal-de-atacama-etnia-frasco-230-g-1980550/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Calientacama Thorben Blanket Polar King",
-      "precio_clp": 79990,
-      "url": "https://www.jumbo.cl/calientacama-thorben-blanket-polar-king-1954452/p",
-      "disponible": true
-     },
-     {
-      "fuente": "jumbo",
-      "titulo": "Calientacama Nex Poliéster Manual King",
-      "precio_clp": 49990,
-      "url": "https://www.jumbo.cl/calientacamas-nex-king-1893742/p",
-      "disponible": true
      }
     ],
     "errores": []
@@ -1186,7 +758,7 @@
  "6-154-COT26": {
   "codigo": "6-154-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 11:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1246,7 +818,7 @@
  "1057539-5576-COT26": {
   "codigo": "1057539-5576-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 08:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1326,7 +898,7 @@
  "1500781-154-COT26": {
   "codigo": "1500781-154-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 09:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1358,7 +930,7 @@
  "622-173-COT26": {
   "codigo": "622-173-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 15:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -1379,70 +951,10 @@
   },
   "mejor_cotizacion_neta": null
  },
- "3000-1477-COT26": {
-  "codigo": "3000-1477-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 16:00",
-  "veredicto": "RENTABLE",
-  "productos": [
-   {
-    "codigo_producto": 80141607,
-    "nombre": "Producción de eventos",
-    "descripcion": "Servicio integral de producción artística para la actividad municipal despedida de año, la cual deberá incluir contratación y presentación de 3 bandas musicales,DJ,animador y todos los insumos necesarios sin cobros adicionales al municipio por prestaciones incluidas en la oferta,deberá ofertar una parrilla artística contemplando 3 bandas musicales de estilo cumbia tropical ranchera,con show 100% en vivo en su interpretación vocal,especificaciones y condiciones en T.T.R y mat. de la cotizacion.",
-    "cantidad": 1.0,
-    "unidad": "GL"
-   }
-  ],
-  "resultados_precio": {
-   "Producción de eventos": {
-    "query": "producción de eventos",
-    "precios": [
-     {
-      "fuente": "easy",
-      "titulo": "Maquina De Humo Y Luces 600w Para Fiestas Eventos",
-      "precio_clp": 53990,
-      "url": "https://www.easy.cl/maquina-de-humo-y-luces-600w-para-fiestas-eventos-mkg9ro43as/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Liquido 5l Maquina De Burbujas Bidon Alta Calidad Fiesta",
-      "precio_clp": 14990,
-      "url": "https://www.easy.cl/liquido-5l-maquina-de-burbujas-bidon-alta-calidad-fiesta-mkagtvzn5y/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Vinilo Adhesivo Dorado Espejo Decorativo 1 Mt X 30 Cm",
-      "precio_clp": 3990,
-      "url": "https://www.easy.cl/vinilo-adhesivo-dorado-espejo-decorativo-1-mt-x-30-cm-mkt0w62gbv/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Verde Menta",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-verde-menta-mkhux45j4t/p",
-      "disponible": true
-     },
-     {
-      "fuente": "easy",
-      "titulo": "Estampadora de jockey - Automática · Rosada",
-      "precio_clp": 245990,
-      "url": "https://www.easy.cl/estampadora-de-jockey-automatica-rosada-mkuv73nybj/p",
-      "disponible": true
-     }
-    ],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "2678-249-COT26": {
   "codigo": "2678-249-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 10:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1474,7 +986,7 @@
  "895072-180-COT26": {
   "codigo": "895072-180-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 12:30",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1531,34 +1043,10 @@
   },
   "mejor_cotizacion_neta": null
  },
- "2678-248-COT26": {
-  "codigo": "2678-248-COT26",
-  "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
-  "fecha_cierre": "2026-12-25 13:00",
-  "veredicto": "SIN DATOS",
-  "productos": [
-   {
-    "codigo_producto": 31211603,
-    "nombre": "Pintura secante",
-    "descripcion": "SE ADJUNTA LISTA DE MATERIALES DE FERRETERIA CON TODAS LAS ESPECIFICACIONES TÉCNICAS. ENTREGA RAPIDA",
-    "cantidad": 1.0,
-    "unidad": "PACK"
-   }
-  ],
-  "resultados_precio": {
-   "Pintura secante": {
-    "query": "pintura secante",
-    "precios": [],
-    "errores": []
-   }
-  },
-  "mejor_cotizacion_neta": null
- },
  "2676-1024-COT26": {
   "codigo": "2676-1024-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-29 09:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -1642,7 +1130,7 @@
  "2730-424-COT26": {
   "codigo": "2730-424-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 11:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1674,7 +1162,7 @@
  "3178-1208-COT26": {
   "codigo": "3178-1208-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-26 15:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1734,7 +1222,7 @@
  "3178-1207-COT26": {
   "codigo": "3178-1207-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-26 15:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1766,7 +1254,7 @@
  "1413007-61-COT26": {
   "codigo": "1413007-61-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-29 09:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -1790,7 +1278,7 @@
  "527481-35-COT26": {
   "codigo": "527481-35-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 10:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -1871,7 +1359,7 @@
  "1464-644-COT26": {
   "codigo": "1464-644-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 14:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -2033,7 +1521,7 @@
  "2404-837-COT26": {
   "codigo": "2404-837-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 09:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -2135,7 +1623,7 @@
  "3178-1206-COT26": {
   "codigo": "3178-1206-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-26 15:00",
   "veredicto": "RENTABLE",
   "productos": [
@@ -2188,7 +1676,7 @@
  "1700-127-COT26": {
   "codigo": "1700-127-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-26 17:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -2212,7 +1700,7 @@
  "1736-988-COT26": {
   "codigo": "1736-988-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-26 18:00",
   "veredicto": "NO RENTABLE",
   "productos": [
@@ -2300,7 +1788,7 @@
  "1375753-186-COT26": {
   "codigo": "1375753-186-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 11:00",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -2324,7 +1812,7 @@
  "2743-19-COT26": {
   "codigo": "2743-19-COT26",
   "demo": false,
-  "guardado_utc": "2026-12-24T19:40:52+00:00",
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
   "fecha_cierre": "2026-12-28 08:30",
   "veredicto": "SIN DATOS",
   "productos": [
@@ -2473,6 +1961,1262 @@
       "titulo": "Batería Moto Senfineco Ytx9-bs-mf 12v 9ah 190cca Positivo Izquierdo",
       "precio_clp": 74990,
       "url": "https://www.easy.cl/bateria-moto-senfineco-ytx9-bs-mf-12v-9ah-190cca-mkaraxw43x/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1500781-156-COT26": {
+  "codigo": "1500781-156-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 11:30",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 82101601,
+    "nombre": "Publicidad en radio",
+    "descripcion": "SP-2026-0186",
+    "cantidad": 1.0,
+    "unidad": "PACK"
+   }
+  ],
+  "resultados_precio": {
+   "Publicidad en radio": {
+    "query": "publicidad en radio",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Radio Am Fm Radio Portatil A Pila 10042",
+      "precio_clp": 15990,
+      "url": "https://www.easy.cl/radio-am-fm-radio-portatil-a-pila-10042-mk7u2fzdu3/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Radio Auto 2 Din Android Aiwa AWA502BT Potencia y HD en 7 Pulgadas",
+      "precio_clp": 137990,
+      "url": "https://www.easy.cl/radio-auto-2-din-android-aiwa-awa502bt-potencia-y-hd-en-7-pulgadas-mkvkw4xi9r/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Dispositivo Radio Frecuencia Facial 3 en 1 Gama Sp Ki USB",
+      "precio_clp": 119990,
+      "url": "https://www.easy.cl/dispositivo-radio-frecuencia-facial-3-en-1-gama-sp-ki-usb-mktlnu273e/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Radio Stadium A Pilas Portatil",
+      "precio_clp": 9990,
+      "url": "https://www.easy.cl/radio-stadium-a-pilas-portatil-mku6sy4c8q/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Radio portatil Reproductor de radio FM AM recargable USB, Micro SD, MP3.",
+      "precio_clp": 13990,
+      "url": "https://www.easy.cl/radio-portatil-reproductor-de-radio-fm-am-recargable-usb-micro-sd-mp3-mkbomcrify/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1026727-454-COT26": {
+  "codigo": "1026727-454-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 15:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 80141704,
+    "nombre": "Franquicia",
+    "descripcion": "Se necesita SERVICIO DE ADMINISTRACION DE FRANQUICIA TRIBUTARIA (OTIC), se requiere contratar a un OTIC que administre eficientemente los recursos asociados a la franquicia tributaria SENCE del CFT, facilitando la ejecución de actividades de capacitación que contribuyan al desarrollo de las competencias laborales del personal, asegurando el cumplimiento de la normativa legal y técnica vigente. *De acuerdo a especificaciones técnicas adjuntas en documento. *Ejecución hasta el 31 de Diciembre 2027",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Franquicia": {
+    "query": "franquicia se necesita servicio de administracion de franquicia tributaria otic se requiere contratar a un otic que administre eficientemente los recursos asociados a la franquicia tributaria sence del cft facilitando la ejecución de actividades de capacitación que contribuyan al desarrollo de las competencias laborales del personal asegurando el cumplimiento de la normativa legal y técnica vigente de acuerdo a especificaciones técnicas adjuntas en documento ejecución hasta el 31 de diciembre 2027",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "696217-116-COT26": {
+  "codigo": "696217-116-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 22:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 56111503,
+    "nombre": "Muebles modulares de oficina ejecutiva",
+    "descripcion": "MOBILIARIO PARA EL MINISTERIO PUBLICO",
+    "cantidad": 1.0,
+    "unidad": "000"
+   }
+  ],
+  "resultados_precio": {
+   "Muebles modulares de oficina ejecutiva": {
+    "query": "muebles modulares de oficina ejecutiva",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Silla Toscana Ejecutiva de Oficina  - Negro",
+      "precio_clp": 137990,
+      "url": "https://www.easy.cl/silla-toscana-ejecutiva-de-oficina-negro-mkzorpb7n8/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Silla de Oficina Ejecutiva Magnus Cuero Sintético - Negro",
+      "precio_clp": 116990,
+      "url": "https://www.easy.cl/silla-de-oficina-ejecutiva-magnus-cuero-sintetico-negro-mk98b8hkb0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Silla de oficina mesh negra ejecutiva con apoyabrazos y cabeza",
+      "precio_clp": 116990,
+      "url": "https://www.easy.cl/silla-de-oficina-mesh-negra-ejecutiva-con-apoyabrazos-y-cabeza-mkduem8hkn/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "4414-1011-COT26": {
+  "codigo": "4414-1011-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-28 12:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 90101603,
+    "nombre": "Servicios de catering",
+    "descripcion": "servicio de alimentación de 720 raciones, distribuidas en 12 raciones diarias, comprendidos entre el 31 de diciembre de 2026 y el 28 de febrero de 2027, ambas fechas inclusive. según términos de referencia adjuntos",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de catering": {
+    "query": "servicios de catering",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Bandeja Redonda Antideslizante De Garz n Restaurante 45cm",
+      "precio_clp": 7690,
+      "url": "https://www.easy.cl/bandeja-redonda-antideslizante-de-garz-n-restaurante-45cm-mkq2rb7hlv/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Olla a Presión Rápida Magefesa Alustar Inducta 30 Litros Aluminio",
+      "precio_clp": 178990,
+      "url": "https://www.easy.cl/olla-a-presion-rapida-magefesa-alustar-inducta-30-litros-aluminio-mkf2bbfn6w/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Pack de 4 Bowls Pocillos Porcelana Blanca",
+      "precio_clp": 12990,
+      "url": "https://www.easy.cl/pack-de-4-bowls-pocillos-porcelana-blanca-mku6jofncs/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1570-69-COT26": {
+  "codigo": "1570-69-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-28 17:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 43232108,
+    "nombre": "Software de agenda y calendario",
+    "descripcion": "Se requiere la adquisición de 25 licencias de Microsoft Office Home & Business 2024, en formato de entrega electrónica (ESD – Electronic Software Delivery), destinadas al uso institucional, conforme al detalle del cuadro de referencia, del anexo.",
+    "cantidad": 25.0,
+    "unidad": "000"
+   }
+  ],
+  "resultados_precio": {
+   "Software de agenda y calendario": {
+    "query": "software de agenda y calendario",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Amazon Echo Spot 2024 Asistente de voz con Alexa Blanco",
+      "precio_clp": 84990,
+      "url": "https://www.easy.cl/amazon-echo-spot-2024-asistente-de-voz-con-alexa-blanco-mk2r4rwk3p/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "734-245-COT26": {
+  "codigo": "734-245-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-28 16:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 80101601,
+    "nombre": "Estudios de factibilidad",
+    "descripcion": "Contratación de estudio de mecánica de suelos para nuevo centro Oncológico Coyhaique.\nObservación: Ofertar de acuerdo a lo establecido en las Especificaciones Técnicas Adjuntas.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Estudios de factibilidad": {
+    "query": "estudios de factibilidad",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1305552-134-COT26": {
+  "codigo": "1305552-134-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 10:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 43232801,
+    "nombre": "Software de vigilancia de redes",
+    "descripcion": "Paessler PRTG Network Monitor 500. Suscripción anual (36 meses), hasta 500 sensores, un servidor de monitoreo.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Software de vigilancia de redes": {
+    "query": "software de vigilancia de redes",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Software Programas Nexiq Completo 5 DVD",
+      "precio_clp": 25990,
+      "url": "https://www.easy.cl/software-programas-nexiq-completo-5-dvd-mkz3reo01t/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Convertidor De Medios Ethernet A Fibra ptica 1000 Mbps",
+      "precio_clp": 19990,
+      "url": "https://www.easy.cl/convertidor-de-medios-ethernet-a-fibra-ptica-1000-mbps-mk0j4szbd6/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Camara De Seguridad Dual Giratoria Con Alarma WIFI Jortan 5G",
+      "precio_clp": 49990,
+      "url": "https://www.easy.cl/camara-de-seguridad-dual-giratoria-con-alarma-wifi-jortan-5g-mkb3ndkokm/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Camara de Seguridad Robotica WIFI con Panel Solar Full HD Daewoo",
+      "precio_clp": 124990,
+      "url": "https://www.easy.cl/camara-de-seguridad-robotica-wifi-con-panel-solar-full-hd-daewoo-mk10wrnsbw/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Convertidor multimedia Gigabit multimodo MC200cm",
+      "precio_clp": 29990,
+      "url": "https://www.easy.cl/convertidor-multimedia-gigabit-multimodo-mc200cm-mkrx6967y3/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1057513-316-COT26": {
+  "codigo": "1057513-316-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 08:30",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 80111613,
+    "nombre": "Mano de obra temporal",
+    "descripcion": "-\tMaquinaria para distribución de material granular. \n-\tProvisión y aplicación de gravilla en estacionamiento del Hospital de Quirihue 85 mts 3 aprox\n-\tRetiro de escombros existentes (continuación estacionamiento).\nEntrega 3 días corridos.",
+    "cantidad": 1.0,
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Mano de obra temporal": {
+    "query": "mano de obra temporal",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Dúo Cuadro Decorativo Hoja Algodón Yute Arte Textil Hecho a Mano 60x40",
+      "precio_clp": 229990,
+      "url": "https://www.easy.cl/duo-cuadro-decorativo-hoja-pluma-algodon-yute-fibra-natural-artesania-chilena-mkac3ltp1p/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Taburete Silla de Peluquería, Bar, Hogar Giratoria Ajustable",
+      "precio_clp": 19980,
+      "url": "https://www.easy.cl/taburete-silla-de-peluqueria-bar-hogar-giratoria-ajustable-mk3tasd0l4/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Hacha de Cocina de Acero Damasco 32cm \"Cucao\" Rauka",
+      "precio_clp": 95990,
+      "url": "https://www.easy.cl/hacha-de-cocina-de-acero-damasco-32cm-cucao-rauka-mk58w8j3qq/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Funda Protectora Para Sofá De 4 Cuerpos Tela Gruesa Premium Gris Oscuro",
+      "precio_clp": 29990,
+      "url": "https://www.easy.cl/funda-protectora-para-sofa-de-4-cuerpos-tela-gruesa-premium-gris-oscuro-mk1dx7iqoz/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "PECHERA TAEKWONDO PINE TREE WT REVERSIBLE ROJOAZUL",
+      "precio_clp": 39990,
+      "url": "https://www.easy.cl/pechera-taekwondo-pine-tree-wt-reversible-rojoazul-mk48ibsquz/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Osito Tito. ¡Manos a la obra! - Benji Davies",
+      "precio_clp": 8900,
+      "url": "https://www.jumbo.cl/libro-planeta-osito-tito-manos-a-la-obra-benji-davies-1881669/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1147293-246-COT26": {
+  "codigo": "1147293-246-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 16:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 93151607,
+    "nombre": "Servicios de auditoria gubernamentales",
+    "descripcion": "SERVICIO DE AUDITORIA FINANCIERA DURANTE 4 MESES, DE ACUERDO A LO REQUERIDO EN TDR ADJUNTO. LOS OFERENTES DEBEN COMPLETAR Y ADJUNTAR LOS ANEXOS.",
+    "cantidad": 1.0,
+    "unidad": "000"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de auditoria gubernamentales": {
+    "query": "servicios de auditoria gubernamentales",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "5067-3328-COT26": {
+  "codigo": "5067-3328-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-30 17:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 73141707,
+    "nombre": "Servicios de fabricación de trajes, chaquetas o abrigos tejidos",
+    "descripcion": "cortavientos estilo universitario americano ligero y diseñado con un revestimiento de goma transparente PA al interior del tejido. Debe contar con calce relajado, mangas largas y pretina elástica. Debe incluir medio forro de malla. ENTREGA DE MUESTRA OBLIGATORIA Las especificaciones técnicas y demás antecedentes necesarios para la prestación del servicio se encuentran incorporado en el documento denominado “Anexo Técnico”, el cual forma parte integrante del presente requerimiento",
+    "cantidad": 200.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de fabricación de trajes, chaquetas o abrigos tejidos": {
+    "query": "servicios de fabricación de trajes chaquetas o abrigos tejidos",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1475050-102-COT26": {
+  "codigo": "1475050-102-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-29 12:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 22101802,
+    "nombre": "Plataforma elevadora",
+    "descripcion": "Servicio de mantención preventiva de plataforma elevadora VM20, Mensual, por un período de 6 meses.",
+    "cantidad": 6.0,
+    "unidad": "MON"
+   },
+   {
+    "codigo_producto": 22101802,
+    "nombre": "Plataforma elevadora",
+    "descripcion": "Servicio de mantención correctiva de plataforma elevadora VM20, Bolsa, según requerimiento y previa aprobación",
+    "cantidad": 1.0,
+    "unidad": "BG"
+   }
+  ],
+  "resultados_precio": {
+   "Plataforma elevadora": {
+    "query": "plataforma elevadora",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Silla De Comer Alimentación Elevador Plegable Para Niños",
+      "precio_clp": 39190,
+      "url": "https://www.easy.cl/silla-de-comer-alimentacion-elevador-plegable-para-ninos-mkaqj3vyeh/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Gata Mecánica Para Moto 500kg Gata Tijera Mecanica",
+      "precio_clp": 57990,
+      "url": "https://www.easy.cl/gata-mecanica-para-moto-500kg-gata-tijera-mecanica-mk42wx7y1i/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1475050-101-COT26": {
+  "codigo": "1475050-101-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-29 12:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 24101602,
+    "nombre": "Montacargas",
+    "descripcion": "Mantención preventiva montacargas VM20, Servicio mensual de mantención preventiva del montacargas, con revisión integral de los sistemas mecánicos, eléctricos y electrónicos asociados a su funcionamiento, según las actividades mínimas indicadas más abajo.",
+    "cantidad": 6.0,
+    "unidad": "MON"
+   },
+   {
+    "codigo_producto": 24101602,
+    "nombre": "Montacargas",
+    "descripcion": "Mantención correctiva montacargas VM20\nBolsa para atención de fallas y desperfectos, emergencias, diagnósticos técnicos, reparaciones y reemplazo de componentes mecánicos, eléctricos y electrónicos, según las actividades mínimas indicadas más abajo.",
+    "cantidad": 1.0,
+    "unidad": "BG"
+   }
+  ],
+  "resultados_precio": {
+   "Montacargas": {
+    "query": "montacargas mantención preventiva montacargas vm20 servicio mensual de mantención preventiva del montacargas con revisión integral de los sistemas mecánicos eléctricos y electrónicos asociados a su funcionamiento según las actividades mínimas indicadas más abajo",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "48-170-COT26": {
+  "codigo": "48-170-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-28 09:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 26121609,
+    "nombre": "Cable de redes",
+    "descripcion": "Cable de red UTP Cat 6 multifilar interior (305 m)",
+    "cantidad": 4.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 26121632,
+    "nombre": "Cable de comunicaciones exterior de planta",
+    "descripcion": "J100-2C -Jumper Azul/Blanco 24-26AWG 100mt Aleacion CCA UTP 1-par",
+    "cantidad": 4.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43201402,
+    "nombre": "Tarjetas de módulo de memoria",
+    "descripcion": "Memoria RAM DDR4 8GB 3200 MHz UDIMMO equivalente",
+    "cantidad": 20.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43201609,
+    "nombre": "Conjuntos o bandejas de dispositivos de almacenamiento",
+    "descripcion": "Disco Duro Externo Toshiba Canvio Basics de 1TB (USB 3.0, Negro) O equivalente",
+    "cantidad": 17.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43202206,
+    "nombre": "Componentes de dispositivo de entrada o unidad de almacenamiento",
+    "descripcion": "Unidad SSD M.2 500GB PCIe NVMe Gen4 M.2 Legend 860 o equivalente",
+    "cantidad": 30.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 71122902,
+    "nombre": "Servicios del aparejo del campo petrolífero de Jackup con gato",
+    "descripcion": "Módulo RJ45 Cat 6 180° Alta Densidad Blanco",
+    "cantidad": 40.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 71122902,
+    "nombre": "Servicios del aparejo del campo petrolífero de Jackup con gato",
+    "descripcion": "ROSETA DE VOZ RJ-11",
+    "cantidad": 50.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 71122902,
+    "nombre": "Servicios del aparejo del campo petrolífero de Jackup con gato",
+    "descripcion": "Deschaquetador UTP / coaxial",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Cable de redes": {
+    "query": "cable de redes",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Kit de herramientas cableado redes básico",
+      "precio_clp": 54990,
+      "url": "https://www.easy.cl/kit-de-herramientas-cableado-redes-basico-mkkocqmhu8/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Kit de herramientas cableado redes básico, color negro",
+      "precio_clp": 54990,
+      "url": "https://www.easy.cl/kit-de-herramientas-cableado-redes-basico-color-negro-mkrjjo0ul3/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cable Red Cat 6 100m - Solución Profesional para Redes",
+      "precio_clp": 19980,
+      "url": "https://www.easy.cl/cable-red-cat-6-100m-solucion-profesional-para-redes-mktoapqd5y/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cable Red Cat 6 100m - Perfecto para Redes Profesionales",
+      "precio_clp": 19980,
+      "url": "https://www.easy.cl/cable-red-cat-6-100m-perfecto-para-redes-profesionales-mk279vftg0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Cable Cat 7 Blindado 100m - Redes Rápidas y Estables",
+      "precio_clp": 19980,
+      "url": "https://www.easy.cl/cable-cat-7-blindado-100m-redes-rapidas-y-estables-mkafxhhtog/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Cable de comunicaciones exterior de planta": {
+    "query": "cable de comunicaciones exterior de planta",
+    "precios": [],
+    "errores": []
+   },
+   "Tarjetas de módulo de memoria": {
+    "query": "tarjetas de módulo de memoria",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Módulo lector de tarjetas Dahua VTO4202F-MR para VTO4202F-X",
+      "precio_clp": 47000,
+      "url": "https://www.easy.cl/modulo-lector-de-tarjetas-dahua-vto4202f-mr-para-vto4202f-x-mkn9tx13nc/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "TARJETA DE MEMORIA SD 64GB EXTREME PRO 200MB/S SANDISK SDSDXXU-064G-GN4IN",
+      "precio_clp": 39990,
+      "url": "https://www.easy.cl/tarjeta-de-memoria-sd-64gb-extreme-pro-200mb-s-sandisk-sdsdxxu-064g-gn4in-mkv9xa4ggj/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "TARJETA DE MEMORIA SD 128GB EXTREME PRO 200MB/S SANDISK SDSDXXD-128G-GN4IN",
+      "precio_clp": 59990,
+      "url": "https://www.easy.cl/tarjeta-de-memoria-sd-128gb-extreme-pro-200mb-s-sandisk-sdsdxxd-128g-gn4in-mk8xoo6gko/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Audifonos Diadema Inalambricos Bluetooth Memoria Micro ALJ",
+      "precio_clp": 27990,
+      "url": "https://www.easy.cl/audifonos-diadema-inalambricos-bluetooth-memoria-micro-alj-mkdjfurtte/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Audifonos Diadema Inalambricos Bluetooth Memoria Micro ALJ",
+      "precio_clp": 27990,
+      "url": "https://www.easy.cl/audifonos-diadema-inalambricos-bluetooth-memoria-micro-alj-mkyt3uh8cc/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Conjuntos o bandejas de dispositivos de almacenamiento": {
+    "query": "conjuntos o bandejas de dispositivos de almacenamiento",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Mesa de centro Blanca rectangular Prime",
+      "precio_clp": 79990,
+      "url": "https://www.easy.cl/mesa-de-centro-blanca-rectangular-prime-mk32307kgf/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Componentes de dispositivo de entrada o unidad de almacenamiento": {
+    "query": "componentes de dispositivo de entrada o unidad de almacenamiento",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Mueble organizador de Zapatos Entrada y Dormitorio Almacenamiento",
+      "precio_clp": 67990,
+      "url": "https://www.easy.cl/mueble-organizador-de-zapatos-entrada-y-dormitorio-almacenamiento-mkqoolpy0p/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Unidad SSD Kingston NV3 1TB M 2 2280 NVMePCIe 4 0 x4 Lectura 6000MB s Escritura 4000MB s",
+      "precio_clp": 184990,
+      "url": "https://www.easy.cl/unidad-ssd-kingston-nv3-1tb-m-2-2280-nvmepcie-4-0-x4-lectura-6000mb-s-escritura-4000mb-s-mk0pmz9thf/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Mascara Nebulizar Nebulizacion Pediatrica Cranberry Unidad",
+      "precio_clp": 3350,
+      "url": "https://www.easy.cl/mascara-nebulizar-nebulizacion-pediatrica-cranberry-unidad-mktjpxdrkn/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Tens Blunding 2 canales",
+      "precio_clp": 34290,
+      "url": "https://www.easy.cl/tens-blunding-2-canales-mk32xg3oet/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "RADIO AUTO CON PANTALLA 2 DIN BLUETOOTH DMM 9020BT",
+      "precio_clp": 98000,
+      "url": "https://www.easy.cl/radio-auto-con-pantalla-2-din-bluetooth-dmm-9020bt-mkkxuxzm3o/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Servicios del aparejo del campo petrolífero de Jackup con gato": {
+    "query": "servicios del aparejo del campo petrolífero de jackup con gato",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2762-968-COT26": {
+  "codigo": "2762-968-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 14:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 30151901,
+    "nombre": "Toldos",
+    "descripcion": "TOLDO PLEGABLE. DIMENSIONES: 3X3MTS. PESO: 26KGS APROX. MATERIAL DE LA LONA: TELA IMPERMEABLE 800D, RESISTENTE AL AGUA Y LOS RAYOS UV. ESTRUCTURA: HEXAGONAL CON PATAS TELESCOPICAS.",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 49121602,
+    "nombre": "Mesas de camping",
+    "descripcion": "MESA PLEGABLE RECTANGULAR TIPO PORTAFOLIO. DIMENSIONES: 180X70X74CMS. COLOR IGUAL O SIMILAR A SILLAS.",
+    "cantidad": 12.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 56101504,
+    "nombre": "Sillas",
+    "descripcion": "SILLAS PLEGABLES ALTA RESISTENCIA. DIMENSIONES: ALTO 87CMS, ANCHO 47 CMS. PROFUNDIDAD 42CMS. PESO MAXIMO SOPORTE 200KG. COLOR IGUAL O SIMILAR A SILLAS.",
+    "cantidad": 48.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Toldos": {
+    "query": "toldos toldo plegable dimensiones 3x3mts peso 26kgs aprox material de la lona tela impermeable 800d resistente al agua y los rayos uv estructura hexagonal con patas telescopicas",
+    "precios": [],
+    "errores": []
+   },
+   "Mesas de camping": {
+    "query": "mesas de camping",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Lámpara Camping Led Recargable Telescópica Con Trípode 107cm",
+      "precio_clp": 38990,
+      "url": "https://www.easy.cl/lampara-camping-led-recargable-telescopica-con-tripode-107cm-mkybqxo36s/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Carpa Camping Inflable BossCamp Frontera 6.3, 4 - 5 Personas",
+      "precio_clp": 349990,
+      "url": "https://www.easy.cl/carpa-camping-inflable-bosscamp-frontera-63-4-5-personas-mk7zvxop7l/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Carpa Camping Inflable Black Out BossCamp Frontera 12 Plus, 8 Personas Ventana Panorámica",
+      "precio_clp": 799990,
+      "url": "https://www.easy.cl/carpa-camping-inflable-black-out-bosscamp-frontera-12-plus-8-personas-ventana-panoramica-mk04zl5zuy/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Carpa Camping Inflable Black Out BossCamp Frontera 6.3 Plus , 4 - 5 Personas Ventana Panorámica",
+      "precio_clp": 499990,
+      "url": "https://www.easy.cl/carpa-camping-inflable-black-out-bosscamp-frontera-63-plus-4-5-personas-ventana-panoramica-mkkn1o6p5p/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Repelente De Moscas Para Mesa Port til A Pilas Aspas Flexibles Negro",
+      "precio_clp": 11990,
+      "url": "https://www.easy.cl/repelente-de-moscas-para-mesa-port-til-a-pilas-aspas-flexibles-negro-mkmu53difl/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Sillas": {
+    "query": "sillas sillas plegables alta resistencia dimensiones alto 87cms ancho 47 cms profundidad 42cms peso maximo soporte 200kg color igual o similar a sillas",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "527481-36-COT26": {
+  "codigo": "527481-36-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-28 10:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 39101608,
+    "nombre": "Focos cialiticos",
+    "descripcion": "Luminarias led 40w con poste 4m con panel fotovoltaico",
+    "cantidad": 5.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 39101608,
+    "nombre": "Focos cialiticos",
+    "descripcion": "Foco led 40w con panel fotovoltaico",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Focos cialiticos": {
+    "query": "focos cialiticos",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "4589-374-COT26": {
+  "codigo": "4589-374-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-27 15:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 80111613,
+    "nombre": "Mano de obra temporal",
+    "descripcion": "CONTRATACION DE SERVICIOS DE MANTENCIÓN DE ÁREAS VERDES Y DEPENDENCIAS MUNICIPALES, MANTENCIÓN, OPERACIÓN Y REPARACIÓN MENOR DE CALDERAS, SISTEMAS DE CALEFACCION, SISTEMAS DE ENERGÍA RENOVABLE y otros se adjuntan terminos de referencia.",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Mano de obra temporal": {
+    "query": "mano de obra temporal",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Dúo Cuadro Decorativo Hoja Algodón Yute Arte Textil Hecho a Mano 60x40",
+      "precio_clp": 229990,
+      "url": "https://www.easy.cl/duo-cuadro-decorativo-hoja-pluma-algodon-yute-fibra-natural-artesania-chilena-mkac3ltp1p/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Taburete Silla de Peluquería, Bar, Hogar Giratoria Ajustable",
+      "precio_clp": 19980,
+      "url": "https://www.easy.cl/taburete-silla-de-peluqueria-bar-hogar-giratoria-ajustable-mk3tasd0l4/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Hacha de Cocina de Acero Damasco 32cm \"Cucao\" Rauka",
+      "precio_clp": 95990,
+      "url": "https://www.easy.cl/hacha-de-cocina-de-acero-damasco-32cm-cucao-rauka-mk58w8j3qq/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Funda Protectora Para Sofá De 4 Cuerpos Tela Gruesa Premium Gris Oscuro",
+      "precio_clp": 29990,
+      "url": "https://www.easy.cl/funda-protectora-para-sofa-de-4-cuerpos-tela-gruesa-premium-gris-oscuro-mk1dx7iqoz/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "PECHERA TAEKWONDO PINE TREE WT REVERSIBLE ROJOAZUL",
+      "precio_clp": 39990,
+      "url": "https://www.easy.cl/pechera-taekwondo-pine-tree-wt-reversible-rojoazul-mk48ibsquz/p",
+      "disponible": true
+     },
+     {
+      "fuente": "jumbo",
+      "titulo": "Osito Tito. ¡Manos a la obra! - Benji Davies",
+      "precio_clp": 8900,
+      "url": "https://www.jumbo.cl/libro-planeta-osito-tito-manos-a-la-obra-benji-davies-1881669/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1554-683-COT26": {
+  "codigo": "1554-683-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 08:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 43211503,
+    "nombre": "Notebook, laptop o computador portátil excepto Tablet PC",
+    "descripcion": "Notebook Windows 11 (licenciado), Pantalla 14\" FullHD 1920x1080,  Intel Core I5 o AMD Rayzen 7, Puerto LAN RJ45 10,100,1000, RAM mínimo 16GB, Disco SSD mínimo 512 GB, WIFI, USB 3.0, puerto HDMI, cámara web y micrófono incorporados",
+    "cantidad": 3.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43212114,
+    "nombre": "Impresoras de imágenes digitales",
+    "descripcion": "Scanner ADF Alimentación Directa USB  2.0, 3.0\nVelocidad escaneo desde 15 ppm Compatibilidad Windows 7, 10, 11\nResolución 600x600ppp Capacidad ADF mínima 60 hojas.",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43233410,
+    "nombre": "Software de controlador de impresora",
+    "descripcion": "Smart-UPS, 1,5 KVA, Input AC 220V",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 43233410,
+    "nombre": "Software de controlador de impresora",
+    "descripcion": "Smart-UPS, 3 KVA, Input AC 220V",
+    "cantidad": 1.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Notebook, laptop o computador portátil excepto Tablet PC": {
+    "query": "notebook laptop o computador portátil excepto tablet pc",
+    "precios": [],
+    "errores": []
+   },
+   "Impresoras de imágenes digitales": {
+    "query": "impresoras de imágenes digitales",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Videoscopio Digital Launch VSP600",
+      "precio_clp": 85900,
+      "url": "https://www.easy.cl/videoscopio-digital-launch-vsp600-mk6ntmzr70/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Escritorio Gamer Premium 140x60 cm Reforzado Tablero 32 mm Acero Home Office",
+      "precio_clp": 109990,
+      "url": "https://www.easy.cl/escritorio-gamer-premium-140x60-cm-reforzado-tablero-32-mm-acero-40x40-home-office-mk2p8zppqa/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   },
+   "Software de controlador de impresora": {
+    "query": "software de controlador de impresora",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Mouse Pad Redragon FULL RGB de Alto Contraste Epeius P009",
+      "precio_clp": 39990,
+      "url": "https://www.easy.cl/mouse-pad-redragon-full-rgb-de-alto-contraste-epeius-p009-mk4p34e69c/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Microfono Inalambrico Individual D Solapa USB-C Sonido Claro",
+      "precio_clp": 18990,
+      "url": "https://www.easy.cl/microfono-inalambrico-individual-d-solapa-usb-c-sonido-claro-mksh7wxq6f/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "2745-203-COT26": {
+  "codigo": "2745-203-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-28 08:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 40101808,
+    "nombre": "Estufas de la calefacción",
+    "descripcion": "ADQUSICIÓN DE MATERIALES VARIADOS PARA MANTENCIÓN DE JARDINES INFANTILES Y SALAS CUNAS VTF DEPENDIENTES DE LA DIRECCIÓN DE EDUCACIÓN MUNICIPAL DE ANGOL - SEGUN ITEMIZADO ADJUNTO, SE DEBE POSTULAR POR LA TOTLAIDAD DE LOS PRODUCTOS.",
+    "cantidad": 1.0,
+    "unidad": "GL"
+   }
+  ],
+  "resultados_precio": {
+   "Estufas de la calefacción": {
+    "query": "estufas de la calefacción",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Kit Mantencion Estufas Toyotomi Burnermat adhesivo 10ml",
+      "precio_clp": 26990,
+      "url": "https://www.easy.cl/kit-mantencion-estufas-toyotomi-burnermat-adhesivo-10ml-mkz9dx7yz6/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Kit Limpia Cañones Estufas Con Cepillo",
+      "precio_clp": 52990,
+      "url": "https://www.easy.cl/kit-limpia-canones-estufas-con-cepillo-mkyxcevusu/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Termostato Diferencial Calefacción Solar Anasol 03",
+      "precio_clp": 77990,
+      "url": "https://www.easy.cl/termostato-diferencial-calefaccion-solar-anasol-03-mk87zs3zlu/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Resistencia De Calefacción Chevrolet Optra 1.6",
+      "precio_clp": 18990,
+      "url": "https://www.easy.cl/resistencia-de-calefaccion-chevrolet-optra-16-mk6xmao0rw/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Calentador Solar Piscinas Calefaccion -  Bestway",
+      "precio_clp": 89990,
+      "url": "https://www.easy.cl/calentador-solar-piscinas-calefaccion-bestway-mkuano2wcs/p",
+      "disponible": true
+     }
+    ],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "1501717-134-COT26": {
+  "codigo": "1501717-134-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-29 09:00",
+  "veredicto": "SIN DATOS",
+  "productos": [
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "ACIDO TRANEXAMICO 1000MG/10ML INYECTABLE",
+    "cantidad": 150.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "AGUA BIDESTILADA ESTÉRIL 10ML INYECTABLE",
+    "cantidad": 800.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "BICARBONATO DE SODIO 8,4% 10ML INYECTABLE",
+    "cantidad": 100.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "BUPIVACAINA 50 MG/10ML AMPOLLA INYECTABLE",
+    "cantidad": 200.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "CEFAZOLINA POLVO 1GR INYECTABLE",
+    "cantidad": 600.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "CEFTRIAXONA POLVO 1GR INYECTABLE",
+    "cantidad": 100.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "CIANOCOBALAMINA 0,1MG/1ML INYECTABLE",
+    "cantidad": 1000.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "CLORURO DE POTASIO 10% 10ML INYECTABLE",
+    "cantidad": 300.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "CLORURO DE SODIO 0,9 % 20ML INYECTABLE",
+    "cantidad": 1500.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "EPINEFRINA 1MG/ML INYECTABLE",
+    "cantidad": 100.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "FUROSEMIDA 20MG/2ML INYECTABLE",
+    "cantidad": 400.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "GLUCOSA 30% 20ML INYECTABLE",
+    "cantidad": 400.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "HEPARINA SODICA 5000U.I./ML INYECTABLE",
+    "cantidad": 10.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "IMIPENEM INYECTABLE",
+    "cantidad": 2.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "METAMIZOL 1GR/2ML INYECTABLE",
+    "cantidad": 500.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "METAMIZOL 500 mg/ml 50 ml INYECTABLE",
+    "cantidad": 6.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "OMEPRAZOL 0.4% 10ML SIMIL VITALIS INYECTABLE",
+    "cantidad": 200.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "ONDANSETRON 8MG/4ML INYECTABLE",
+    "cantidad": 500.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "PENICILINA BENZATINICA (SIMIL DUPLO) INYECTABLE",
+    "cantidad": 8.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "PROPOFOL-LIPURO 1% 20ML INYECTABLE",
+    "cantidad": 300.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "TIOPENTAL SODICO 1 GR X 1 FCO AMP BPH INYECTABLE",
+    "cantidad": 120.0,
+    "unidad": "EA"
+   },
+   {
+    "codigo_producto": 73101701,
+    "nombre": "Servicios de producción de medicamentos o medicinas",
+    "descripcion": "TRAMADOL 100MG/2ML AMPOLLA INYECTABLE",
+    "cantidad": 100.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Servicios de producción de medicamentos o medicinas": {
+    "query": "servicios de producción de medicamentos o medicinas",
+    "precios": [],
+    "errores": []
+   }
+  },
+  "mejor_cotizacion_neta": null
+ },
+ "3030-606-COT26": {
+  "codigo": "3030-606-COT26",
+  "demo": false,
+  "guardado_utc": "2026-12-25T19:27:05+00:00",
+  "fecha_cierre": "2026-12-26 17:00",
+  "veredicto": "RENTABLE",
+  "productos": [
+   {
+    "codigo_producto": 42211705,
+    "nombre": "Audífonos para personas con discapacidad física",
+    "descripcion": "Cotizar la adquisición de 24 audífonos para audición, se adjuntan especificaciones técnicas, requerimientos y criterios de evaluación.",
+    "cantidad": 24.0,
+    "unidad": "EA"
+   }
+  ],
+  "resultados_precio": {
+   "Audífonos para personas con discapacidad física": {
+    "query": "audífonos para personas con discapacidad física",
+    "precios": [
+     {
+      "fuente": "easy",
+      "titulo": "Barra de Seguridad Retráctil Abatible para Personas con Discapacidad en Acero Inoxidable",
+      "precio_clp": 41300,
+      "url": "https://www.easy.cl/barra-de-seguridad-retractil-abatible-para-personas-con-discapacidad-en-acero-inoxidable-mk31o92rzo/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Audífonos Earbuds Bluetooth Air Rhythm - Ps",
+      "precio_clp": 13490,
+      "url": "https://www.easy.cl/audifonos-earbuds-bluetooth-air-rhythm-ps-mknplq2an0/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Audifonos Bluetooth 4.2 2 en 1 con Parlante Integrado X2 Negro",
+      "precio_clp": 29890,
+      "url": "https://www.easy.cl/audifonos-bluetooth-42-2-en-1-con-parlante-integrado-x2-negro-mk6zuh26qv/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Audifonos Conduccion Osea Deportivos Bluetooth Led ALJ",
+      "precio_clp": 27990,
+      "url": "https://www.easy.cl/audifonos-conduccion-osea-deportivos-bluetooth-led-alj-mk66707g9p/p",
+      "disponible": true
+     },
+     {
+      "fuente": "easy",
+      "titulo": "Andador 4 ruedas con asiento y canasto - Blunding",
+      "precio_clp": 111240,
+      "url": "https://www.easy.cl/andador-4-ruedas-con-asiento-y-canasto-blunding-mk3d1hlvn6/p",
       "disponible": true
      }
     ],
